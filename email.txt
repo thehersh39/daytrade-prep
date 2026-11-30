@@ -1,52 +1,52 @@
-Day-trade prep for Mon 11/30 (levels from the Nov 27 close)
+Day-trade prep for Tue 12/1 (levels from the Nov 30 close)
 
 IN PLAY ON NEWS
-RBRK: Earnings after the close today
-LRCX: Premarket +3.1%
-MU: Premarket +4.3% · Nvidia Is Reserving Memory Years Ahead. Here's What That Means for Micron.
-SNDK: Premarket +6.4% · Sandisk Is Down Over 70% From Its High After Its 8-for-1 Stock Split. Now Is the Perfect Time to Buy the St…
-STX: Premarket +7.5%
-TSLA: Premarket +3.8% · This is how much Elon Musk could receive in a SpaceX-Tesla merger
-TSM: Premarket +3.3%
-WDC: Premarket +6.2% · Western Digital Corporation (NASDAQ:WDC): Strong AI Storage Demand Meets an Attractive Valuation
-AAOI: Premarket +3.4% · Coherent Jumps 12% as Optical Stocks Rebound From Wednesday’s AI Selloff; Applied Optoelectronics and Lumen…
-ANT: Premarket +5.8% · Vertiv Is 53% Below Its High While Anthropic Plans to Build Its Own Data Centers. Here’s Why I’d Buy Now.
-AXTI: Premarket +4.8% · Zacks.com featured highlights include AXT, Arrow Electronics and Viavi Solutions
-AYA: Moved +15.0% last session
-BNTX: Premarket +8.6% · BioNTech Announces Hesham A. Abdullah, M.D. to Join as Chief Research & Development Officer and Chief Medic…
-COHR: Premarket +4.7% · Sandisk, Coherent, Anthropic, Tesla, SpaceX, and More Stocks That Explain Today’s Market
-ELPC: Moved +13.4% last session
-EXK: Moved +11.9% last session · B. Riley Adjusts Price Target on Endeavour Silver to $11 From $14, Keeps Buy Rating
-GUNN: Premarket −3.1% · Gunnison Copper, Guardian Metal Advance Copper-Tungsten Research for US Defense
-ITUB: Moved +11.3% last session · Itau Unibanco (ITUB) Is Catching Fire on Wall Street
-LIND: Premarket +24.1% · Lindblad Expeditions Agrees to Be Acquired by Advance in All-Cash Deal; Shares Rise Pre-Bell
-MCHP: Premarket +4.4% · Microchip Technology to Spin Off Data Center Solutions Business; Raises 3Q Revenue Guidance
-SA: Moved +13.3% last session
-SBS: Moved +11.3% last session
-SKE: Moved +12.4% last session · Skeena Resources (TSX:SKE) Stock Looks Richly Priced Against Book Value
-SKHY: Premarket +6.0% · Nasdaq Futures Rise As Tech Stocks Extend Gains — NVDA, SKHY, MRVL, SNDK In Focus
-SLS: Premarket +4.2% · SLS Stock Tracks Best Month Since June After Leukemia Vaccine Win — Sellas CEO To Ring Nasdaq Bell Amid Buy…
-SMMT: Premarket +72.0%
-VERA: Moved +16.1% last session · Vera Therapeutics Is the Real Winner in Vertex’s FDA Delay. Its Rival Drug Already Sells
-VRTX: Moved −5.2% last session · FDA Decision Watch: Savara’s Wait Continues, Vertex Faces Regulatory Delay, Five Drugmakers Secured Approva…
-XP: Moved +18.1% last session · XP (XP) Stock Still Looks Undervalued Despite A 33% Five Year Fall
-ASML: ASML reports transactions under its current share buyback program
+MRVL: Earnings after the close today
+RBRK: Reported after the close
+ANT: Moved +15.9% last session · Stock market today: Dow, S&P 500, Nasdaq rally to cap volatile month, Anthropic stock surges as AI trade re…
+BBWI: Moved −8.6% last session
+BE: Moved +18.7% last session · Buy Bloom Energy Stock After A Cash-Light Quarter?
+BFAM: Moved −7.4% last session
+BZ: Moved −7.6% last session
+CIFR: Moved +11.3% last session · Cipher vs. Core Scientific: Which Stock Is a Better AI Play Right Now?
+DKS: Moved −8.4% last session
+GOOG: Moved +7.1% last session · Alphabet shares could shine in 2027 as Jefferies backs Gemini AI momentum
+KRSA: Moved +10.6% last session
+LIND: Moved +24.8% last session · Lindblad Expeditions to Go Private in $3.2 Billion Deal With Conde Nast Parent Advance
+LSCC: Moved +10.4% last session
+LULU: Moved −6.4% last session · NKE, LULU Stock Drops Amid Weak Black Friday Store Foot Traffic
+MAAS: Moved −9.0% last session
+MBIN: Moved −6.6% last session · Merchants Bancorp Responds to United Fidelity Bank Regulatory Action
+MNSO: Moved −6.0% last session
+NEO: Moved +9.7% last session
+NET: Moved +11.6% last session
+NLST: Moved +36.8% last session · NLST Stock Sees Biggest Single-Day Gain Since August On Nasdaq Return After 8 Years: CEO Sees 'Next Phase O…
+NSIT: Moved −7.2% last session
+PANW: Moved +10.1% last session · Palo Alto Networks holds No. 1 spot on the Roundtable 100
+PLBL: Moved −6.1% last session
+RRR: Moved −6.2% last session
+SIMO: Moved +10.3% last session
+SMMT: Moved +92.0% last session · Summit Stock Soars 87% After Head-to-Head Win Over Keytruda
+SNOW: Moved +5.4% last session
+TTAN: Moved −6.9% last session
+URBN: Moved −8.6% last session
+UTHR: Moved −7.3% last session
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
-XLY: long over 120.10 stop 119.37 2R 121.56 (136 sh)
-RSP: long over 218.45 stop 217.50 2R 220.35 (105 sh)
-WMT: long over 133.21 stop 132.56 2R 134.51 (153 sh)
-LEN: long over 87.43 stop 86.61 2R 89.07 (121 sh)
-SLB: short under 49.32 stop 49.74 2R 48.48 (238 sh)
-XLU: long over 43.80 stop 43.66 2R 44.08 (714 sh)
-MRK: short under 140.35 stop 141.36 2R 138.33 (99 sh)
-DUK: long over 132.28 stop 131.77 2R 133.30 (196 sh)
-OXY: short under 54.06 stop 54.45 2R 53.28 (256 sh)
-COP: long over 138.50 stop 137.59 2R 140.32 (109 sh)
-COP: short under 135.68 stop 136.59 2R 133.86 (109 sh)
-XLB: long over 52.21 stop 51.93 2R 52.77 (357 sh)
-PHM: long over 134.99 stop 133.96 2R 137.05 (97 sh)
-XOM: short under 159.54 stop 160.42 2R 157.78 (113 sh)
-XLE: short under 61.53 stop 61.88 2R 60.83 (285 sh)
+HOOD: short under 67.18 stop 68.37 2R 64.80 (84 sh)
+INTC: long over 59.59 stop 58.44 2R 61.89 (86 sh)
+INTC: short under 57.50 stop 58.65 2R 55.20 (86 sh)
+HAL: short under 32.42 stop 32.69 2R 31.88 (370 sh)
+IWM: short under 272.23 stop 273.68 2R 269.33 (68 sh)
+SLB: short under 49.20 stop 49.61 2R 48.38 (243 sh)
+COP: long over 139.84 stop 138.93 2R 141.66 (109 sh)
+XLE: short under 62.17 stop 62.51 2R 61.49 (294 sh)
+XLY: long over 120.99 stop 120.31 2R 122.35 (147 sh)
+XLB: long over 52.22 stop 51.96 2R 52.74 (384 sh)
+CVX: short under 211.91 stop 213.02 2R 209.69 (90 sh)
+TLT: long over 81.67 stop 81.46 2R 82.09 (476 sh)
+MSTR: short under 77.24 stop 78.74 2R 74.24 (66 sh)
+SMCI: short under 23.47 stop 24.05 2R 22.31 (172 sh)
+SOXX: short under 136.21 stop 137.71 2R 133.21 (66 sh)
 
 Full page: https://claude.ai/artifact/C9TorDzSY9gkZ4XNfr6wGL
