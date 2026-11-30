@@ -1,50 +1,52 @@
-Day-trade prep for Fri 11/27 (levels from the Nov 25 close)
+Day-trade prep for Mon 11/30 (levels from the Nov 27 close)
 
 IN PLAY ON NEWS
-AAOI: Moved +10.5% last session · Coherent Jumps 12% as Optical Stocks Rebound From Wednesday’s AI Selloff; Applied Optoelectronics and Lumen…
-ANT: Moved +11.0% last session · Anthropic Jumps Back Above Its IPO Price As AI Stocks Rebound
-AXTI: Moved +13.7% last session · AI Optics Need This Wafer. Can AXT (AXTI) Keep Shipping It?
+RBRK: Earnings after the close today
+LRCX: Premarket +3.1%
+MU: Premarket +4.3% · Nvidia Is Reserving Memory Years Ahead. Here's What That Means for Micron.
+SNDK: Premarket +6.4% · Sandisk Is Down Over 70% From Its High After Its 8-for-1 Stock Split. Now Is the Perfect Time to Buy the St…
+STX: Premarket +7.5%
+TSLA: Premarket +3.8% · This is how much Elon Musk could receive in a SpaceX-Tesla merger
+TSM: Premarket +3.3%
+WDC: Premarket +6.2% · Western Digital Corporation (NASDAQ:WDC): Strong AI Storage Demand Meets an Attractive Valuation
+AAOI: Premarket +3.4% · Coherent Jumps 12% as Optical Stocks Rebound From Wednesday’s AI Selloff; Applied Optoelectronics and Lumen…
+ANT: Premarket +5.8% · Vertiv Is 53% Below Its High While Anthropic Plans to Build Its Own Data Centers. Here’s Why I’d Buy Now.
+AXTI: Premarket +4.8% · Zacks.com featured highlights include AXT, Arrow Electronics and Viavi Solutions
 AYA: Moved +15.0% last session
-BE: Moved +6.6% last session · Target $140 Entries, $240 Exits After Ken Griffin and Citadel’s Distressed Bloom Energy Buy
-COHR: Moved +14.2% last session · Coherent Jumps 12% as Optical Stocks Rebound From Wednesday’s AI Selloff; Applied Optoelectronics and Lumen…
-ELPC: Moved +13.1% last session
-EXK: Moved +12.1% last session
-GUNN: Moved +21.2% last session
-ITUB: Moved +11.6% last session
-SA: Moved +13.7% last session · Fund Trims and Adds Seabridge Gold (SA) on Volatility
-SBS: Moved +11.4% last session
-SKE: Moved +12.8% last session
-VERA: Moved +16.1% last session · Vertex Stock Drops After FDA Delays Rival Drug. Why Vera Therapeutics Is Soaring
-VRTX: Moved −5.2% last session · Vertex shares drop after FDA delays kidney drug decision
-XP: Moved +18.1% last session · XP: 3 Key Takeaways for Long-Term Investors
-ABBV: Altria, AbbVie and Enterprise Products Partners Are Paying Investors More Heading Into 2027
-AMAT: Why Summit Insights Downgraded Applied Materials (AMAT) After Record Results
-AMD: Here’s Why I’d Still Buy Nvidia Over AMD With or Without Jensen Huang at CEO.
-CB: CB Partners With Lockton to Expand Specialist Motor Insurance Offerings
-COIN: Coinbase CEO Says Bitcoin Investors Would Return After IPO Frenzy Fades
-COP: Zacks Industry Outlook Highlights ConocoPhillips Occidental and Calumet
-CRWD: Zscaler (ZS) Could Be 2% Undervalued As CrowdStrike Deal Sets The Valuation Frame
-DUK: Duke Energy (DUK) Following Rate Approval Has Its Valuation Back In Focus
-INTC: AMD Rises 4% Despite Erste Group Downgrade on Valuation; Marvell Climbs 6%, Intel Gains 5%
-KO: Coca-Cola (KO) Hands 75% Of Its African Bottler To A Bigger Franchise Partner
-LLY: Prediction: Eli Lilly’s $92 Billion Revenue Outlook Could Be Just the Beginning
-NFLX: NFL's Thanksgiving Boom Raises Stakes for Disney, Netflix
-OXY: Zacks Industry Outlook Highlights ConocoPhillips Occidental and Calumet
-PLTR: Palantir Raised Its 2026 Growth Outlook to 91%. Could the Stock Have More Room to Run?
+BNTX: Premarket +8.6% · BioNTech Announces Hesham A. Abdullah, M.D. to Join as Chief Research & Development Officer and Chief Medic…
+COHR: Premarket +4.7% · Sandisk, Coherent, Anthropic, Tesla, SpaceX, and More Stocks That Explain Today’s Market
+ELPC: Moved +13.4% last session
+EXK: Moved +11.9% last session · B. Riley Adjusts Price Target on Endeavour Silver to $11 From $14, Keeps Buy Rating
+GUNN: Premarket −3.1% · Gunnison Copper, Guardian Metal Advance Copper-Tungsten Research for US Defense
+ITUB: Moved +11.3% last session · Itau Unibanco (ITUB) Is Catching Fire on Wall Street
+LIND: Premarket +24.1% · Lindblad Expeditions Agrees to Be Acquired by Advance in All-Cash Deal; Shares Rise Pre-Bell
+MCHP: Premarket +4.4% · Microchip Technology to Spin Off Data Center Solutions Business; Raises 3Q Revenue Guidance
+SA: Moved +13.3% last session
+SBS: Moved +11.3% last session
+SKE: Moved +12.4% last session · Skeena Resources (TSX:SKE) Stock Looks Richly Priced Against Book Value
+SKHY: Premarket +6.0% · Nasdaq Futures Rise As Tech Stocks Extend Gains — NVDA, SKHY, MRVL, SNDK In Focus
+SLS: Premarket +4.2% · SLS Stock Tracks Best Month Since June After Leukemia Vaccine Win — Sellas CEO To Ring Nasdaq Bell Amid Buy…
+SMMT: Premarket +72.0%
+VERA: Moved +16.1% last session · Vera Therapeutics Is the Real Winner in Vertex’s FDA Delay. Its Rival Drug Already Sells
+VRTX: Moved −5.2% last session · FDA Decision Watch: Savara’s Wait Continues, Vertex Faces Regulatory Delay, Five Drugmakers Secured Approva…
+XP: Moved +18.1% last session · XP (XP) Stock Still Looks Undervalued Despite A 33% Five Year Fall
+ASML: ASML reports transactions under its current share buyback program
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
-PHM: long over 135.76 stop 134.71 2R 137.86 (95 sh)
-ITB: long over 99.10 stop 98.37 2R 100.56 (136 sh)
-DHI: long over 158.63 stop 157.38 2R 161.13 (80 sh)
-XHB: long over 104.54 stop 103.77 2R 106.08 (129 sh)
-KBH: long over 50.57 stop 50.14 2R 51.43 (232 sh)
-PG: long over 174.61 stop 173.82 2R 176.19 (126 sh)
-PEP: long over 145.47 stop 144.61 2R 147.19 (116 sh)
-SO: long over 95.50 stop 95.06 2R 96.38 (227 sh)
-XLU: long over 43.81 stop 43.66 2R 44.11 (666 sh)
-AAPL: long over 356.80 stop 355.30 2R 359.80 (66 sh)
-HD: long over 363.70 stop 362.20 2R 366.70 (66 sh)
-LOW: long over 237.20 stop 235.70 2R 240.20 (66 sh)
-XLY: long over 118.32 stop 117.60 2R 119.76 (138 sh)
+XLY: long over 120.10 stop 119.37 2R 121.56 (136 sh)
+RSP: long over 218.45 stop 217.50 2R 220.35 (105 sh)
+WMT: long over 133.21 stop 132.56 2R 134.51 (153 sh)
+LEN: long over 87.43 stop 86.61 2R 89.07 (121 sh)
+SLB: short under 49.32 stop 49.74 2R 48.48 (238 sh)
+XLU: long over 43.80 stop 43.66 2R 44.08 (714 sh)
+MRK: short under 140.35 stop 141.36 2R 138.33 (99 sh)
+DUK: long over 132.28 stop 131.77 2R 133.30 (196 sh)
+OXY: short under 54.06 stop 54.45 2R 53.28 (256 sh)
+COP: long over 138.50 stop 137.59 2R 140.32 (109 sh)
+COP: short under 135.68 stop 136.59 2R 133.86 (109 sh)
+XLB: long over 52.21 stop 51.93 2R 52.77 (357 sh)
+PHM: long over 134.99 stop 133.96 2R 137.05 (97 sh)
+XOM: short under 159.54 stop 160.42 2R 157.78 (113 sh)
+XLE: short under 61.53 stop 61.88 2R 60.83 (285 sh)
 
 Full page: https://claude.ai/artifact/C9TorDzSY9gkZ4XNfr6wGL
