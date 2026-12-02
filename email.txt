@@ -2,35 +2,35 @@ Day-trade prep for Tue 12/1 (levels from the Nov 30 close)
 
 IN PLAY ON NEWS
 MRVL: Earnings after the close today
+ASAN: Earnings after the close today
+BOX: Earnings after the close today
+CPRT: Moved −5.4% last session · Earnings before the open today · Copart Stocks Fall 3.65% as Profit Drops 19% After ACV Deal
 CRDO: Earnings after the close today
-NCNO: Moved −5.9% last session · Earnings after the close today
-OKTA: Moved −5.4% last session · Earnings after the close today · Okta Stocks Move Lower Hours Before Q3 Results
-RBRK: Moved −14.1% last session · Reported after the close · Rubrik earnings analysis: questions answered and next catalysts
-ACIW: Moved −5.6% last session · ACI’s CFO Talks Move to Interim CEO Seat
-ANET: Moved +7.4% last session · Arista Networks, Inc. (ANET) is Attracting Investor Attention: Here is What You Should Know
-BE: Moved +18.7% last session · Bloom Energy (BE) Just Had One of Its Biggest Days Yet
-BIP: Moved −6.2% last session
-BMA: Moved −5.4% last session · Banco Macro (BMA) Q3 2026 Earnings Call Transcript
-CAH: Moved −5.2% last session · Wall Street Bulls Look Optimistic About Cardinal (CAH): Should You Buy?
-CBRS: Moved +17.4% last session · Cerebras Stock Surges on Nvidia Deal. Is It Too Late to Buy the Stock?
-CNR: Moved −11.3% last session · Update: Core Natural Resources Idles Leer South Mine Over Combustion Concerns
-COHR: Moved +9.9% last session · Here's How Much a $1000 Investment in Coherent Made 10 Years Ago Would Be Worth Today
-FLY: Moved +11.2% last session · Why Firefly Aerospace Stock Popped Today
-FN: Moved +12.1% last session
-FPS: Moved +11.3% last session · Forgent Power Solutions (FPS) Faces Profit-Taking After Strong Revenue and Bookings Growth
-FRVO: Moved +17.7% last session
-GGAL: Moved −6.8% last session
-GLOB: Moved −6.3% last session
-GLW: Moved +9.0% last session · Can Corning's Healthcare Innovations Create New Growth Opportunities?
-GRFS: Moved −10.5% last session
-HUT: Moved +15.1% last session · American Bitcoin Shares Jump on Deal Worth Up to $460 Million With Hut 8
-MTZ: Moved +13.9% last session · MasTec Prices $1.5 Billion Senior Notes Offering
-NVTS: Moved +11.5% last session
-OSCR: Moved −7.1% last session · Oscar Health Trading at a Discount to 52-Week High: More Upside Left?
+GTLB: Earnings after the close today
+MDB: Earnings after the close today
+NTAP: Moved +6.2% last session · Earnings after the close today · NetApp Fiscal Q2 Earnings, Revenue Rise; Updates Guidance
+OKTA: Earnings after the close today
+RBRK: Moved −13.6% last session · Reported after the close · Rubrik Stock’s Nearly 14% Post-Earnings Plunge Misses Its Big Growth in AI Safety
+ACIW: Moved −5.3% last session · ACI’s CFO Talks Move to Interim CEO Seat
+BE: Moved +18.1% last session · BE Stock Hits Over 1-Month High On SpaceX Deal Buzz — Ross Gerber Calls Bloom ‘Critical To The AI Buildout’
+BHF: Moved +11.3% last session
+BIP: Moved −6.1% last session
+CAH: Moved −5.5% last session · Air Wave Pressure Circulation Therapy Apparatus Market Report 2026-2030 | Capitalize on 10.6% CAGR as Cardi…
+CBRS: Moved +17.3% last session · What Does Cerebras Systems (CBRS) Partnership Mean For Its AI Infrastructure Push?
+CNR: Moved −11.0% last session · Update: Core Natural Resources Idles Leer South Mine Over Combustion Concerns
+FLY: Moved +11.3% last session · Why Did Firefly Aerospace (FLY) Shares Climb Today?
+FPS: Moved +11.7% last session · Forgent Power (FPS) Suddenly Surged Double Digits. What’s Happening?
+FRVO: Moved +17.7% last session · Fervo Energy (FRVO) Powers Up With Massive 17% Gain. What’s Going On?
+GGAL: Moved −6.7% last session
+GLOB: Moved −7.0% last session
+GRFS: Moved −10.3% last session
+HUT: Moved +15.2% last session · Hut 8 (HUT) Just Made a Move Investors Can’t Ignore
+LITE: Moved +5.4% last session · Marvell CEO Calls ‘Scale-Up And Scale-In’ Key To Lumentum Deal — Sees $11B In Additional Sales By 2031
+MTZ: Moved +14.0% last session · MasTec Prices $1.5 Billion Senior Notes Offering
+NVTS: Moved +11.8% last session · Navitas Semiconductor (NVTS) is Exploding Higher Ahead of Key Updates
+OSCR: Moved −7.5% last session · Oscar Health Trading at a Discount to 52-Week High: More Upside Left?
 OUST: Moved +11.8% last session
-PCVX: Moved −23.8% last session · Vaxcyte Stocks Plunge 22.72% as Infant Vaccine Misses on Four Serotypes
-PII: Moved −5.6% last session
-POWL: Moved +11.2% last session · Earnings Estimates Rising for Powell Industries (POWL): Will It Gain?
+PCVX: Moved −23.1% last session · Vaxcyte Stocks Plunge 22.72% as Infant Vaccine Misses on Four Serotypes
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
 HOOD: short under 67.18 stop 68.37 2R 64.80 (84 sh)
