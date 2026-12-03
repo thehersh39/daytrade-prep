@@ -1,10 +1,12 @@
 {
- "pulled_utc": "2026-12-03T02:03:45.059514Z",
+ "pulled_utc": "2026-12-03T10:05:20.990700Z",
  "session": "20261203",
- "asof": "20261201",
- "flagged": 21,
- "charts": 13,
- "premarket": 0,
- "news": 52,
- "missing": []
+ "asof": "20261202",
+ "flagged": 30,
+ "charts": 14,
+ "premarket": 25,
+ "news": 63,
+ "missing": [
+  "KLAC"
+ ]
 }
