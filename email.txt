@@ -1,53 +1,54 @@
-Day-trade prep for Tue 12/1 (levels from the Nov 30 close)
+Day-trade prep for Thu 12/3 (levels from the Dec 1 close)
 
 IN PLAY ON NEWS
-MRVL: Earnings after the close today
-ASAN: Earnings after the close today
-BOX: Earnings after the close today
-CPRT: Moved −5.4% last session · Earnings before the open today · Copart Stocks Fall 3.65% as Profit Drops 19% After ACV Deal
-CRDO: Earnings after the close today
-GTLB: Earnings after the close today
-MDB: Earnings after the close today
-NTAP: Moved +6.2% last session · Earnings after the close today · NetApp Fiscal Q2 Earnings, Revenue Rise; Updates Guidance
-OKTA: Earnings after the close today
-RBRK: Moved −13.6% last session · Reported after the close · Rubrik Stock’s Nearly 14% Post-Earnings Plunge Misses Its Big Growth in AI Safety
-ACIW: Moved −5.3% last session · ACI’s CFO Talks Move to Interim CEO Seat
-BE: Moved +18.1% last session · BE Stock Hits Over 1-Month High On SpaceX Deal Buzz — Ross Gerber Calls Bloom ‘Critical To The AI Buildout’
-BHF: Moved +11.3% last session
-BIP: Moved −6.1% last session
-CAH: Moved −5.5% last session · Air Wave Pressure Circulation Therapy Apparatus Market Report 2026-2030 | Capitalize on 10.6% CAGR as Cardi…
-CBRS: Moved +17.3% last session · What Does Cerebras Systems (CBRS) Partnership Mean For Its AI Infrastructure Push?
-CNR: Moved −11.0% last session · Update: Core Natural Resources Idles Leer South Mine Over Combustion Concerns
-FLY: Moved +11.3% last session · Why Did Firefly Aerospace (FLY) Shares Climb Today?
-FPS: Moved +11.7% last session · Forgent Power (FPS) Suddenly Surged Double Digits. What’s Happening?
-FRVO: Moved +17.7% last session · Fervo Energy (FRVO) Powers Up With Massive 17% Gain. What’s Going On?
-GGAL: Moved −6.7% last session
-GLOB: Moved −7.0% last session
-GRFS: Moved −10.3% last session
-HUT: Moved +15.2% last session · Hut 8 (HUT) Just Made a Move Investors Can’t Ignore
-LITE: Moved +5.4% last session · Marvell CEO Calls ‘Scale-Up And Scale-In’ Key To Lumentum Deal — Sees $11B In Additional Sales By 2031
-MTZ: Moved +14.0% last session · MasTec Prices $1.5 Billion Senior Notes Offering
-NVTS: Moved +11.8% last session · Navitas Semiconductor (NVTS) is Exploding Higher Ahead of Key Updates
-OSCR: Moved −7.5% last session · Oscar Health Trading at a Discount to 52-Week High: More Upside Left?
-OUST: Moved +11.8% last session
-PCVX: Moved −23.1% last session · Vaxcyte Stocks Plunge 22.72% as Infant Vaccine Misses on Four Serotypes
+MRVL: Reported after the close
+GTLB: Moved +12.9% last session · Reported after the close · GitLab shares jump 11% as bookings accelerate and revenue outlook upgraded
+MDB: Moved −19.4% last session · Reported after the close · MongoDB Delivers a Beat and Raise—and the Stock Gets Punished Anyway
+NTAP: Moved −6.8% last session · Reported after the close · Is NetApp (NTAP) Still Below Fair Value After Record Earnings And Raised Outlook?
+ALAB: Moved −8.3% last session · Nvidia, Marvell, Astera Labs, Berkshire, MongoDB, and More Stocks That Explain Today’s Market
+AMKR: Moved −6.2% last session
+ARE: Moved −8.6% last session
+ARGX: Moved +16.1% last session · Argenx Blasts Higher, Hitting A Record High. Its Next Big Act Is Here.
+CDNA: Moved +10.1% last session · Here's Why You Should Add CareDx Stock to Your Portfolio Right Now
+CELH: Moved −5.2% last session · Celsius falls 3% as CFO tempers 2027 core brand growth outlook
+DIOD: Moved −6.9% last session · Diodes Approves Additional $100 Million Share Buyback Program
+DNTH: Moved −9.5% last session
+F: Moved −6.9% last session · Ford recalls 704,000 SUVs with a troubling warning for owners
+GRFS: Moved −11.0% last session
+INFQ: Moved +13.9% last session · Infleqtion (INFQ) Stock Looks Overvalued Despite Its 53% Slump
+LFST: Moved −7.1% last session
+LYCA: Moved +10.7% last session · Lycia Therapeutics Q3 Loss Widens
+M: Moved −15.4% last session · Macy's (M) Q3 2026 Earnings Call Transcript
+MAAS: Moved +26.8% last session · Maase (MAAS) Stock Looks Stretched Despite Fresh AI Contract News
+MRNA: Moved +5.9% last session · T. ROWE PRICE EXPLORES WHAT INVESTORS CAN LEARN FROM MODERNA CEO'S LONG-TERM BET ON MRNA AND THE NEXT FRONT…
+MWH: Moved +12.1% last session
+NWL: Moved +17.7% last session · RBC Upgrades Newell Brands to Outperform From Sector Perform, Boosts Price Target to $12 From $5
+PBLS: Moved +11.8% last session
+PI: Moved +10.9% last session · Impinj Insider Sold Shares Worth $1,703,912, According to a Recent SEC Filing
+POWI: Moved −6.8% last session · Power Integrations (POWI) Stock Looks Overvalued After Its Rebound
+PTRN: Moved +11.2% last session
+QNT: Moved +12.2% last session · What Could Quantinuum (QNT) First Fault Tolerant Quantum Breakthrough Mean?
+SMMT: Moved +17.9% last session · Summit Therapeutics Shares Climb After Upgrade From Wolfe
+SWKS: Moved −8.4% last session
+TXG: Moved +9.5% last session
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
-HOOD: short under 67.18 stop 68.37 2R 64.80 (84 sh)
-INTC: long over 59.59 stop 58.44 2R 61.89 (86 sh)
-INTC: short under 57.50 stop 58.65 2R 55.20 (86 sh)
-HAL: short under 32.42 stop 32.69 2R 31.88 (370 sh)
-PGR: short under 231.21 stop 232.49 2R 228.65 (78 sh)
-SLB: short under 49.21 stop 49.62 2R 48.39 (243 sh)
-CVX: short under 211.83 stop 212.94 2R 209.61 (90 sh)
-COP: long over 139.84 stop 138.93 2R 141.66 (109 sh)
-IWM: long over 275.39 stop 273.94 2R 278.29 (68 sh)
-IWM: short under 272.23 stop 273.68 2R 269.33 (68 sh)
-XLE: short under 62.17 stop 62.51 2R 61.49 (294 sh)
-XLY: long over 120.99 stop 120.31 2R 122.35 (147 sh)
-XLB: long over 52.22 stop 51.96 2R 52.74 (384 sh)
-TLT: long over 81.67 stop 81.46 2R 82.09 (476 sh)
-MSTR: short under 77.24 stop 78.74 2R 74.24 (66 sh)
-SMCI: short under 23.47 stop 24.05 2R 22.31 (172 sh)
+MRK: short under 140.96 stop 142.02 2R 138.84 (94 sh)
+SLB: short under 49.28 stop 49.68 2R 48.48 (250 sh)
+NFLX: short under 60.77 stop 61.26 2R 59.79 (204 sh)
+RSP: long over 219.11 stop 218.24 2R 220.85 (114 sh)
+KBH: long over 48.58 stop 48.19 2R 49.36 (256 sh)
+KBH: short under 47.63 stop 48.02 2R 46.85 (256 sh)
+XLE: short under 62.90 stop 63.24 2R 62.22 (294 sh)
+XLU: long over 43.93 stop 43.79 2R 44.21 (714 sh)
+MSTR: short under 84.18 stop 85.68 2R 81.18 (66 sh)
+QCOM: long over 172.18 stop 170.68 2R 175.18 (66 sh)
+QCOM: short under 167.17 stop 168.67 2R 164.17 (66 sh)
+XLY: long over 121.58 stop 120.89 2R 122.96 (144 sh)
+HD: long over 359.36 stop 357.86 2R 362.36 (66 sh)
+AAPL: long over 351.77 stop 350.27 2R 354.77 (66 sh)
+IGV: long over 100.28 stop 99.46 2R 101.92 (121 sh)
+IGV: short under 98.25 stop 99.07 2R 96.61 (121 sh)
+JPM: short under 322.90 stop 324.40 2R 319.90 (66 sh)
 
 Full page: https://claude.ai/artifact/C9TorDzSY9gkZ4XNfr6wGL
