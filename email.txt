@@ -1,57 +1,52 @@
-Day-trade prep for Thu 12/3 (levels from the Dec 2 close)
+Day-trade prep for Fri 12/4 (levels from the Dec 3 close)
 
 IN PLAY ON NEWS
-CRM: Premarket −10.7% · Reported after the close · Update: Salesforce Shares Drop Pre-Bell After Fiscal Q4 Outlook Misses Forecasts; Q3 Adjusted Earnings, Rev…
-NTSK: Premarket +15.3% · Reported after the close · Netskope Inc (NTSK) (Q3 2027) Earnings Call Highlights: Record Net New ARR, Raised Guidance and ...
-SNOW: Premarket +7.4% · Reported after the close · ​​SNOW Stock Pops On Higher Product Revenue Forecast, Expanded Azure Deal — What’s The Nebius Connection?
-COIN: Premarket −9.2% · Atlassian, Skydance, and Coinbase Each Fell About 20% In November. Only 1 Is a Stock I'd Buy For 2027.
-CRWD: Premarket +7.0% · Cathie Wood’s ARK Invest Sells Fintech Stock That Is Up 21% This Quarter, Trims NVDA, CRWD, PLTR Stakes
-HOOD: Premarket −7.7% · Robinhood CEO Says You Shouldn’t Have to Be Rich to Invest in Private Companies
-MSTR: Premarket −13.1% · Wall Street Is Rethinking Its Crypto Strategy Heading Into 2027
-ALAB: Moved −8.3% last session · Nvidia, Marvell, Astera Labs, Berkshire, MongoDB, and More Stocks That Explain Today’s Market
-AMKR: Moved −6.2% last session
-ANT: Premarket +3.7% · Anthropic stock eyes an all-time high
-ARE: Moved −8.6% last session
-ARGX: Moved +16.1% last session · Argenx (ENXTBR:ARGX) Stock May Trade Above Fair Value Following MMN Trial Win
-BB: Moved +5.9% last session · BB Stock Eyes Best Year Since 2003: Traders See A BlackBerry Payday In Trump’s Push To Guard US Secrets
-BMNR: Premarket −8.2% · Bitmine's Tom Lee Is Making the Case That "ETH Is Money." Is It the Key to Unlocking Ethereum's Value?
-CDNA: Moved +10.1% last session
-CRCL: Premarket −9.5% · Circle, Coinbase stocks in focus as Fed flags possible rule delay
-DIOD: Moved −6.9% last session · Diodes Approves Additional $100 Million Share Buyback Program
-DNTH: Moved −9.5% last session
-F: Moved −6.9% last session · Ford recalls 704,000 SUVs with a troubling warning for owners
-GRFS: Moved −11.0% last session
-GTLB: Moved +12.9% last session · GitLab (GTLB) Just Scored Another Big Win. What’s Happening?
-IBM: Premarket +4.0% · Philip Morris Stock And IBM Share Price In Focus As The Dollar Squeezes Exporters
-INFQ: Premarket +4.9% · Infleqtion (INFQ) Just Delivered Something Investors Were Waiting For
-IONQ: Premarket +9.3% · Can IonQ Stock Double From Here?
-LFST: Moved −7.1% last session
-LYCA: Moved +10.7% last session · Lycia Therapeutics Q3 Loss Widens
-M: Moved −15.4% last session · Macy's (M) Stock Still Looks Undervalued After Its 45% Run
-MAAS: Moved +26.8% last session · Maase (MAAS) Stock Looks Stretched Despite Fresh AI Contract News
-MDB: Moved −19.4% last session · Nvidia, Marvell, Astera Labs, Berkshire, MongoDB, and More Stocks That Explain Today’s Market
-MWH: Moved +12.1% last session · SOLV Energy (MWH) Has Investors Talking. Are You Paying Attention?
+PATH: Reported after the close
+S: Reported after the close
+TTAN: Moved −8.9% last session · Reported after the close · ServiceTitan Inc (TTAN) (Q3 2027) Earnings Call Highlights: Record Free Cash Flow, Raised Max ...
+VEEV: Reported after the close
+ABVX: Moved −7.2% last session
+ANT: Moved +8.3% last session · Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys
+BIIB: Moved +18.7% last session · Biogen Stock Gets FDA Breakthrough Tag After Lupus Trial Success
+BLSH: Moved −12.7% last session
+CGON: Moved −8.5% last session
+CRCL: Moved −9.5% last session · Circle Internet Shares Fall After Seaport Global Downgrade
+CSCO: Moved +7.5% last session · The Strategy Trimmed Cisco Systems (CSCO) on Strength
+CUBI: Moved −7.2% last session
+DOO: Moved −8.4% last session · BRP (DOO) Q3 2027 Earnings Call Transcript
+DSGX: Moved −7.3% last session
+DXCM: Moved −15.9% last session · Why Investors Are Suddenly Dumping DexCom (DXCM)
+FFIV: Moved +18.1% last session
+HRL: Moved −11.6% last session · Why Hormel Foods (HRL) Is Falling Out of Favor Despite Swing to Profits
+IBM: Moved +8.7% last session · IBM CEO Urges Immediate Action on Post-Quantum Security, Points to Technology and Expertise Available Today
+IONQ: Moved +20.3% last session · Stock Market Today, Dec. 3: IonQ Jumps on U.S. Agency Push for Faster Post-Quantum Encryption Upgrades
+LSCC: Moved +18.1% last session · Lattice Semiconductor Soars 16% on NSA Encryption Warning: Cloudflare CEO Warns “Do Not Ignore This”
+LYCA: Moved +13.6% last session
+MARA: Moved −8.9% last session · Is MARA Holdings Losing Its Appeal?
+NET: Moved +13.2% last session
+NTSK: Moved +30.8% last session · Netskope Soars 30% on Beat-and-Raise Quarter: CEO Says It’s “Right at the Epicenter”
+PANW: Moved +14.2% last session · Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys
+QBTS: Moved +13.4% last session · Stock Market Today, Dec. 3: D-Wave Quantum Jumps 13% After NSA Cybersecurity Warning Lifts Quantum Stocks
+QLYS: Moved +15.4% last session
+QNT: Moved +27.6% last session · Nvidia, Palo Alto, Strategy, Quantinuum, Salesforce, Anthropic, and More Stocks That Explain Today’s Market
+RBRK: Moved +16.4% last session · Rubrik: 3 Key Takeaways for Long-Term Investors
+RGTI: Moved +16.1% last session · Rigetti Computing (RGTI) Stock Looks Fully Priced On Book Value
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
-HOOD: long over 75.77 stop 74.55 2R 78.21 (81 sh)
-HOOD: short under 72.34 stop 73.56 2R 69.90 (81 sh)
-IWM: long over 277.83 stop 276.39 2R 280.71 (69 sh)
-MRK: short under 141.78 stop 142.87 2R 139.60 (91 sh)
-PGR: long over 230.89 stop 229.58 2R 233.51 (76 sh)
-PGR: short under 228.21 stop 229.52 2R 225.59 (76 sh)
-PHM: long over 127.88 stop 126.93 2R 129.78 (105 sh)
-PHM: short under 125.84 stop 126.79 2R 123.94 (105 sh)
-XOM: short under 162.59 stop 163.49 2R 160.79 (111 sh)
-DHI: long over 149.15 stop 148.06 2R 151.33 (91 sh)
-DHI: short under 147.07 stop 148.16 2R 144.89 (91 sh)
-XLE: short under 63.50 stop 63.84 2R 62.82 (294 sh)
-ITB: long over 95.32 stop 94.70 2R 96.56 (161 sh)
-ITB: short under 94.20 stop 94.82 2R 92.96 (161 sh)
-PG: long over 174.46 stop 173.77 2R 175.84 (144 sh)
-SO: long over 96.22 stop 95.81 2R 97.04 (243 sh)
-TLT: long over 80.01 stop 79.80 2R 80.43 (476 sh)
-TLT: short under 79.63 stop 79.84 2R 79.21 (476 sh)
-COIN: short under 106.77 stop 108.27 2R 103.77 (66 sh)
-QCOM: short under 165.87 stop 167.37 2R 162.87 (66 sh)
+GDX: short under 81.05 stop 81.96 2R 79.23 (109 sh)
+VST: short under 133.43 stop 134.87 2R 130.55 (69 sh)
+XLY: long over 121.16 stop 120.47 2R 122.54 (144 sh)
+DUK: long over 131.72 stop 131.22 2R 132.72 (200 sh)
+PGR: long over 228.59 stop 227.28 2R 231.21 (76 sh)
+LOW: long over 239.27 stop 237.78 2R 242.25 (67 sh)
+XLC: long over 109.22 stop 108.55 2R 110.56 (149 sh)
+XLC: short under 108.24 stop 108.91 2R 106.90 (149 sh)
+XLB: long over 52.27 stop 52.01 2R 52.79 (384 sh)
+DHI: long over 148.18 stop 147.13 2R 150.28 (95 sh)
+PG: long over 175.42 stop 174.73 2R 176.80 (144 sh)
+CVX: short under 211.44 stop 212.56 2R 209.20 (89 sh)
+IWM: long over 276.98 stop 275.57 2R 279.80 (70 sh)
+KO: long over 95.05 stop 94.59 2R 95.97 (217 sh)
+XHB: long over 103.20 stop 102.55 2R 104.50 (153 sh)
 
 Full page: https://claude.ai/artifact/C9TorDzSY9gkZ4XNfr6wGL
