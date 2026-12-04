@@ -1,36 +1,36 @@
 Day-trade prep for Fri 12/4 (levels from the Dec 3 close)
 
 IN PLAY ON NEWS
-PATH: Reported after the close
-S: Reported after the close
-TTAN: Moved −8.9% last session · Reported after the close · ServiceTitan Inc (TTAN) (Q3 2027) Earnings Call Highlights: Record Free Cash Flow, Raised Max ...
-ABVX: Moved −7.2% last session
-ANT: Moved +8.3% last session · WULF Stock Slumps 4% Overnight: Anthropic Partner TeraWulf Reportedly Looks To Raise $5B In Bonds
-BIIB: Moved +18.7% last session · Biogen Stock Gets FDA Breakthrough Tag After Lupus Trial Success
-BLSH: Moved −12.7% last session
-CGON: Moved −8.5% last session
-CRCL: Moved −9.5% last session · Cathie Wood's ARK Invest Buys Stake In CRCL, COIN Stocks Amid Crypto Selloff, Offloads Technology Stocks Fo…
-CSCO: Moved +7.5% last session · Cisco (CSCO) Opens Shirudo To Build Self Defending Cyber Infrastructure
-CUBI: Moved −7.2% last session
-DOO: Moved −8.4% last session · BRP (TSX:DOO) Renewed Its Share Buyback Program
-DSGX: Moved −7.3% last session
-DXCM: Moved −15.9% last session · Why Investors Are Suddenly Dumping DexCom (DXCM)
-FFIV: Moved +18.1% last session
-HRL: Moved −11.6% last session · Why Hormel Foods (HRL) Is Falling Out of Favor Despite Swing to Profits
-IBM: Moved +8.7% last session · IBM CEO Urges Immediate Action on Post-Quantum Security, Points to Technology and Expertise Available Today
-IONQ: Moved +20.3% last session · Stock Market Today, Dec. 3: IonQ Jumps on U.S. Agency Push for Faster Post-Quantum Encryption Upgrades
-LSCC: Moved +18.1% last session · Lattice Semiconductor Soars 16% on NSA Encryption Warning: Cloudflare CEO Warns “Do Not Ignore This”
-LYCA: Moved +13.6% last session
-MARA: Moved −8.9% last session · Is MARA Holdings Losing Its Appeal?
-NBIS: Moved +12.2% last session · CoreWeave vs. Nebius: Analyst Sees 207% Upside in One Neocloud as Funding Outlook Strengthens
-NTSK: Moved +30.8% last session · Netskope Soars 30% on Beat-and-Raise Quarter: CEO Says It’s “Right at the Epicenter”
-PANW: Moved +14.2% last session · Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys
-QBTS: Moved +13.4% last session · D-Wave vs. Rigetti: 2 Quantum Stocks Sitting on Half a Billion Dollars But No Profits Yet
-QLYS: Moved +15.4% last session
-QNT: Moved +27.6% last session · Nvidia, Palo Alto, Strategy, Quantinuum, Salesforce, Anthropic, and More Stocks That Explain Today’s Market
-RBRK: Moved +16.4% last session · Rubrik: 3 Key Takeaways for Long-Term Investors
-RGTI: Moved +16.1% last session · Rigetti Computing (RGTI) Stock Looks Fully Priced On Book Value
-SAIL: Moved +17.7% last session · SailPoint Soars 13% as Cybersecurity Stocks Rally on Post-Quantum Push: Cloudflare CEO Says “It Is Urgent”
+DOCU: Moved +16.3% last session · Reported after the close · Docusign Lifts Its Outlook as AI Contracts Gain Ground
+S: Moved +16.3% last session · Reported after the close · SentinelOne Raises Fiscal 2027 Outlook on Broad Platform Adoption, Customer Spending, Wedbush Says
+TTAN: Moved +13.2% last session · Reported after the close · ServiceTitan (TTAN) Q3 2027 Earnings Call Transcript
+ULTA: Moved +5.9% last session · Reported after the close · Ulta Beauty shares jump 6% as earnings beat expectations and retailer raises outlook
+AAOI: Moved −9.5% last session · Lumentum and Applied Optoelectronics Rise 6% as STMicroelectronics Buys a Photonics Startup; Coherent Climb…
+ATRC: Moved +20.5% last session · AtriCure, Inc. (ATRC) Nearly Doubled in Q3: Is More Upside Ahead for the Stock?
+AXTI: Moved −8.7% last session
+CBRS: Moved −15.3% last session
+CLS: Moved −11.0% last session · What Has Changed About Owning Celestica (CLS) Stock?
+COGT: Moved +6.3% last session
+CRWV: Moved −10.7% last session · CoreWeave's $4.3 billion financing deal reveals a surprising shift in investor demand
+DFTX: Moved +8.5% last session
+DUOL: Moved +7.3% last session · Bull Signal: Don't Count Duolingo Stock Out Just Yet
+FRHC: Moved −27.8% last session · Freedom Holding shares plunge as SEC charges company and CEO with fraud
+GLXY: Moved −8.8% last session · 3 ETFs That Give You Galaxy Digital In Different Doses
+HRB: Moved +7.6% last session · H&R Block Plans New $1.5 Billion Share Buyback Program; Raises Fiscal 2027 Adjusted EPS Guidance
+INTU: Moved +5.9% last session · Intuit Expands AI-Powered TurboTax: Can It Accelerate Growth?
+IREN: Moved −10.2% last session · Nvidia Says Its DSX POD Cuts Data Center Deployment From 6 Months to 14 Days. Good News for IREN
+LGN: Moved −9.5% last session · Why Everyone Is Watching Legence (LGN) Today
+NBIS: Moved −10.8% last session · Nebius Sinks 10% as OpenAI Revenue Miss Hits Neoclouds: Analyst Says It “Reopened a Wound”
+ORCL: Moved −8.5% last session · Asia-Pacific Clinical Data Analytics Solutions Market Forecast to Reach $1,740.7 Million by 2030 as China L…
+PLSE: Moved +7.1% last session · Pulse Biosciences Named 2026 Medtech Company of the Year by Medical Device and Diagnostic Industry
+QNT: Moved +9.0% last session · Nvidia, Palo Alto, Strategy, Quantinuum, Salesforce, Anthropic, and More Stocks That Explain Today’s Market
+STRL: Moved −8.3% last session
+TTD: Moved +6.8% last session
+TTMI: Moved −9.9% last session · TTM Technologies Expands RF Portfolio with 21 New Surface-Mount Components Supporting COTS Mil-Aero, Test a…
+VSXY: Moved +10.2% last session · VSXY Q3 Earnings Miss Estimates, Sales Beat on Broad-Based Growth
+WK: Moved +6.0% last session
+WULF: Moved −12.3% last session · Market Chatter: Anthropic Data Center Partner TeraWulf Plans $5 Billion Bond Sale
+ABBV: Global Bio-Stimulation Therapies Market Outlook Report 2026: Capitalize on 11.1% CAGR Through 2030 | AbbVie…
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
 GDX: short under 81.05 stop 81.96 2R 79.23 (109 sh)
