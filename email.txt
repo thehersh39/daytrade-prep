@@ -4,16 +4,15 @@ IN PLAY ON NEWS
 PATH: Reported after the close
 S: Reported after the close
 TTAN: Moved −8.9% last session · Reported after the close · ServiceTitan Inc (TTAN) (Q3 2027) Earnings Call Highlights: Record Free Cash Flow, Raised Max ...
-VEEV: Reported after the close
 ABVX: Moved −7.2% last session
-ANT: Moved +8.3% last session · Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys
+ANT: Moved +8.3% last session · WULF Stock Slumps 4% Overnight: Anthropic Partner TeraWulf Reportedly Looks To Raise $5B In Bonds
 BIIB: Moved +18.7% last session · Biogen Stock Gets FDA Breakthrough Tag After Lupus Trial Success
 BLSH: Moved −12.7% last session
 CGON: Moved −8.5% last session
-CRCL: Moved −9.5% last session · Circle Internet Shares Fall After Seaport Global Downgrade
-CSCO: Moved +7.5% last session · The Strategy Trimmed Cisco Systems (CSCO) on Strength
+CRCL: Moved −9.5% last session · Cathie Wood's ARK Invest Buys Stake In CRCL, COIN Stocks Amid Crypto Selloff, Offloads Technology Stocks Fo…
+CSCO: Moved +7.5% last session · Cisco (CSCO) Opens Shirudo To Build Self Defending Cyber Infrastructure
 CUBI: Moved −7.2% last session
-DOO: Moved −8.4% last session · BRP (DOO) Q3 2027 Earnings Call Transcript
+DOO: Moved −8.4% last session · BRP (TSX:DOO) Renewed Its Share Buyback Program
 DSGX: Moved −7.3% last session
 DXCM: Moved −15.9% last session · Why Investors Are Suddenly Dumping DexCom (DXCM)
 FFIV: Moved +18.1% last session
@@ -23,14 +22,15 @@ IONQ: Moved +20.3% last session · Stock Market Today, Dec. 3: IonQ Jumps on U.S
 LSCC: Moved +18.1% last session · Lattice Semiconductor Soars 16% on NSA Encryption Warning: Cloudflare CEO Warns “Do Not Ignore This”
 LYCA: Moved +13.6% last session
 MARA: Moved −8.9% last session · Is MARA Holdings Losing Its Appeal?
-NET: Moved +13.2% last session
+NBIS: Moved +12.2% last session · CoreWeave vs. Nebius: Analyst Sees 207% Upside in One Neocloud as Funding Outlook Strengthens
 NTSK: Moved +30.8% last session · Netskope Soars 30% on Beat-and-Raise Quarter: CEO Says It’s “Right at the Epicenter”
 PANW: Moved +14.2% last session · Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys
-QBTS: Moved +13.4% last session · Stock Market Today, Dec. 3: D-Wave Quantum Jumps 13% After NSA Cybersecurity Warning Lifts Quantum Stocks
+QBTS: Moved +13.4% last session · D-Wave vs. Rigetti: 2 Quantum Stocks Sitting on Half a Billion Dollars But No Profits Yet
 QLYS: Moved +15.4% last session
 QNT: Moved +27.6% last session · Nvidia, Palo Alto, Strategy, Quantinuum, Salesforce, Anthropic, and More Stocks That Explain Today’s Market
 RBRK: Moved +16.4% last session · Rubrik: 3 Key Takeaways for Long-Term Investors
 RGTI: Moved +16.1% last session · Rigetti Computing (RGTI) Stock Looks Fully Priced On Book Value
+SAIL: Moved +17.7% last session · SailPoint Soars 13% as Cybersecurity Stocks Rally on Post-Quantum Push: Cloudflare CEO Says “It Is Urgent”
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
 GDX: short under 81.05 stop 81.96 2R 79.23 (109 sh)
