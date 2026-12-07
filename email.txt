@@ -1,52 +1,50 @@
-Day-trade prep for Fri 12/4 (levels from the Dec 3 close)
+Day-trade prep for Mon 12/7 (levels from the Dec 4 close)
 
 IN PLAY ON NEWS
-DOCU: Moved +16.3% last session · Reported after the close · Docusign Lifts Its Outlook as AI Contracts Gain Ground
-S: Moved +16.3% last session · Reported after the close · SentinelOne Raises Fiscal 2027 Outlook on Broad Platform Adoption, Customer Spending, Wedbush Says
-TTAN: Moved +13.2% last session · Reported after the close · ServiceTitan (TTAN) Q3 2027 Earnings Call Transcript
-ULTA: Moved +5.9% last session · Reported after the close · Ulta Beauty shares jump 6% as earnings beat expectations and retailer raises outlook
-AAOI: Moved −9.5% last session · Lumentum and Applied Optoelectronics Rise 6% as STMicroelectronics Buys a Photonics Startup; Coherent Climb…
-ATRC: Moved +20.5% last session · AtriCure, Inc. (ATRC) Nearly Doubled in Q3: Is More Upside Ahead for the Stock?
-AXTI: Moved −8.7% last session
-CBRS: Moved −15.3% last session
-CLS: Moved −11.0% last session · What Has Changed About Owning Celestica (CLS) Stock?
-COGT: Moved +6.3% last session
-CRWV: Moved −10.7% last session · CoreWeave's $4.3 billion financing deal reveals a surprising shift in investor demand
-DFTX: Moved +8.5% last session
-DUOL: Moved +7.3% last session · Bull Signal: Don't Count Duolingo Stock Out Just Yet
-FRHC: Moved −27.8% last session · Freedom Holding shares plunge as SEC charges company and CEO with fraud
-GLXY: Moved −8.8% last session · 3 ETFs That Give You Galaxy Digital In Different Doses
-HRB: Moved +7.6% last session · H&R Block Plans New $1.5 Billion Share Buyback Program; Raises Fiscal 2027 Adjusted EPS Guidance
-INTU: Moved +5.9% last session · Intuit Expands AI-Powered TurboTax: Can It Accelerate Growth?
-IREN: Moved −10.2% last session · Nvidia Says Its DSX POD Cuts Data Center Deployment From 6 Months to 14 Days. Good News for IREN
-LGN: Moved −9.5% last session · Why Everyone Is Watching Legence (LGN) Today
-NBIS: Moved −10.8% last session · Nebius Sinks 10% as OpenAI Revenue Miss Hits Neoclouds: Analyst Says It “Reopened a Wound”
-ORCL: Moved −8.5% last session · Asia-Pacific Clinical Data Analytics Solutions Market Forecast to Reach $1,740.7 Million by 2030 as China L…
-PLSE: Moved +7.1% last session · Pulse Biosciences Named 2026 Medtech Company of the Year by Medical Device and Diagnostic Industry
-QNT: Moved +9.0% last session · Nvidia, Palo Alto, Strategy, Quantinuum, Salesforce, Anthropic, and More Stocks That Explain Today’s Market
-STRL: Moved −8.3% last session
-TTD: Moved +6.8% last session
-TTMI: Moved −9.9% last session · TTM Technologies Expands RF Portfolio with 21 New Surface-Mount Components Supporting COTS Mil-Aero, Test a…
-VSXY: Moved +10.2% last session · VSXY Q3 Earnings Miss Estimates, Sales Beat on Broad-Based Growth
-WK: Moved +6.0% last session
-WULF: Moved −12.3% last session · Market Chatter: Anthropic Data Center Partner TeraWulf Plans $5 Billion Bond Sale
-ABBV: Global Bio-Stimulation Therapies Market Outlook Report 2026: Capitalize on 11.1% CAGR Through 2030 | AbbVie…
+TOL: Earnings after the close today
+AMD: Premarket −5.2% · What Sent AMD Stock Lower On Friday?
+ARM: Premarket −3.5% · Arm Holdings’ New AI Chip Brings a Margin Test for Jim Cramer’s Pick
+INTC: Premarket −3.9% · What Explains The Drop In Intel Stock?
+MRVL: Premarket −4.7% · Why Did Marvell Stock Fall On Friday?
+MU: Premarket −5.7%
+NVDA: Premarket −5.6% · Premarket movers: Tesla drops; Nvidia, Anthropic slides
+SMCI: Premarket −3.8% · Super Micro Just Posted a $19.9 Billion Quarter. Why Is the Stock Down 48% in Six Months?
+SNDK: Premarket −7.3% · Nvidia, Sandisk, Palo Alto, Modexus, and More Stocks That Explain Today’s Market
+STX: Premarket −4.6%
+TSLA: Premarket −8.5% · Tesla, SpaceX Call Off Negotiations For Elon Musk's Mega Merger
+TSM: Premarket −3.5% · Taiwan stocks slide as Nvidia reviews shipments, AI outlook weakens
+WDC: Premarket −4.7%
+AKAM: Moved +7.3% last session · Akamai Technologies Shares Rise After HSBC Upgrade
+ATRC: Moved +23.9% last session · AtriCure shares rally as Edwards Lifesciences halts ECLIPTIS rollout
+AXTI: Premarket −5.1% · AXT: 3 Key Takeaways for Long-Term Investors
+BHF: Premarket −14.8% · Brighthouse Financial Terminates Merger Agreement With Aquarian Affiliate
+CBRS: Premarket −3.6% · Cathie Wood and 19 Other Big Funds Bought Cerebras Last Quarter. George Soros and 9 Others Sold. Who’s Right?
+CLS: Premarket −3.9% · The Zacks Analyst Blog Highlights CrowdStrike, MongoDB, Quanta, Vertiv, Celestica and Zscaler
+COO: Moved +5.7% last session · COO Q4 Earnings & Revenues Surpass Estimates, Stock Gains
+CRWV: Premarket −9.2% · CoreWeave, Nebius Stocks Slip as Neocloud Forecast Loses $515 Billion
+DFTX: Moved +6.8% last session · Definium Therapeutics Maps FDA Path for DT120 After Phase 3 Results
+DOCU: Moved +15.1% last session · Zacks Investment Ideas feature highlights: Docusign
+ETON: Moved +6.9% last session · Eton Pharmaceuticals Insider Sold Shares Worth $6,656,268, According to a Recent SEC Filing
+F: Moved +5.8% last session · Ford’s Quality Problems Spur High Stakes Overhaul
+FRHC: Premarket −6.1% · Market Chatter: Freedom Holding CEO Sees Chance of Reaching Agreement With SEC on Fraud Case
+FTNT: Moved +8.3% last session · Wedbush Raises Price Target on Fortinet to $170 From $140, Keeps Neutral Rating
+GLXY: Moved −12.1% last session · Galaxy Digital (GLXY) Suffers Another Blow as Stock Crashes to All-Time Low. Here’s Why
+IONQ: Premarket +4.5% · IonQ Secures £12.9 Million UK Government Contract to Develop 256-Qubit Quantum Computer
+IREN: Premarket −4.5% · VARA Kept Its IREN Bet. Can the Bitcoin Miner’s AI Cloud Pivot Pay Off?
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
-GDX: short under 81.05 stop 81.96 2R 79.23 (109 sh)
-VST: short under 133.43 stop 134.87 2R 130.55 (69 sh)
-XLY: long over 121.16 stop 120.47 2R 122.54 (144 sh)
-DUK: long over 131.72 stop 131.22 2R 132.72 (200 sh)
-PGR: long over 228.59 stop 227.28 2R 231.21 (76 sh)
-LOW: long over 239.27 stop 237.78 2R 242.25 (67 sh)
-XLC: long over 109.22 stop 108.55 2R 110.56 (149 sh)
-XLC: short under 108.24 stop 108.91 2R 106.90 (149 sh)
-XLB: long over 52.27 stop 52.01 2R 52.79 (384 sh)
-DHI: long over 148.18 stop 147.13 2R 150.28 (95 sh)
-PG: long over 175.42 stop 174.73 2R 176.80 (144 sh)
-CVX: short under 211.44 stop 212.56 2R 209.20 (89 sh)
-IWM: long over 276.98 stop 275.57 2R 279.80 (70 sh)
-KO: long over 95.05 stop 94.59 2R 95.97 (217 sh)
-XHB: long over 103.20 stop 102.55 2R 104.50 (153 sh)
+IGV: short under 100.27 stop 101.10 2R 98.61 (120 sh)
+HAL: short under 31.28 stop 31.54 2R 30.76 (384 sh)
+KO: long over 96.01 stop 95.56 2R 96.91 (222 sh)
+KO: short under 94.79 stop 95.24 2R 93.89 (222 sh)
+IWM: long over 278.30 stop 276.92 2R 281.06 (72 sh)
+IWM: short under 275.20 stop 276.58 2R 272.44 (72 sh)
+MSTR: short under 63.51 stop 65.01 2R 60.51 (66 sh)
+COIN: short under 90.65 stop 92.15 2R 87.65 (66 sh)
+PLTR: short under 176.77 stop 178.27 2R 173.77 (66 sh)
+NFLX: short under 57.91 stop 58.39 2R 56.95 (208 sh)
+ABBV: long over 290.34 stop 288.84 2R 293.34 (66 sh)
+CVX: long over 213.36 stop 212.26 2R 215.56 (90 sh)
+CVX: short under 210.70 stop 211.80 2R 208.50 (90 sh)
 
 Full page: https://claude.ai/artifact/C9TorDzSY9gkZ4XNfr6wGL
