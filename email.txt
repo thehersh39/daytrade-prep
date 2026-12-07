@@ -1,50 +1,55 @@
-Day-trade prep for Mon 12/7 (levels from the Dec 4 close)
+Day-trade prep for Tue 12/8 (levels from the Dec 7 close)
 
 IN PLAY ON NEWS
-TOL: Earnings after the close today
-AMD: Premarket −5.2% · What Sent AMD Stock Lower On Friday?
-ARM: Premarket −3.5% · Arm Holdings’ New AI Chip Brings a Margin Test for Jim Cramer’s Pick
-INTC: Premarket −3.9% · What Explains The Drop In Intel Stock?
-MRVL: Premarket −4.7% · Why Did Marvell Stock Fall On Friday?
-MU: Premarket −5.7%
-NVDA: Premarket −5.6% · Premarket movers: Tesla drops; Nvidia, Anthropic slides
-SMCI: Premarket −3.8% · Super Micro Just Posted a $19.9 Billion Quarter. Why Is the Stock Down 48% in Six Months?
-SNDK: Premarket −7.3% · Nvidia, Sandisk, Palo Alto, Modexus, and More Stocks That Explain Today’s Market
-STX: Premarket −4.6%
-TSLA: Premarket −8.5% · Tesla, SpaceX Call Off Negotiations For Elon Musk's Mega Merger
-TSM: Premarket −3.5% · Taiwan stocks slide as Nvidia reviews shipments, AI outlook weakens
-WDC: Premarket −4.7%
-AKAM: Moved +7.3% last session · Akamai Technologies Shares Rise After HSBC Upgrade
-ATRC: Moved +23.9% last session · AtriCure shares rally as Edwards Lifesciences halts ECLIPTIS rollout
-AXTI: Premarket −5.1% · AXT: 3 Key Takeaways for Long-Term Investors
-BHF: Premarket −14.8% · Brighthouse Financial Terminates Merger Agreement With Aquarian Affiliate
-CBRS: Premarket −3.6% · Cathie Wood and 19 Other Big Funds Bought Cerebras Last Quarter. George Soros and 9 Others Sold. Who’s Right?
-CLS: Premarket −3.9% · The Zacks Analyst Blog Highlights CrowdStrike, MongoDB, Quanta, Vertiv, Celestica and Zscaler
-COO: Moved +5.7% last session · COO Q4 Earnings & Revenues Surpass Estimates, Stock Gains
-CRWV: Premarket −9.2% · CoreWeave, Nebius Stocks Slip as Neocloud Forecast Loses $515 Billion
-DFTX: Moved +6.8% last session · Definium Therapeutics Maps FDA Path for DT120 After Phase 3 Results
-DOCU: Moved +15.1% last session · Zacks Investment Ideas feature highlights: Docusign
-ETON: Moved +6.9% last session · Eton Pharmaceuticals Insider Sold Shares Worth $6,656,268, According to a Recent SEC Filing
-F: Moved +5.8% last session · Ford’s Quality Problems Spur High Stakes Overhaul
-FRHC: Premarket −6.1% · Market Chatter: Freedom Holding CEO Sees Chance of Reaching Agreement With SEC on Fraud Case
-FTNT: Moved +8.3% last session · Wedbush Raises Price Target on Fortinet to $170 From $140, Keeps Neutral Rating
-GLXY: Moved −12.1% last session · Galaxy Digital (GLXY) Suffers Another Blow as Stock Crashes to All-Time Low. Here’s Why
-IONQ: Premarket +4.5% · IonQ Secures £12.9 Million UK Government Contract to Develop 256-Qubit Quantum Computer
-IREN: Premarket −4.5% · VARA Kept Its IREN Bet. Can the Bitcoin Miner’s AI Cloud Pivot Pay Off?
+TOL: Reported after the close
+GME: Earnings before the open today
+LULU: Moved −5.5% last session · Earnings after the close today · Lululemon faces further earnings cuts as weak traffic and markdowns weigh on outlook
+SAIL: Moved −10.3% last session · Earnings before the open today · Rubrik Sinks 10%, SailPoint Down 10% as Pricey Cybersecurity Stocks Show “Their Own Vulnerabilities”
+AAOI: Moved −9.7% last session · A 65-Year-Old Who Bought 1,000 Applied Optoelectronics Shares at $5 Five Years Ago Just Watched the AI Sell…
+AD: Moved +6.9% last session · Verizon strikes $8 billion in deals for Fidium fiber and Array spectrum
+AGXI: Moved +480.9% last session
+APLD: Moved −9.0% last session · Applied Digital Plans $1.49 Billion Senior Notes Offering
+BE: Moved −9.4% last session · Bloom Energy, Quanta, Vertiv: How They Fit Together In The AI Stack
+BHF: Moved −18.3% last session · Brighthouse Financial (BHF) Stock Fair Value Moves Lower On Aquarian Deal Risk
+BHVN: Moved +6.2% last session
+BLSH: Moved +14.2% last session
+CELH: Moved +5.5% last session
+CHTR: Moved +6.5% last session
+DASH: Moved +5.4% last session · DoorDash’s Instacart Deal Faces Antitrust Hurdles. That Might Not Be Bad for the Stock.
+DDS: Moved −12.5% last session
+FRHC: Moved +9.2% last session
+IRTC: Moved +6.5% last session
+MAT: Moved +7.4% last session · Mattel shares jump on report of Authentic Brands, Zuru takeover talks
+MMSI: Moved +10.0% last session
+MOD: Moved +32.6% last session
+MWH: Moved −11.6% last session
+PBLS: Moved −12.7% last session
+RBLX: Moved +8.0% last session · Roblox Stocks Rise 6.08% as BofA Upgrade Bets on AI-Built Games
+RBRK: Moved −9.9% last session · Rubrik Sinks 10%, SailPoint Down 10% as Pricey Cybersecurity Stocks Show “Their Own Vulnerabilities”
+SEI: Moved −10.0% last session
+SM: Moved +7.2% last session · BKV to Purchase SM Energy South Texas Assets for $2 Billion
+TCOM: Moved +6.1% last session
+USAR: Moved −10.8% last session · USA Rare Earth Sinks 12%, MP Materials Down 5% as Rare Earth Stocks Extend Slide
+VERA: Moved −8.8% last session · Vera Therapeutics Shares Likely to Remain Range-Bound, BofA Says
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
-IGV: short under 100.27 stop 101.10 2R 98.61 (120 sh)
-HAL: short under 31.28 stop 31.54 2R 30.76 (384 sh)
-KO: long over 96.01 stop 95.56 2R 96.91 (222 sh)
-KO: short under 94.79 stop 95.24 2R 93.89 (222 sh)
-IWM: long over 278.30 stop 276.92 2R 281.06 (72 sh)
-IWM: short under 275.20 stop 276.58 2R 272.44 (72 sh)
-MSTR: short under 63.51 stop 65.01 2R 60.51 (66 sh)
-COIN: short under 90.65 stop 92.15 2R 87.65 (66 sh)
-PLTR: short under 176.77 stop 178.27 2R 173.77 (66 sh)
-NFLX: short under 57.91 stop 58.39 2R 56.95 (208 sh)
-ABBV: long over 290.34 stop 288.84 2R 293.34 (66 sh)
-CVX: long over 213.36 stop 212.26 2R 215.56 (90 sh)
-CVX: short under 210.70 stop 211.80 2R 208.50 (90 sh)
+INTC: short under 54.34 stop 55.46 2R 52.10 (89 sh)
+SMCI: short under 22.72 stop 23.22 2R 21.72 (200 sh)
+MRK: short under 142.52 stop 143.61 2R 140.34 (91 sh)
+NFLX: short under 58.00 stop 58.47 2R 57.06 (212 sh)
+COP: short under 135.71 stop 136.59 2R 133.95 (113 sh)
+CVX: short under 211.88 stop 212.98 2R 209.68 (90 sh)
+IWM: short under 270.84 stop 272.21 2R 268.10 (72 sh)
+KO: long over 96.83 stop 96.39 2R 97.71 (227 sh)
+KO: short under 96.02 stop 96.46 2R 95.14 (227 sh)
+JNJ: long over 270.93 stop 269.44 2R 273.91 (67 sh)
+JNJ: short under 266.81 stop 268.30 2R 263.83 (67 sh)
+PG: long over 177.88 stop 177.23 2R 179.18 (153 sh)
+SOXX: short under 129.67 stop 131.17 2R 126.67 (66 sh)
+XLK: short under 156.07 stop 157.57 2R 153.07 (66 sh)
+AMZN: long over 257.89 stop 256.39 2R 260.89 (66 sh)
+AMZN: short under 254.10 stop 255.60 2R 251.10 (66 sh)
+ABBV: long over 291.98 stop 290.48 2R 294.98 (66 sh)
+ABBV: short under 288.52 stop 290.02 2R 285.52 (66 sh)
 
 Full page: https://claude.ai/artifact/C9TorDzSY9gkZ4XNfr6wGL
