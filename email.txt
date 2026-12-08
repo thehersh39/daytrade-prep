@@ -1,36 +1,36 @@
 Day-trade prep for Tue 12/8 (levels from the Dec 7 close)
 
 IN PLAY ON NEWS
-TOL: Premarket −6.7% · Reported after the close · Toll Brothers Valuation Multiple Could Come Under Pressure Amid Weak Delivery Outlook, Truist Says
-ASO: Premarket −10.2% · Earnings before the open today · Academy Sports and Outdoors Fiscal Q3 Adjusted Earnings, Revenue Rise; Fiscal 2026 Guidance Lifted
-AZO: Earnings before the open today
-GME: Earnings before the open today
-LULU: Moved −5.5% last session · Earnings after the close today · Lululemon Earnings Will Cap a Difficult Year
-OLLI: Premarket −4.9% · Earnings before the open today · Ollie's Bargain Outlet (OLLI) Q3 Earnings and Revenues Top Estimates
-SAIL: Premarket +6.2% · Earnings before the open today · SailPoint beats revenue forecasts as AI-driven ARR tops $120 million
-SUNB: Premarket +4.1% · Earnings before the open today · Sunbelt Rentals' Fiscal Q2 Adjusted Earnings, Revenue Rise; Fiscal 2027 Revenue Growth Outlook Raised
-THO: Premarket −11.4% · Earnings before the open today · Thor Industries' Fiscal Q1 Earnings, Net Sales Fall; Fiscal 2027 Outlook Set - Shares Down Pre-Bell
-UNFI: Earnings before the open today
-AAOI: Moved −9.7% last session · A 65-Year-Old Who Bought 1,000 Applied Optoelectronics Shares at $5 Five Years Ago Just Watched the AI Sell…
-AD: Moved +6.9% last session · Verizon strikes $8 billion in deals for Fidium fiber and Array spectrum
-AGXI: Moved +480.9% last session
-APLD: Moved −9.0% last session · Bloomberg Intelligence Cut Its Neocloud Forecast 40%. Applied Digital Has $11 Billion Riding on CoreWeave
-BE: Moved −9.4% last session · Nvidia, AMD, Bloom, SpaceX, GameStop, and More Stocks That Explain Today’s Market
-BHF: Moved −18.3% last session · Brighthouse Financial (BHF) Deal Collapse Raises The Question As Fair Value Stays In View
-BHVN: Premarket +3.0% · Biohaven Insider Bought Shares Worth $4,475,189, According to a Recent SEC Filing
-BLSH: Moved +14.2% last session
-CHTR: Moved +6.5% last session · CHTR Stock Jumps 6% At Close: Charter CEO Sees No ‘Material Impact’ From SpaceX’s Starlink Yet, Touts $3B I…
-CMCSA: Premarket +3.3% · Wolfe Research Upgrades Comcast to Outperform From Peer Perform
-COGT: Premarket −29.6% · Cogent Biosciences Falls After FDA Asks for More Safety Controls
-DDS: Moved −12.5% last session
-FRHC: Moved +9.2% last session · Kazakhstan's Freedom Holding says chip deal with Nvidia on track
-IRTC: Moved +6.5% last session · iRhythm Holdings (IRTC) Stock Trades Near Fair Value On Sales
-MAT: Moved +7.4% last session · MAT Stock Jumps As Authentic Brands Weighs Zuru As Operating Partner In Barbie Bid
-MELI: Premarket −3.2% · MercadoLibre (MELI) Stock for the Next 3 Years: Buy, Hold, or Avoid?
-MMSI: Moved +10.0% last session
-MOD: Moved +32.6% last session · Can Modexus' $400M Hyperscaler Deal Drive Further Growth?
-MWH: Moved −11.6% last session
-PBLS: Moved −12.7% last session · Parabilis Medicines (PBLS) Just Gave Investors a Reason to Hit Sell
+TOL: Reported after the close
+LULU: Earnings after the close today
+SAIL: Moved +10.9% last session · Earnings before the open today · SailPoint Soars 12% as AI-Driven ARR Tops $120 Million: CEO Calls Non-Human Identity Security “Non-Negotiable”
+THO: Moved −7.3% last session · Earnings before the open today · Thor Industries Sets Weak Guidance for Fiscal 2027 Amid Macro Headwinds; Shares Tumble
+UNFI: Moved +12.9% last session · Earnings before the open today · UNFI Stock Jumps As Q1 Earnings Beat Estimates, Company Reaffirms FY27 Outlook
+WLY: Moved +11.7% last session · Earnings before the open today · What John Wiley & Sons (WLY) Said on Its Q2 Earnings Call
+AGXI: Moved −35.8% last session
+APP: Moved +9.2% last session · AppLovin Shorted by Culper Research Over Alleged Scam Storefront Activity
+BB: Moved +6.8% last session
+BHVN: Moved −7.1% last session · Biohaven Insider Bought Shares Worth $4,475,189, According to a Recent SEC Filing
+CHTR: Moved +10.6% last session · Charter Soars 13%, Comcast Up 7% as AT&T CEO Calls Q4 “Typically Just Not a Great Broadband Quarter”
+CMCSA: Moved +8.0% last session · Charter Soars 13%, Comcast Up 7% as AT&T CEO Calls Q4 “Typically Just Not a Great Broadband Quarter”
+COGT: Moved −32.2% last session · Cogent Biosciences' Bezuclastinib Faces 'More Restrictive' FDA Safety Requirements, Wedbush Says
+CSCO: Moved +5.8% last session · Comcast Business Named Cisco’s Global Service Provider Partner of the Year as Analysts Recognize Its Leader…
+CYTK: Moved −11.8% last session · Cytokinetics Inks $585 Million Deal; Why Shares Crumbled, Erasing 28% Run
+DDOG: Moved +7.9% last session · Datadog vs. Okta: Which Tech Stock Is a Better Buy for 2027?
+DFTX: Moved −7.0% last session
+ERAS: Moved −9.0% last session
+EXTR: Moved +10.4% last session
+FRHC: Moved +16.8% last session · Kazakhstan's Freedom Holding says chip deal with Nvidia on track
+FSLY: Moved +8.6% last session · Is Fastly (FSLY) Outperforming Other Computer and Technology Stocks This Year?
+FTNT: Moved +9.2% last session · Why Fortinet Stock Rallied on Tuesday
+HPE: Moved +7.4% last session · Composable Infrastructure Market Forecast to Grow from $18.57 Billion (2026) to $104.01 Billion by 2032, Pr…
+IBM: Moved +6.4% last session · IBM's CEO has a blunt warning about your passwords and wallets
+IMNM: Moved −7.2% last session
+LEGN: Moved −7.1% last session
+LYCA: Moved −9.6% last session
+LYFT: Moved −8.3% last session · Lyft Downgraded to Sell Ahead of Two Strong Quarters
+MANU: Moved +16.7% last session · Manchester United Stock Surges as Saudi Takeover Interest Puts $10 Billion Valuation in Play
+MBX: Moved −13.3% last session
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
 INTC: short under 54.34 stop 55.46 2R 52.10 (89 sh)
