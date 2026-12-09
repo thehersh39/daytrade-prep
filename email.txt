@@ -1,55 +1,54 @@
-Day-trade prep for Tue 12/8 (levels from the Dec 7 close)
+Day-trade prep for Wed 12/9 (levels from the Dec 8 close)
 
 IN PLAY ON NEWS
-TOL: Reported after the close
-LULU: Earnings after the close today
-SAIL: Moved +10.9% last session · Earnings before the open today · SailPoint Soars 12% as AI-Driven ARR Tops $120 Million: CEO Calls Non-Human Identity Security “Non-Negotiable”
-THO: Moved −7.3% last session · Earnings before the open today · Thor Industries Sets Weak Guidance for Fiscal 2027 Amid Macro Headwinds; Shares Tumble
-UNFI: Moved +12.9% last session · Earnings before the open today · UNFI Stock Jumps As Q1 Earnings Beat Estimates, Company Reaffirms FY27 Outlook
-WLY: Moved +11.7% last session · Earnings before the open today · What John Wiley & Sons (WLY) Said on Its Q2 Earnings Call
-AGXI: Moved −35.8% last session
-APP: Moved +9.2% last session · AppLovin Shorted by Culper Research Over Alleged Scam Storefront Activity
-BB: Moved +6.8% last session
-BHVN: Moved −7.1% last session · Biohaven Insider Bought Shares Worth $4,475,189, According to a Recent SEC Filing
-CHTR: Moved +10.6% last session · Charter Soars 13%, Comcast Up 7% as AT&T CEO Calls Q4 “Typically Just Not a Great Broadband Quarter”
-CMCSA: Moved +8.0% last session · Charter Soars 13%, Comcast Up 7% as AT&T CEO Calls Q4 “Typically Just Not a Great Broadband Quarter”
-COGT: Moved −32.2% last session · Cogent Biosciences' Bezuclastinib Faces 'More Restrictive' FDA Safety Requirements, Wedbush Says
-CSCO: Moved +5.8% last session · Comcast Business Named Cisco’s Global Service Provider Partner of the Year as Analysts Recognize Its Leader…
-CYTK: Moved −11.8% last session · Cytokinetics Inks $585 Million Deal; Why Shares Crumbled, Erasing 28% Run
-DDOG: Moved +7.9% last session · Datadog vs. Okta: Which Tech Stock Is a Better Buy for 2027?
-DFTX: Moved −7.0% last session
-ERAS: Moved −9.0% last session
-EXTR: Moved +10.4% last session
-FRHC: Moved +16.8% last session · Kazakhstan's Freedom Holding says chip deal with Nvidia on track
-FSLY: Moved +8.6% last session · Is Fastly (FSLY) Outperforming Other Computer and Technology Stocks This Year?
-FTNT: Moved +9.2% last session · Why Fortinet Stock Rallied on Tuesday
-HPE: Moved +7.4% last session · Composable Infrastructure Market Forecast to Grow from $18.57 Billion (2026) to $104.01 Billion by 2032, Pr…
-IBM: Moved +6.4% last session · IBM's CEO has a blunt warning about your passwords and wallets
-IMNM: Moved −7.2% last session
-LEGN: Moved −7.1% last session
-LYCA: Moved −9.6% last session
-LYFT: Moved −8.3% last session · Lyft Downgraded to Sell Ahead of Two Strong Quarters
-MANU: Moved +16.7% last session · Manchester United Stock Surges as Saudi Takeover Interest Puts $10 Billion Valuation in Play
-MBX: Moved −13.3% last session
+AVGO: Earnings after the close today
+ADBE: Earnings after the close today
+AVAV: Moved +31.6% last session · Reported after the close · Cathie Wood’s ARK Held $33 Million of AeroVironment Before Earnings. The Stock Is Soaring 25% on a Record $…
+CHWY: Moved +28.2% last session · Earnings before the open today · Chewy Soars 28% on Third-Quarter Beat and Raised Full-Year Sales Outlook
+GME: Reported after the close
+LULU: Reported after the close
+NAVN: Moved +18.6% last session · Reported after the close · Navan (NAVN) Q3 2027 Earnings Call Transcript
+SNPS: Moved +6.8% last session · Reported after the close · Synopsys Soars 6% on Record $14 Billion Backlog: CEO Hails “Emergence of a New Synopsys”
+ALMR: Moved −6.4% last session
+AMPL: Moved −5.8% last session
+ATEN: Moved −5.4% last session · A10 Networks stock drops after $100M share offering announcement
+CAMT: Moved −7.6% last session
+CRCL: Moved +7.7% last session · Chardan Initiates Circle Internet Group at Neutral With $53 Price Target
+DNTH: Moved +12.5% last session · How Dianthus, Up 16%, Is Taking On Argenx's Second Big Act
+EAT: Moved −5.9% last session · Brinker International (EAT) Could Be 18% Below Fair Value After Analyst Upgrades
+FIGR: Moved −6.6% last session
+FROG: Moved −5.4% last session
+FRVO: Moved +8.5% last session · Fervo Energy Named to Inc.’s 2026 Best in Business List
+FSLY: Moved −6.3% last session · Fastly (FSLY) Climbs Rebounds 9.3%. Here’s Why
+GTLB: Moved −5.8% last session · GitLab Appoints Erin Brewer to Board of Directors
+KRMN: Moved +11.8% last session
+KTOS: Moved +5.9% last session · What Could Lift Kratos Stock From Here?
+MARA: Moved +14.7% last session · MARA Holdings (MARA) Sold Off With Bitcoin, Is The Stock Still Undervalued?
+MBX: Moved +58.2% last session · MBX Biosciences Adds More Than $850M To Market Cap — Here’s What Its Topline Phase 1 Obesity Trial Shows
+MDGL: Moved +8.7% last session · Madrigal Soars 9% as Rival Inventiva’s MASH Trial Reads “Cannot Be Reliably Interpreted”
+MOD: Moved +23.2% last session · Modexus stock soars on Samsung's $15 billion buyout
+NTSK: Moved −6.2% last session · Netskope Expanding Skylight Agent Action Control for AI Agents
+NU: Moved +8.0% last session · Nu Holdings Soars 7% on Doubled $2 Billion Buyback After First Investor Day
+NVMI: Moved −5.0% last session
+ORA: Moved −10.4% last session · Ormat Technologies Prices Upsized Offering of 7.1 Million Shares
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
-INTC: short under 54.34 stop 55.46 2R 52.10 (89 sh)
-SMCI: short under 22.72 stop 23.22 2R 21.72 (200 sh)
-MRK: short under 142.53 stop 143.62 2R 140.35 (91 sh)
-NFLX: short under 58.00 stop 58.47 2R 57.06 (212 sh)
-COP: short under 135.67 stop 136.56 2R 133.89 (112 sh)
-KO: long over 96.83 stop 96.39 2R 97.71 (227 sh)
-KO: short under 96.02 stop 96.46 2R 95.14 (227 sh)
-JNJ: long over 270.98 stop 269.49 2R 273.96 (67 sh)
-JNJ: short under 266.81 stop 268.30 2R 263.83 (67 sh)
-CVX: short under 211.87 stop 212.97 2R 209.67 (90 sh)
-IWM: short under 270.84 stop 272.21 2R 268.10 (72 sh)
-PG: long over 177.93 stop 177.28 2R 179.23 (153 sh)
-SOXX: short under 129.67 stop 131.17 2R 126.67 (66 sh)
-XLK: short under 156.07 stop 157.57 2R 153.07 (66 sh)
-AMZN: long over 257.90 stop 256.40 2R 260.90 (66 sh)
-AMZN: short under 254.10 stop 255.60 2R 251.10 (66 sh)
-ABBV: long over 292.01 stop 290.51 2R 295.01 (66 sh)
-ABBV: short under 288.52 stop 290.02 2R 285.52 (66 sh)
+GDX: short under 81.36 stop 82.23 2R 79.62 (114 sh)
+TOL: short under 136.27 stop 137.42 2R 133.97 (86 sh)
+LEN: long over 77.69 stop 76.92 2R 79.23 (129 sh)
+LEN: short under 75.63 stop 76.40 2R 74.09 (129 sh)
+PEP: long over 137.67 stop 136.98 2R 139.05 (144 sh)
+CB: long over 379.88 stop 378.43 2R 382.78 (68 sh)
+HAL: short under 31.25 stop 31.48 2R 30.79 (434 sh)
+XLY: long over 117.53 stop 116.85 2R 118.89 (147 sh)
+XOM: long over 163.36 stop 162.56 2R 164.96 (125 sh)
+XOM: short under 161.71 stop 162.51 2R 160.11 (125 sh)
+CVX: long over 213.56 stop 212.50 2R 215.68 (94 sh)
+CVX: short under 211.44 stop 212.50 2R 209.32 (94 sh)
+XLF: long over 56.45 stop 56.21 2R 56.93 (416 sh)
+XLV: long over 186.13 stop 185.28 2R 187.83 (117 sh)
+PG: long over 177.58 stop 176.93 2R 178.88 (153 sh)
+SO: long over 95.58 stop 95.22 2R 96.30 (277 sh)
+QCOM: short under 155.01 stop 156.51 2R 152.01 (66 sh)
 
 Full page: https://claude.ai/artifact/C9TorDzSY9gkZ4XNfr6wGL
