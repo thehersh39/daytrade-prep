@@ -3,50 +3,50 @@ Day-trade prep for Thu 12/10 (levels from the Dec 9 close)
 IN PLAY ON NEWS
 AVGO: Reported after the close
 COST: Earnings after the close today
-ADBE: Moved −5.7% last session · Reported after the close · ADBE Stock Drops 8% After-Hours As Sales Outlook Lags Expectations Amid Rising AI Rivals; Customers Want ‘B…
-MTN: Reported after the close
-PL: Moved +9.4% last session · Earnings after the close today · Wall Street Sees Planet Labs Hitting $30—And One Satellite Catalyst Explains Why
-AMPL: Moved −6.5% last session
-ATEN: Moved −6.5% last session
-AVAV: Moved +33.8% last session · AeroVironment Shares Soar 15% as Earnings Crush Estimates and Outlook Jumps
-BRC: Moved −6.9% last session
-CAMT: Moved −8.8% last session
-CBRS: Moved +10.2% last session
-CHWY: Moved +28.2% last session · Stock Market Today, Dec. 9: Chewy Stock Surges 28% as Earnings Beat and $1.25 Billion Buyback Ignite a Rally
-CIFR: Moved +14.7% last session
-CMG: Moved +6.9% last session · Chipotle Soars 6% on Bullish Bernstein Note: 2027 Outlook Could Leave Investors “Pleasantly Surprised”
-DNTH: Moved +21.0% last session · Dianthus Therapeutics Launches $300 Million Public Offering
-FROG: Moved −9.2% last session
-FRVO: Moved +12.3% last session · Why Is Fervo (FRVO) Up 0.4% Since Last Earnings Report?
-GTLB: Moved −7.8% last session
-IREN: Moved +7.0% last session · How Neocloud Capex Cuts At IREN (IREN) Have Changed Its Investment Story
-KRMN: Moved +11.6% last session
-LAZ: Moved −6.7% last session
-MARA: Moved +16.6% last session · Why Is Marathon Digital (MARA) Down 35.5% Since Last Earnings Report?
-MBX: Moved +64.1% last session · MBX Biosciences Launches $400 Million Public Offering of Shares
-MOD: Moved +22.7% last session · Update: Modexus Solutions Shares Rise After Agreeing to $14.5 Billion Takeover by Samsung Electronics
-NAVN: Moved +17.7% last session · Navan's strong 2028 outlook can lift shares further, Jefferies says
-NBIS: Moved +8.2% last session · Nebius Soars 6% on Canaccord’s $190 Target: Analyst Says AI Demand Is “Real And Still Compounding”
-NET: Moved −7.0% last session · Cloudflare Stock Falls After Claims of Service Failures. CFO Says They Have ‘No Merit.’
-NTSK: Moved −7.7% last session
-OKTA: Moved −6.7% last session · Okta’s Offerings in High Demand, Shares Gain 158% YTD
-ORA: Moved −9.7% last session · Ormat Technologies Sinks 10% on “Upsized” Stock Offering Days After Up to 1 GW Geothermal Deal
+ADBE: Reported after the close
+BIRK: Moved −21.8% last session · Earnings before the open today · Classic Birkenstock clog is a ‘monster’ holding back the US business, CEO says
+CIEN: Moved −12.5% last session · Earnings before the open today · Ciena Raises Outlook as AI-Networking Demand Outpaces Supply
+PL: Moved +8.1% last session · Earnings after the close today · Wall Street Sees Planet Labs Hitting $30—And One Satellite Catalyst Explains Why
+UEC: Moved −14.3% last session · Earnings before the open today · Uranium Energy Just Tumbled 16% Despite CEO Amir Adnani Calling Uranium Demand ‘the Strongest We Have Seen …
+BRC: Moved +6.6% last session · Brady Stock In Focus After Earnings Beat And $100 Million Buyback Expansion
+CAI: Moved −8.5% last session · AI in Biomarker Discovery Market Forecast to Grow from $1.9 Billion (2025) to $7.40 Billion by 2031, Profil…
+CAT: Moved −6.9% last session · Stock Market Midday, Dec. 10: Markets Slide on Inflation Data and Caterpillar Falls 6%
+COCO: Moved −9.0% last session
+GRAL: Moved −8.9% last session
+INIO: Moved −9.1% last session · Barclays Initiates Innio at Equalweight With $19 Price Target
+KNSA: Moved −7.7% last session · AC Immune stock jumps on $818M Kiniksa licensing deal
+NBIS: Moved −8.5% last session · Nebius Sinks 7% as Nvidia Flags Neocloud Financing Delays: Cramer Says “The Winnowing Out Is Beginning”
+POWL: Moved −10.8% last session · Does Powell Industries (POWL) Have the Potential to Rally 43.62% as Wall Street Analysts Expect?
+PRU: Moved −5.3% last session · Prudential Now Yields Nearly 5%. These 3 Insurance Stocks Offer Growing Income
+SBSW: Moved −9.8% last session
+SKYD: Moved +6.9% last session
+SMDS: Moved +5.4% last session
+TEM: Moved −10.0% last session · What Could Send Tempus AI Stock Higher From Here?
+TWST: Moved −8.7% last session
+VKTX: Moved +11.6% last session · VKTX Stock Jumps 13% on Rumors of Buyout Interest From AbbVie
+WRBY: Moved −8.3% last session
+XPEV: Moved +7.6% last session · XPeng Sets up Hong Kong R&D Centre Focused on Physical AI Research
+ABBV: North America Cancer Drugs Market Forecast to Grow from $104.23 Billion (2024) to $236.26 Billion by 2031, …
+AMAT: Applied Materials Is Down 56% From Its June High. TSMC’s CEO Says He’s Short of Tools. Time to Buy?
+CEG: Do Long Term Nuclear Contracts Change The Bull Case For Constellation Energy Stock?
+CVX: Chevron CEO sends stark warning about future fuel prices
+HAL: Produced Water Treatment Market Forecast to Grow from $6.92 Billion (2026) to $12.16 Billion by 2036, Profi…
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
-PG: long over 177.31 stop 176.67 2R 178.59 (156 sh)
-XHB: long over 103.91 stop 103.28 2R 105.17 (158 sh)
-XLI: long over 168.75 stop 167.83 2R 170.59 (108 sh)
+PHM: long over 128.49 stop 127.47 2R 130.53 (98 sh)
+PG: long over 177.32 stop 176.68 2R 178.60 (156 sh)
+XHB: long over 103.92 stop 103.29 2R 105.18 (158 sh)
+XLI: long over 168.76 stop 167.84 2R 170.60 (108 sh)
 LOW: long over 235.52 stop 234.09 2R 238.38 (69 sh)
 XLB: long over 51.92 stop 51.65 2R 52.46 (370 sh)
-RSP: long over 219.48 stop 218.63 2R 221.18 (117 sh)
+RSP: long over 219.49 stop 218.64 2R 221.19 (117 sh)
 XLRE: long over 44.26 stop 44.10 2R 44.58 (625 sh)
 ITB: long over 94.75 stop 94.14 2R 95.97 (163 sh)
-IGV: long over 102.69 stop 101.85 2R 104.37 (119 sh)
+IGV: long over 102.70 stop 101.86 2R 104.38 (119 sh)
 IGV: short under 100.17 stop 101.01 2R 98.49 (119 sh)
-PHM: long over 128.40 stop 127.39 2R 130.42 (99 sh)
 NFLX: short under 59.09 stop 59.57 2R 58.13 (208 sh)
 JPM: short under 308.24 stop 309.74 2R 305.24 (66 sh)
 MRK: short under 141.49 stop 142.51 2R 139.45 (98 sh)
-ABBV: long over 292.13 stop 290.63 2R 295.13 (66 sh)
+AAPL: long over 353.90 stop 352.40 2R 356.90 (66 sh)
 
 Full page: https://claude.ai/artifact/C9TorDzSY9gkZ4XNfr6wGL
