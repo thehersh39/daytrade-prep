@@ -1,52 +1,52 @@
-Day-trade prep for Fri 12/11 (levels from the Dec 9 close)
+Day-trade prep for Fri 12/11 (levels from the Dec 10 close)
 
 IN PLAY ON NEWS
-APLD: Moved −10.8% last session · TeraWulf Sinks 9%, Applied Digital Down 11% as Nvidia Flags Funding Risks for Neocloud Partners
-BIRK: Moved −23.0% last session · Birkenstock Holding (BIRK) Resets The Valuation Debate After Slower 2027 Growth Outlook
-BRC: Moved +5.0% last session · Brady Stock In Focus After Earnings Beat And $100 Million Buyback Expansion
-CAT: Moved −7.8% last session · Stock Market Today: Dow Tanks 1,500 Points On Inflation, AI Woes; Nvidia, Caterpillar Drop
-CIEN: Moved −11.6% last session · Ciena (CIEN) Stock Sinks As Q4 Results Expose Margin Strain
-DELL: Moved −6.8% last session · Michael Dell’s Stake in Dell Has Lost $62 Billion Since September. He Had Already Halved His Class C Shares
-FRHC: Moved +5.6% last session · S&P Affirms International Credit Ratings of Freedom Holding Corp. and Its Key Subsidiaries
-GPI: Moved +5.1% last session · Zacks Industry Outlook Highlights Lithia and Group 1 Automotive
-INIO: Moved −11.6% last session
-LYCA: Moved +5.2% last session
-NWL: Moved −10.3% last session
-POWL: Moved −12.0% last session · Powell Industries (POWL) Suffers a Larger Drop Than the General Market: Key Insights
-PPTA: Moved −10.5% last session · Is Perpetua Resources (TSX:PPTA) Above Fair Value Or Already Justified?
-SBSW: Moved −11.3% last session
-SKYD: Moved +7.4% last session · Market Chatter: Skydance Signs Exclusive Film, TV Deal With James Cameron
-SYM: Moved −10.2% last session · Symbotic shares fall after SoftBank sells $284M stake
-TEM: Moved −12.4% last session · Is Tempus AI (TEM) A Bargain On Its Arc Launch And Breast Cancer Research?
-UEC: Moved −15.8% last session · Uranium Energy Just Tumbled 16% Despite CEO Amir Adnani Calling Uranium Demand ‘the Strongest We Have Seen …
-URI: Moved −10.2% last session
-VKTX: Moved +15.6% last session · VKTX Stock Jumps 13% on Rumors of Buyout Interest From AbbVie
-VSEC: Moved −10.1% last session
-VSNT: Moved +5.4% last session
-WRBY: Moved −11.0% last session
-WSC: Moved −10.2% last session · WillScot Named Preferred Temporary Space Provider for NFL Stadium Renovation in North Carolina
-XPEV: Moved +7.2% last session · XPeng Sets up Hong Kong R&D Centre Focused on Physical AI Research
-AAPL: Warren Buffett's Favorite Tech Stock Was Apple. Here's What Berkshire's $76 Billion Stake Says Heading Into…
-ABBV: North America Cancer Drugs Market Forecast to Grow from $104.23 Billion (2024) to $236.26 Billion by 2031, …
-AVGO: Stock Market Today, Dec. 10: Broadcom Jumps on Strong Fiscal Q4 Results and AI Revenue Guidance
-CEG: Do Long Term Nuclear Contracts Change The Bull Case For Constellation Energy Stock?
-COST: Costco Wholesale Corp. Q1 2027 Earnings Call: Live Updates of $COST Earnings, Stock Forecast
+FIZZ: Moved −11.1% last session · Reported after the close · National Beverage Fiscal Q2 Earnings Fall, Revenue Rises; Shares Drop After Hours
+AAL: Moved +9.9% last session
+AERO: Moved +8.2% last session · Is Montana Aerospace (SWX:AERO) Still A Bargain On Earnings?
+AGLT: Moved +13.7% last session
+ALGT: Moved +11.3% last session
+ALK: Moved +11.7% last session · Why Alaska Air Stock Flew Higher Friday
+APLD: Moved −7.3% last session · Applied Digital (APLD) Lands $1 Billion AI Data Center Lease
+CIFR: Moved −8.3% last session · What Is Behind The Move In Cipher Digital Stock?
+CRGY: Moved −7.7% last session · UBS Adjusts Price Target on Crescent Energy to $16 From $18, Maintains Buy Rating
+DAL: Moved +7.4% last session
+DELL: Moved −8.9% last session · 2 Threats That Are Dragging Dell Stock Down
+GME: Moved −15.7% last session · GameStop Sinks on Planned Stock Offering. EBay Is the Prize It Wants.
+HP: Moved −8.6% last session · UBS Adjusts Price Target on Helmerich & Payne to $47 From $50, Maintains Buy Rating
+HWM: Moved +5.8% last session · Wells Fargo Upgrades Howmet Aerospace to Overweight From Equalweight, Price Target is $275
+IQMX: Moved +9.2% last session
+IREN: Moved −10.0% last session · IREN Is Down 64% in 2026. Its $4 Billion-Plus Run-Rate Target Is “Fully Contracted and Fully Funded.” Time …
+LTM: Moved +9.7% last session · LATAM Airlines November 2026 Traffic Improves Year Over Year
+MAAS: Moved +9.1% last session
+MMYT: Moved +10.8% last session
+MTDR: Moved −7.6% last session · UBS Adjusts Price Target on Matador Resources to $55 From $62, Keeps Neutral Rating
+NOG: Moved −8.9% last session
+PENG: Moved −7.0% last session · Can Penguin Solutions' Record Backlog Sustain Strong Revenue Growth?
+PFG: Moved −6.4% last session · Principal Financial Group outage: Is your retirement money safe?
+PTEN: Moved −9.0% last session · UBS Trims Price Target on Patterson-UTI Energy to $12.50 From $13.50, Keeps Neutral Rating
+SEZL: Moved +10.3% last session · 'Buy Now, Pay Later' Platform Sezzle Soars 130% And Wins Over Wall Street
+SHOP: Moved +5.8% last session · Dick's Sporting Goods vs. Shopify: One Stock Stands Out as the Better Buy
+SSL: Moved −8.6% last session
+TDW: Moved −7.8% last session · Tidewater stock drops 7% on CEO succession announcement
+TRLN: Moved +15.9% last session
+UAL: Moved +10.3% last session · Can Lower Oil Prices Change The Case For United Airlines Stock?
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
-PHM: long over 128.49 stop 127.47 2R 130.53 (98 sh)
-PG: long over 177.32 stop 176.68 2R 178.60 (156 sh)
-XHB: long over 103.92 stop 103.29 2R 105.18 (158 sh)
-XLI: long over 168.76 stop 167.84 2R 170.60 (108 sh)
-LOW: long over 235.52 stop 234.09 2R 238.38 (69 sh)
-XLB: long over 51.92 stop 51.65 2R 52.46 (370 sh)
-RSP: long over 219.49 stop 218.64 2R 221.19 (117 sh)
-XLRE: long over 44.26 stop 44.10 2R 44.58 (625 sh)
-ITB: long over 94.75 stop 94.14 2R 95.97 (163 sh)
-IGV: long over 102.70 stop 101.86 2R 104.38 (119 sh)
-IGV: short under 100.17 stop 101.01 2R 98.49 (119 sh)
-NFLX: short under 59.09 stop 59.57 2R 58.13 (208 sh)
-JPM: short under 308.24 stop 309.74 2R 305.24 (66 sh)
-MRK: short under 141.49 stop 142.51 2R 139.45 (98 sh)
-AAPL: long over 353.90 stop 352.40 2R 356.90 (66 sh)
+GDX: short under 78.37 stop 79.26 2R 76.59 (112 sh)
+SMCI: short under 22.02 stop 22.54 2R 20.98 (192 sh)
+INTC: short under 53.16 stop 54.27 2R 50.94 (90 sh)
+VST: short under 131.00 stop 132.47 2R 128.06 (68 sh)
+XLI: short under 162.24 stop 163.18 2R 160.36 (106 sh)
+LEN: short under 75.70 stop 76.47 2R 74.16 (129 sh)
+TOL: long over 141.27 stop 140.09 2R 143.63 (84 sh)
+TOL: short under 138.27 stop 139.45 2R 135.91 (84 sh)
+ITB: short under 90.87 stop 91.51 2R 89.59 (156 sh)
+SLB: short under 46.50 stop 46.90 2R 45.70 (250 sh)
+XHB: short under 99.72 stop 100.37 2R 98.42 (153 sh)
+XLF: short under 54.63 stop 54.88 2R 54.13 (400 sh)
+KO: long over 95.90 stop 95.47 2R 96.76 (232 sh)
+MSTR: short under 63.45 stop 64.95 2R 60.45 (66 sh)
+QCOM: short under 151.70 stop 153.20 2R 148.70 (66 sh)
 
 Full page: https://claude.ai/artifact/C9TorDzSY9gkZ4XNfr6wGL
