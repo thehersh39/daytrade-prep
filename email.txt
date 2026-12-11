@@ -1,36 +1,36 @@
-Day-trade prep for Thu 12/10 (levels from the Dec 9 close)
+Day-trade prep for Fri 12/11 (levels from the Dec 9 close)
 
 IN PLAY ON NEWS
-AVGO: Reported after the close
-COST: Earnings after the close today
-ADBE: Reported after the close
-BIRK: Moved −21.8% last session · Earnings before the open today · Classic Birkenstock clog is a ‘monster’ holding back the US business, CEO says
-CIEN: Moved −12.5% last session · Earnings before the open today · Ciena Raises Outlook as AI-Networking Demand Outpaces Supply
-PL: Moved +8.1% last session · Earnings after the close today · Wall Street Sees Planet Labs Hitting $30—And One Satellite Catalyst Explains Why
-UEC: Moved −14.3% last session · Earnings before the open today · Uranium Energy Just Tumbled 16% Despite CEO Amir Adnani Calling Uranium Demand ‘the Strongest We Have Seen …
-BRC: Moved +6.6% last session · Brady Stock In Focus After Earnings Beat And $100 Million Buyback Expansion
-CAI: Moved −8.5% last session · AI in Biomarker Discovery Market Forecast to Grow from $1.9 Billion (2025) to $7.40 Billion by 2031, Profil…
-CAT: Moved −6.9% last session · Stock Market Midday, Dec. 10: Markets Slide on Inflation Data and Caterpillar Falls 6%
-COCO: Moved −9.0% last session
-GRAL: Moved −8.9% last session
-INIO: Moved −9.1% last session · Barclays Initiates Innio at Equalweight With $19 Price Target
-KNSA: Moved −7.7% last session · AC Immune stock jumps on $818M Kiniksa licensing deal
-NBIS: Moved −8.5% last session · Nebius Sinks 7% as Nvidia Flags Neocloud Financing Delays: Cramer Says “The Winnowing Out Is Beginning”
-POWL: Moved −10.8% last session · Does Powell Industries (POWL) Have the Potential to Rally 43.62% as Wall Street Analysts Expect?
-PRU: Moved −5.3% last session · Prudential Now Yields Nearly 5%. These 3 Insurance Stocks Offer Growing Income
-SBSW: Moved −9.8% last session
-SKYD: Moved +6.9% last session
-SMDS: Moved +5.4% last session
-TEM: Moved −10.0% last session · What Could Send Tempus AI Stock Higher From Here?
-TWST: Moved −8.7% last session
-VKTX: Moved +11.6% last session · VKTX Stock Jumps 13% on Rumors of Buyout Interest From AbbVie
-WRBY: Moved −8.3% last session
-XPEV: Moved +7.6% last session · XPeng Sets up Hong Kong R&D Centre Focused on Physical AI Research
+APLD: Moved −10.8% last session · TeraWulf Sinks 9%, Applied Digital Down 11% as Nvidia Flags Funding Risks for Neocloud Partners
+BIRK: Moved −23.0% last session · Birkenstock Holding (BIRK) Resets The Valuation Debate After Slower 2027 Growth Outlook
+BRC: Moved +5.0% last session · Brady Stock In Focus After Earnings Beat And $100 Million Buyback Expansion
+CAT: Moved −7.8% last session · Stock Market Today: Dow Tanks 1,500 Points On Inflation, AI Woes; Nvidia, Caterpillar Drop
+CIEN: Moved −11.6% last session · Ciena (CIEN) Stock Sinks As Q4 Results Expose Margin Strain
+DELL: Moved −6.8% last session · Michael Dell’s Stake in Dell Has Lost $62 Billion Since September. He Had Already Halved His Class C Shares
+FRHC: Moved +5.6% last session · S&P Affirms International Credit Ratings of Freedom Holding Corp. and Its Key Subsidiaries
+GPI: Moved +5.1% last session · Zacks Industry Outlook Highlights Lithia and Group 1 Automotive
+INIO: Moved −11.6% last session
+LYCA: Moved +5.2% last session
+NWL: Moved −10.3% last session
+POWL: Moved −12.0% last session · Powell Industries (POWL) Suffers a Larger Drop Than the General Market: Key Insights
+PPTA: Moved −10.5% last session · Is Perpetua Resources (TSX:PPTA) Above Fair Value Or Already Justified?
+SBSW: Moved −11.3% last session
+SKYD: Moved +7.4% last session · Market Chatter: Skydance Signs Exclusive Film, TV Deal With James Cameron
+SYM: Moved −10.2% last session · Symbotic shares fall after SoftBank sells $284M stake
+TEM: Moved −12.4% last session · Is Tempus AI (TEM) A Bargain On Its Arc Launch And Breast Cancer Research?
+UEC: Moved −15.8% last session · Uranium Energy Just Tumbled 16% Despite CEO Amir Adnani Calling Uranium Demand ‘the Strongest We Have Seen …
+URI: Moved −10.2% last session
+VKTX: Moved +15.6% last session · VKTX Stock Jumps 13% on Rumors of Buyout Interest From AbbVie
+VSEC: Moved −10.1% last session
+VSNT: Moved +5.4% last session
+WRBY: Moved −11.0% last session
+WSC: Moved −10.2% last session · WillScot Named Preferred Temporary Space Provider for NFL Stadium Renovation in North Carolina
+XPEV: Moved +7.2% last session · XPeng Sets up Hong Kong R&D Centre Focused on Physical AI Research
+AAPL: Warren Buffett's Favorite Tech Stock Was Apple. Here's What Berkshire's $76 Billion Stake Says Heading Into…
 ABBV: North America Cancer Drugs Market Forecast to Grow from $104.23 Billion (2024) to $236.26 Billion by 2031, …
-AMAT: Applied Materials Is Down 56% From Its June High. TSMC’s CEO Says He’s Short of Tools. Time to Buy?
+AVGO: Stock Market Today, Dec. 10: Broadcom Jumps on Strong Fiscal Q4 Results and AI Revenue Guidance
 CEG: Do Long Term Nuclear Contracts Change The Bull Case For Constellation Energy Stock?
-CVX: Chevron CEO sends stark warning about future fuel prices
-HAL: Produced Water Treatment Market Forecast to Grow from $6.92 Billion (2026) to $12.16 Billion by 2036, Profi…
+COST: Costco Wholesale Corp. Q1 2027 Earnings Call: Live Updates of $COST Earnings, Stock Forecast
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
 PHM: long over 128.49 stop 127.47 2R 130.53 (98 sh)
