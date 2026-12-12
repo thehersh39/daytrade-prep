@@ -1,36 +1,36 @@
-Day-trade prep for Fri 12/11 (levels from the Dec 10 close)
+Day-trade prep for Mon 12/14 (levels from the Dec 10 close)
 
 IN PLAY ON NEWS
-FIZZ: Moved −11.1% last session · Reported after the close · National Beverage Fiscal Q2 Earnings Fall, Revenue Rises; Shares Drop After Hours
-AAL: Moved +9.9% last session
-AERO: Moved +8.2% last session · Is Montana Aerospace (SWX:AERO) Still A Bargain On Earnings?
-AGLT: Moved +13.7% last session
-ALGT: Moved +11.3% last session
-ALK: Moved +11.7% last session · Why Alaska Air Stock Flew Higher Friday
-APLD: Moved −7.3% last session · Applied Digital (APLD) Lands $1 Billion AI Data Center Lease
-CIFR: Moved −8.3% last session · What Is Behind The Move In Cipher Digital Stock?
-CRGY: Moved −7.7% last session · UBS Adjusts Price Target on Crescent Energy to $16 From $18, Maintains Buy Rating
-DAL: Moved +7.4% last session
-DELL: Moved −8.9% last session · 2 Threats That Are Dragging Dell Stock Down
-GME: Moved −15.7% last session · GameStop Sinks on Planned Stock Offering. EBay Is the Prize It Wants.
-HP: Moved −8.6% last session · UBS Adjusts Price Target on Helmerich & Payne to $47 From $50, Maintains Buy Rating
-HWM: Moved +5.8% last session · Wells Fargo Upgrades Howmet Aerospace to Overweight From Equalweight, Price Target is $275
-IQMX: Moved +9.2% last session
-IREN: Moved −10.0% last session · IREN Is Down 64% in 2026. Its $4 Billion-Plus Run-Rate Target Is “Fully Contracted and Fully Funded.” Time …
-LTM: Moved +9.7% last session · LATAM Airlines November 2026 Traffic Improves Year Over Year
-MAAS: Moved +9.1% last session
-MMYT: Moved +10.8% last session
-MTDR: Moved −7.6% last session · UBS Adjusts Price Target on Matador Resources to $55 From $62, Keeps Neutral Rating
-NOG: Moved −8.9% last session
-PENG: Moved −7.0% last session · Can Penguin Solutions' Record Backlog Sustain Strong Revenue Growth?
-PFG: Moved −6.4% last session · Principal Financial Group outage: Is your retirement money safe?
-PTEN: Moved −9.0% last session · UBS Trims Price Target on Patterson-UTI Energy to $12.50 From $13.50, Keeps Neutral Rating
-SEZL: Moved +10.3% last session · 'Buy Now, Pay Later' Platform Sezzle Soars 130% And Wins Over Wall Street
-SHOP: Moved +5.8% last session · Dick's Sporting Goods vs. Shopify: One Stock Stands Out as the Better Buy
-SSL: Moved −8.6% last session
-TDW: Moved −7.8% last session · Tidewater stock drops 7% on CEO succession announcement
-TRLN: Moved +15.9% last session
-UAL: Moved +10.3% last session · Can Lower Oil Prices Change The Case For United Airlines Stock?
+FIZZ: Moved −11.2% last session · Reported after the close · National Beverage Fiscal Q2 Earnings Fall, Revenue Rises; Shares Drop After Hours
+AAL: Moved +9.3% last session · Stock Market Today, Dec. 11: American Airlines Soars Nearly 10% as Oil Hits a Four-Month Low
+AGLT: Moved +14.1% last session
+ALGT: Moved +10.6% last session
+ALK: Moved +11.5% last session · Why Alaska Air Stock Flew Higher Friday
+ARQT: Moved +9.0% last session
+CIFR: Moved −10.3% last session · What Is Behind The Move In Cipher Digital Stock?
+CRGY: Moved −9.5% last session · UBS Adjusts Price Target on Crescent Energy to $16 From $18, Maintains Buy Rating
+DAL: Moved +6.8% last session · Delta Stock And Other Airlines to Watch as Oil Prices Ease
+DOW: Moved −5.2% last session · Dow Inc. (DOW) Stock Falls Amid Market Uptick: What Investors Need to Know
+GME: Moved −17.6% last session · Dan Ives Says GameStop's 600 Million-Share Offering Could Bring eBay to the Negotiating Table
+HBAN: Moved −6.6% last session · Huntington investigates claim that hackers breached systems
+HP: Moved −9.4% last session · Why Helmerich & Payne Plunged Today
+IREN: Moved −12.2% last session · IREN Is Down 64% in 2026. Its $4 Billion-Plus Run-Rate Target Is “Fully Contracted and Fully Funded.” Time …
+LSCC: Moved +9.0% last session · Lattice Wins 2026 Global Semiconductor Alliance Award
+LTM: Moved +9.8% last session · LATAM Airlines Soars 10%, United Up 10% as Sinking Oil Prices Lift Airline Stocks
+MMYT: Moved +13.2% last session
+MTDR: Moved −9.7% last session · UBS Adjusts Price Target on Matador Resources to $55 From $62, Keeps Neutral Rating
+MUR: Moved −9.5% last session · UBS Adjusts Price Target on Murphy Oil to $34 From $40, Keeps Neutral Rating
+NOG: Moved −9.4% last session
+NOW: Moved −5.5% last session · ServiceNow AI Use Surges 13-Fold as CFO Backs $30 Billion Revenue Goal
+OKE: Moved −5.3% last session · Constellation Brands or ONEOK: I Can Only Pick One Dividend Stock for the Next 10 Years. Here’s Mine
+PFG: Moved −8.6% last session · 3 Cybersecurity Stocks in Focus After Principal Financial Login Outage
+PTEN: Moved −10.0% last session · UBS Trims Price Target on Patterson-UTI Energy to $12.50 From $13.50, Keeps Neutral Rating
+RIVN: Moved +8.8% last session · Zero To Sixty: Tesla And SpaceX Call Off Merger, Rivian Unveils Uber Robotaxi With Lost-Item Cameras And Lu…
+SEZL: Moved +9.9% last session · 'Buy Now, Pay Later' Platform Sezzle Soars 130% And Wins Over Wall Street
+SHOP: Moved +10.3% last session · Stock Market Today, Dec. 11: Shopify Jumps on Strong Holiday Sales Momentum and Broadening Growth
+SM: Moved −8.9% last session · UBS Adjusts Price Target on SM Energy to $47 From $50, Keeps Buy Rating
+SSL: Moved −10.2% last session
+TALO: Moved −8.9% last session
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
 GDX: short under 78.37 stop 79.26 2R 76.59 (112 sh)
