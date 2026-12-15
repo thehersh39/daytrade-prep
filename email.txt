@@ -1,53 +1,52 @@
-Day-trade prep for Tue 12/15 (levels from the Dec 14 close)
+Day-trade prep for Wed 12/16 (levels from the Dec 15 close)
 
 IN PLAY ON NEWS
-ORCL: Reported after the close
-BA: Moved −5.4% last session · Boeing lands $19.5 billion aircraft deal, but there's a catch
-BMY: Moved −8.4% last session · Bristol-Myers Shares Fall After Milvexian Misses Goal in Stroke Trial
-BRVE: Moved +24.4% last session
-CMG: Moved −5.8% last session · CMG Stock Edges Up Overnight: Chipotle Mexican Grill Removes ‘Non-Stick’ Grill Surface To Win ‘Guests’ Trus…
-COAG: Moved +9.7% last session · Hemab Therapeutics Says Sutacimig Increases Blood Clotting Activity, Presents Preclinical HMB-003 Data
-CRSP: Moved −8.3% last session · CRISPR Therapeutics (CRSP) is Suddenly Under Pressure. What Sent Investors Running?
-CTRI: Moved +7.3% last session · Centuri (CTRI) Stock May Be 38% Undervalued On Icahn Stake Sale
-DDOG: Moved +6.4% last session · Datadog Soars 8%, Snowflake Up 5% as Software Stocks Rebound Without Company News
-DHT: Moved −7.1% last session
-ECO: Moved −7.6% last session · Buy the Dip in These Shipping Stocks Following Their Massive Dividends: ECO, INSW
-FRO: Moved −7.1% last session
-FRVO: Moved +6.8% last session
-HAFN: Moved −7.0% last session
-HIMS: Moved −6.7% last session · Hims & Hers Stock Paces Worst Year Ever as Rivals Close In
-IQMX: Moved +20.2% last session
-LKFT: Moved −9.3% last session · Lakefront Biotherapeutics Targets 2027 Registrational Studies After Autoimmune Drug Responses
-LNC: Moved +7.4% last session · Better Dividend Stock: RLI vs. Lincoln National
-LQDA: Moved +8.2% last session
-MAAS: Moved +12.9% last session
-MSGR: Moved −6.7% last session
-NWL: Moved −7.6% last session
-ORKA: Moved +16.3% last session · Oruka Therapeutics Proposes $500 Million Stock Offering
-PCG: Moved +6.2% last session
-PRM: Moved +11.5% last session · Perimeter Set to Join S&P SmallCap 600; Shares Rise
-SKYD: Moved +9.6% last session · ‘DunesDay’ Hype Builds as AMC and Skydance Brace for Double Debut
-SLS: Moved −14.5% last session · SELLAS Life (SLS) Faces a Tough Road. Did Its Trial Results Disappoint?
-TARS: Moved +6.1% last session
-TTWO: Moved −9.4% last session · Take-Two Interactive (TTWO) Gets Hammered on Wall Street. This AI Model Has Investors Worried
-USAR: Moved −15.2% last session · Dow, S&P 500, Nasdaq Futures Climb Overnight As Oracle Results Lift Sentiment Ahead Of PPI Data — ORCL, NFL…
+LEN: Earnings after the close today
+HEI: Reported after the close
+NDSN: Reported after the close
+WOR: Reported after the close
+ABVX: Moved +8.5% last session · Abivax earnings analysis: questions answered and next catalysts
+ACI: Moved −11.2% last session · Albertsons Shares Fall After Wells Fargo Downgrade
+BRVE: Moved −6.8% last session
+CELC: Moved +7.1% last session
+CNK: Moved −7.5% last session
+FSLY: Moved +8.7% last session · Axon Enterprise vs. Fastly: Which Stock Is a Better Buy for 2027?
+GRAL: Moved −11.2% last session · Grail Wins Approval For Cancer-Detecting Blood Test; Why The Stock Looks Gory
+HGV: Moved −7.8% last session
+HSAI: Moved +8.2% last session
+INFQ: Moved +7.3% last session
+IQMX: Moved +9.3% last session
+KB: Moved −7.2% last session · KB Financial Stocks Fall 7.14% in Seoul as Korea's Yield Curve Inverts
+KSS: Moved −7.6% last session
+KVYO: Moved −7.4% last session
+LIFE: Moved +7.5% last session
+LMND: Moved +8.5% last session · How Lemonade (LMND) More Than Doubled Premiums in Force With 50 Fewer Employees
+LYFT: Moved −5.0% last session
+MANE: Moved +14.3% last session · MANE Stock Clocks Double-Digit Gains After Rival Absci’s Hair-Loss Data: Citi Says It Won’t Change The Long…
+NET: Moved +10.3% last session · Cloudflare Makes Strategic Pivot In $8.6 Billion AI Compute Deal. Here's What Investors Should Know.
+ORCL: Moved +9.9% last session · Stock Market Today, Dec. 15: Oracle Jumps on Strong Fiscal Q2 Results and Raised Guidance
+QNT: Moved +7.1% last session · Inside Quantinuum’s $40 Million Bet to Mass-Produce Quantum Computers
+RBRK: Moved +7.3% last session
+RGTI: Moved +7.1% last session · Not IonQ. Not Rigetti Computing. This Magnificent Quantum Computing Stock Is the One I'd Buy and Hold Throu…
+RLAY: Moved +16.5% last session · Relay Therapeutics Stocks Jump 14.79% on 75% Response Rate and FDA Accelerated Approval Path
+SHG: Moved −7.9% last session · SHG or NABZY: Which Is the Better Value Stock Right Now?
+SHOO: Moved −6.6% last session
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
-SMCI: short under 21.16 stop 21.59 2R 20.30 (232 sh)
-LEN: short under 72.62 stop 73.41 2R 71.04 (126 sh)
-HAL: short under 26.75 stop 27.02 2R 26.21 (370 sh)
-VST: long over 130.08 stop 128.70 2R 132.84 (72 sh)
-VST: short under 125.35 stop 126.73 2R 122.59 (72 sh)
-TOL: short under 132.74 stop 133.97 2R 130.28 (81 sh)
-NFLX: short under 58.88 stop 59.41 2R 57.82 (188 sh)
-SLB: short under 42.63 stop 43.02 2R 41.85 (256 sh)
-XLK: short under 153.09 stop 154.38 2R 150.51 (77 sh)
-PEP: long over 139.25 stop 138.57 2R 140.61 (147 sh)
-XLE: short under 58.19 stop 58.51 2R 57.55 (312 sh)
-XOM: short under 150.67 stop 151.50 2R 149.01 (120 sh)
-OXY: short under 49.10 stop 49.43 2R 48.44 (303 sh)
-IWM: short under 260.81 stop 261.99 2R 258.45 (84 sh)
-XLU: long over 42.51 stop 42.35 2R 42.83 (625 sh)
-XLU: short under 41.91 stop 42.07 2R 41.59 (625 sh)
+SMCI: short under 21.04 stop 21.44 2R 20.24 (250 sh)
+HOOD: short under 63.88 stop 64.90 2R 61.84 (98 sh)
+INTC: short under 51.26 stop 52.16 2R 49.46 (111 sh)
+VST: long over 132.05 stop 130.68 2R 134.79 (72 sh)
+VST: short under 128.09 stop 129.46 2R 125.35 (72 sh)
+GDX: short under 76.27 stop 77.07 2R 74.67 (125 sh)
+NFLX: short under 57.93 stop 58.45 2R 56.89 (192 sh)
+DHI: short under 134.33 stop 135.51 2R 131.97 (84 sh)
+TOL: short under 128.87 stop 130.12 2R 126.37 (80 sh)
+IGV: short under 95.63 stop 96.39 2R 94.11 (131 sh)
+XLK: short under 151.89 stop 153.11 2R 149.45 (81 sh)
+XOM: short under 146.38 stop 147.25 2R 144.64 (114 sh)
+CVX: short under 191.27 stop 192.38 2R 189.05 (90 sh)
+OXY: short under 47.64 stop 47.98 2R 46.96 (294 sh)
+IWM: short under 256.35 stop 257.54 2R 253.97 (84 sh)
 
 Full page: https://claude.ai/artifact/C9TorDzSY9gkZ4XNfr6wGL
