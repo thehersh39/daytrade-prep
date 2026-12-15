@@ -1,53 +1,53 @@
-Day-trade prep for Mon 12/14 (levels from the Dec 11 close)
+Day-trade prep for Tue 12/15 (levels from the Dec 14 close)
 
 IN PLAY ON NEWS
-ORCL: Earnings after the close today
-BMY: Moved −9.4% last session · Bristol-Myers Squibb's Milvexian Phase 3 Stroke Miss an 'Efficacy Disappointment' Despite Reassuring Bleedi…
-BRVE: Moved +17.7% last session
-CMG: Moved −6.0% last session · Chipotle deploys AI forecast tool, creates AI exec role
-COGT: Moved +6.3% last session · Cogent Biosciences Says Bezuclastinib Improves Nonadvanced Systemic Mastocytosis Symptoms
-CRSP: Moved −6.8% last session · CRISPR Therapeutics Presents Clinical Data for Zugocabtagene Geleucel (Zugo-cel) in Relapsed or Refractory …
-CTRI: Moved +7.8% last session · UBS Upgrades Centuri to Buy From Neutral, Price Target is $29
-DDOG: Moved +8.0% last session · Value Is “Not in Writing the Code Anymore,” Says Datadog’s CEO. That Plays to Datadog’s Strength
-GCT: Moved −6.1% last session · GCT or RCAT: Which Technology Services Stock Is Worth Buying Now?
-HIMS: Moved −8.1% last session · Barclays Downgrades Hims & Hers Health to Equalweight From Overweight, Price Target $14
-IQMX: Moved +18.3% last session · IQM Quantum Computers Oyj (HLSE:IQMX) Lands UK ProQure Lead Role After €82.53 Million Raise
-KEP: Moved +7.0% last session
+ORCL: Reported after the close
+BA: Moved −5.4% last session · Boeing lands $19.5 billion aircraft deal, but there's a catch
+BMY: Moved −8.4% last session · Bristol-Myers Shares Fall After Milvexian Misses Goal in Stroke Trial
+BRVE: Moved +24.4% last session
+CMG: Moved −5.8% last session · CMG Stock Edges Up Overnight: Chipotle Mexican Grill Removes ‘Non-Stick’ Grill Surface To Win ‘Guests’ Trus…
+COAG: Moved +9.7% last session · Hemab Therapeutics Says Sutacimig Increases Blood Clotting Activity, Presents Preclinical HMB-003 Data
+CRSP: Moved −8.3% last session · CRISPR Therapeutics (CRSP) is Suddenly Under Pressure. What Sent Investors Running?
+CTRI: Moved +7.3% last session · Centuri (CTRI) Stock May Be 38% Undervalued On Icahn Stake Sale
+DDOG: Moved +6.4% last session · Datadog Soars 8%, Snowflake Up 5% as Software Stocks Rebound Without Company News
+DHT: Moved −7.1% last session
+ECO: Moved −7.6% last session · Buy the Dip in These Shipping Stocks Following Their Massive Dividends: ECO, INSW
+FRO: Moved −7.1% last session
+FRVO: Moved +6.8% last session
+HAFN: Moved −7.0% last session
+HIMS: Moved −6.7% last session · Hims & Hers Stock Paces Worst Year Ever as Rivals Close In
+IQMX: Moved +20.2% last session
 LKFT: Moved −9.3% last session · Lakefront Biotherapeutics Targets 2027 Registrational Studies After Autoimmune Drug Responses
-LNC: Moved +8.2% last session · Better Dividend Stock: RLI vs. Lincoln National
-LQDA: Moved +7.1% last session · BofA Securities Adjusts Price Target on Liquidia to $71 From $54, Maintains Neutral Rating
-LSCC: Moved +7.5% last session · Lattice Semiconductor Stocks Jump 6.01% on Bank of America Upgrade
-LYCA: Moved +8.7% last session
-MSGR: Moved −6.5% last session · Seaport Downgrades MSG Rangers to Neutral From Buy, Removes $270 Price Target
-NWL: Moved −7.5% last session · Snowboard Equipment Manufacturing Market Forecast to Reach $2.4 Billion by 2035, Profiling Amer Sports, Ski…
-ORKA: Moved +19.4% last session · Oruka Scores A Whale Of A 'Home Run;' Is AbbVie Drenched?
-PRAX: Moved −5.7% last session
-PRM: Moved +12.9% last session · Perimeter Set to Join S&P SmallCap 600; Shares Rise
-PS: Moved −6.6% last session · Pershing Square Added to Russell 1000 Index
-PURR: Moved +7.6% last session
-SKYD: Moved +10.7% last session · Skydance (SKYD) Is Negotiating For New Casablanca Adaptation Rights
-SLS: Moved −15.8% last session · SLS Stock Clocks Worst Week In Over A Month — Sellas Vaccine Inventor Sells Shares, CEO Reflects On Drug De…
-TRN: Moved −5.8% last session
-TTWO: Moved −7.1% last session · Take-Two Stock Trades at 26.93X P/E: Should You Buy, Sell or Hold?
-USAR: Moved −14.8% last session · USA Rare Earth Announces $300M Share Offering And Fully Funded $650M 2027 Capital Plan
-USLM: Moved −8.8% last session
+LNC: Moved +7.4% last session · Better Dividend Stock: RLI vs. Lincoln National
+LQDA: Moved +8.2% last session
+MAAS: Moved +12.9% last session
+MSGR: Moved −6.7% last session
+NWL: Moved −7.6% last session
+ORKA: Moved +16.3% last session · Oruka Therapeutics Proposes $500 Million Stock Offering
+PCG: Moved +6.2% last session
+PRM: Moved +11.5% last session · Perimeter Set to Join S&P SmallCap 600; Shares Rise
+SKYD: Moved +9.6% last session · ‘DunesDay’ Hype Builds as AMC and Skydance Brace for Double Debut
+SLS: Moved −14.5% last session · SELLAS Life (SLS) Faces a Tough Road. Did Its Trial Results Disappoint?
+TARS: Moved +6.1% last session
+TTWO: Moved −9.4% last session · Take-Two Interactive (TTWO) Gets Hammered on Wall Street. This AI Model Has Investors Worried
+USAR: Moved −15.2% last session · Dow, S&P 500, Nasdaq Futures Climb Overnight As Oracle Results Lift Sentiment Ahead Of PPI Data — ORCL, NFL…
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
-HAL: short under 27.79 stop 28.05 2R 27.27 (384 sh)
-SLB: short under 43.99 stop 44.39 2R 43.19 (250 sh)
-VST: short under 125.28 stop 126.77 2R 122.30 (67 sh)
-XLE: short under 58.73 stop 59.05 2R 58.09 (312 sh)
-XLC: long over 111.77 stop 111.12 2R 113.07 (153 sh)
-JNJ: long over 261.94 stop 260.44 2R 264.94 (66 sh)
-JNJ: short under 256.99 stop 258.49 2R 253.99 (66 sh)
-XLB: short under 49.80 stop 50.07 2R 49.26 (370 sh)
-MRK: short under 138.97 stop 139.86 2R 137.19 (112 sh)
-XLY: long over 116.73 stop 116.13 2R 117.93 (166 sh)
-XLY: short under 114.90 stop 115.50 2R 113.70 (166 sh)
-XLI: short under 162.77 stop 163.63 2R 161.05 (116 sh)
-TLT: long over 82.15 stop 81.95 2R 82.55 (500 sh)
-COIN: short under 97.03 stop 98.53 2R 94.03 (66 sh)
-SOXX: short under 128.71 stop 130.21 2R 125.71 (66 sh)
-MSTR: short under 60.11 stop 61.61 2R 57.11 (66 sh)
+SMCI: short under 21.16 stop 21.59 2R 20.30 (232 sh)
+LEN: short under 72.62 stop 73.41 2R 71.04 (126 sh)
+HAL: short under 26.75 stop 27.02 2R 26.21 (370 sh)
+VST: long over 130.08 stop 128.70 2R 132.84 (72 sh)
+VST: short under 125.35 stop 126.73 2R 122.59 (72 sh)
+TOL: short under 132.74 stop 133.97 2R 130.28 (81 sh)
+NFLX: short under 58.88 stop 59.41 2R 57.82 (188 sh)
+SLB: short under 42.63 stop 43.02 2R 41.85 (256 sh)
+XLK: short under 153.09 stop 154.38 2R 150.51 (77 sh)
+PEP: long over 139.25 stop 138.57 2R 140.61 (147 sh)
+XLE: short under 58.19 stop 58.51 2R 57.55 (312 sh)
+XOM: short under 150.67 stop 151.50 2R 149.01 (120 sh)
+OXY: short under 49.10 stop 49.43 2R 48.44 (303 sh)
+IWM: short under 260.81 stop 261.99 2R 258.45 (84 sh)
+XLU: long over 42.51 stop 42.35 2R 42.83 (625 sh)
+XLU: short under 41.91 stop 42.07 2R 41.59 (625 sh)
 
 Full page: https://claude.ai/artifact/C9TorDzSY9gkZ4XNfr6wGL
