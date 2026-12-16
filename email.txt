@@ -2,35 +2,35 @@ Day-trade prep for Wed 12/16 (levels from the Dec 15 close)
 
 IN PLAY ON NEWS
 LEN: Earnings after the close today
-JBL: Premarket +20.8% · Earnings before the open today · Jabil stock surges on strong Q1 beat, raised outlook
-WOR: Premarket +16.0% · Reported after the close · Sandisk, STMicro, Marvell, Worthington, and More Stocks That Explain Today’s Market
-AMAT: Premarket +5.4% · The Zacks Analyst Blog Highlights Amazon, Morgan Stanley, Applied Materials and Alpha Pro Tech
-AMD: Premarket +7.1% · AMD's One-Month 22% Drop: What Would Its CEO Say?
-ARM: Premarket +6.6% · Arm Soars 6% as Oracle Beats and Says Its AI Build-Out Is “Fully Funded”
-ASML: Premarket +4.1% · ASML Holding (ENXTAM:ASML) Back In The Spotlight As Fair Value Debate Heats Up
-AVGO: Premarket +3.8% · Broadcom’s TrueSource Brings Continuous Security to the Open Source Data Engines Enterprises Run in Production
-INTC: Premarket +4.6% · Is Intel's Cash Pile Worth Your Smaller Slice?
-KLAC: Premarket +6.4% · KLA Insider Sold Shares Worth $3,168,925, According to a Recent SEC Filing
-LRCX: Premarket +5.1% · David Tepper Buys Lam Research as Druckenmiller Exits—One Billionaire Sees a Chip Trap
-MRVL: Premarket +5.2% · Is Marvell Stock Paying You Enough For The Risk?
-MU: Premarket +5.4% · Opinion: Micron’s 2026-27 Cash Could Buy Back “25% of Its Market Cap.” Every Dip Makes That Bigger
-QCOM: Premarket +3.0% · Qualcomm wraps up acquisition of aiMotive from Stellantis
-SNDK: Premarket +4.6% · Bernstein Adjusts Price Target on Sandisk Corporation to $160 From $375
-STX: Premarket +6.7% · “60% of All the Nearline” Bits Will Ship on UltraSMR, Says Western Digital’s CEO. Where Does That Leave Sea…
-TSM: Premarket +3.3%
-UNH: Premarket −3.5% · UnitedHealth Sets 2027 Guidance
-WDC: Premarket +5.6% · “60% of All the Nearline” Bits Will Ship on UltraSMR, Says Western Digital’s CEO. Where Does That Leave Sea…
-ABVX: Moved +8.5% last session · Is ABIVAX Société Anonyme (ENXTPA:ABVX) Undervalued As Investors Reassess Its Latest Results?
-ACI: Moved −11.2% last session · How Much More Could You Lose In Albertsons Stock?
-AG: Premarket −11.0% · First Majestic Silver to Acquire Endeavour Silver in $2.6 Billion Stock Deal
-ALKS: Premarket +14.3% · Alkermes Says Investigational OX2R Agonist Alixorexton Meets Endpoints in Mid-Stage Idiopathic Hypersomnia …
-ANT: Premarket +3.2%
-BRVE: Moved −6.8% last session
-CAT: Premarket +4.0% · Premarket movers: Caterpillar, Ciena Rise on analyst upgrades; Worthington soars
-CBRS: Premarket +9.1% · Cerebras Wins a Positive Call After Three Hyperscaler Deals
-CELC: Moved +7.1% last session
-CNK: Moved −7.5% last session
-CRDO: Premarket +6.7% · Credo Technology Group Holding (CRDO) Issued Fresh Guidance, Is The Stock Still Undervalued?
+HEI: Moved −6.4% last session · Reported after the close · HEICO Stock In Focus After Record Earnings And Acquisitions
+JBL: Moved +16.1% last session · Earnings before the open today · Jabil Stocks Surge 13.66% After Raising Fiscal 2027 AI Revenue Outlook to $27.6 Billion
+WOR: Moved +16.0% last session · Reported after the close · Worthington Enterprises Q2 Earnings Call Highlights
+AG: Moved −12.1% last session
+ALKS: Moved +24.6% last session · Alkermes pops on new data for sleep drug
+AXSM: Moved −10.0% last session · Axsome Sinks 10% as Chief Commercial Officer Resigns: RBC Calls Change “Optically Negative”
+BEAM: Moved −5.4% last session
+CBRS: Moved +13.2% last session · Why Cerebras Stock Is Soaring Today
+CIEN: Moved +10.9% last session · Premarket movers: Caterpillar, Ciena Rise on analyst upgrades; Worthington soars
+CLS: Moved +11.7% last session
+EXK: Moved +14.9% last session · First Majestic Silver to Acquire Endeavour in $2.6 Billion Deal, Enter Peru
+FLY: Moved −5.3% last session
+FRVO: Moved +24.4% last session · Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google
+GEV: Moved +7.8% last session
+GRAL: Moved +12.6% last session · Grail Wins Approval For Cancer-Detecting Blood Test; Why The Stock Looks Gory
+KRYS: Moved −5.3% last session · Krystal Biotech's Investigational Skin Disease Treatment Improves Painful Lesions
+LVS: Moved −5.3% last session · Citigroup Adjusts Las Vegas Sands Price Target to $45.40 From $60
+MAAS: Moved +10.0% last session
+MNSO: Moved −6.9% last session
+ORKA: Moved +13.8% last session · Oruka Therapeutics Soars 15% as “Upsized” $800 Million Offering Prices at $100
+PRAX: Moved −8.2% last session · Praxis Precision Medicines' Ulixacaltamide Outlook Intact, Oppenheimer Says
+RKLB: Moved −7.9% last session · Rocket Lab Lands a $591 Million Satellite Deal—Can It Turn the Stock Around?
+SLS: Moved −5.4% last session · SELLAS Life Sciences Group (SLS) Stock May Trade At A Premium After Phase 2 AML Results
+STM: Moved +9.0% last session · STMicroelectronics Stock Jumps on New Multibillion-Dollar AWS Deal
+TSEM: Moved +10.3% last session
+TTAN: Moved −7.3% last session
+TWST: Moved +10.7% last session
+TXG: Moved +14.1% last session · Spatial Genomics & Transcriptomics Market Forecast to Grow from $0.67 Billion (2026) to $1.23 Billion by 20…
+XENE: Moved +21.8% last session · Xenon bounces back with surprise win in depression study
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
 SMCI: short under 21.04 stop 21.44 2R 20.24 (250 sh)
