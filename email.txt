@@ -1,52 +1,58 @@
-Day-trade prep for Wed 12/16 (levels from the Dec 15 close)
+Day-trade prep for Thu 12/17 (levels from the Dec 16 close)
 
 IN PLAY ON NEWS
-LEN: Earnings after the close today
-HEI: Moved −6.4% last session · Reported after the close · HEICO Stock In Focus After Record Earnings And Acquisitions
-JBL: Moved +16.1% last session · Earnings before the open today · Jabil Stocks Surge 13.66% After Raising Fiscal 2027 AI Revenue Outlook to $27.6 Billion
-WOR: Moved +16.0% last session · Reported after the close · Worthington Enterprises Q2 Earnings Call Highlights
-AG: Moved −12.1% last session
-ALKS: Moved +24.6% last session · Alkermes pops on new data for sleep drug
-AXSM: Moved −10.0% last session · Axsome Sinks 10% as Chief Commercial Officer Resigns: RBC Calls Change “Optically Negative”
-BEAM: Moved −5.4% last session
-CBRS: Moved +13.2% last session · Why Cerebras Stock Is Soaring Today
-CIEN: Moved +10.9% last session · Premarket movers: Caterpillar, Ciena Rise on analyst upgrades; Worthington soars
-CLS: Moved +11.7% last session
-EXK: Moved +14.9% last session · First Majestic Silver to Acquire Endeavour in $2.6 Billion Deal, Enter Peru
-FLY: Moved −5.3% last session
-FRVO: Moved +24.4% last session · Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google
-GEV: Moved +7.8% last session
-GRAL: Moved +12.6% last session · Grail Wins Approval For Cancer-Detecting Blood Test; Why The Stock Looks Gory
-KRYS: Moved −5.3% last session · Krystal Biotech's Investigational Skin Disease Treatment Improves Painful Lesions
-LVS: Moved −5.3% last session · Citigroup Adjusts Las Vegas Sands Price Target to $45.40 From $60
-MAAS: Moved +10.0% last session
-MNSO: Moved −6.9% last session
-ORKA: Moved +13.8% last session · Oruka Therapeutics Soars 15% as “Upsized” $800 Million Offering Prices at $100
-PRAX: Moved −8.2% last session · Praxis Precision Medicines' Ulixacaltamide Outlook Intact, Oppenheimer Says
-RKLB: Moved −7.9% last session · Rocket Lab Lands a $591 Million Satellite Deal—Can It Turn the Stock Around?
-SLS: Moved −5.4% last session · SELLAS Life Sciences Group (SLS) Stock May Trade At A Premium After Phase 2 AML Results
-STM: Moved +9.0% last session · STMicroelectronics Stock Jumps on New Multibillion-Dollar AWS Deal
-TSEM: Moved +10.3% last session
-TTAN: Moved −7.3% last session
-TWST: Moved +10.7% last session
-TXG: Moved +14.1% last session · Spatial Genomics & Transcriptomics Market Forecast to Grow from $0.67 Billion (2026) to $1.23 Billion by 20…
-XENE: Moved +21.8% last session · Xenon bounces back with surprise win in depression study
+LEN: Premarket −8.0% · Reported after the close · Lennar: Fiscal Q4 Earnings Snapshot
+MU: Premarket +3.7% · Earnings after the close today · Stock market today: Dow, S&P 500, Nasdaq rise for second day with Lutnick hearing, Micron earnings on deck
+ACN: Earnings before the open today
+AMAT: Premarket +4.3% · Applied Materials Stock Gets An AI Sales Boost As Taiwan Demand Grows
+AMD: Premarket +4.3% · Stocks to Watch Recap: Anthropic, Jabil, Nvidia, AMD
+ARM: Premarket +5.2% · Arm’s Next Growth Opportunity Could Change Its 2027 Earnings Outlook
+ASML: Premarket +3.7% · Nvidia's secret weapon, ASML, is suddenly in trouble
+COIN: Premarket +4.4% · HOOD vs COIN pair trade: valuation gap, setup, and timing risks
+HOOD: Premarket +4.0% · Robinhood Markets, Inc. (HOOD) Ascends But Remains Behind Market: Some Facts to Note
+INTC: Premarket +3.4% · What Could Intel (INTC) Gain From Its AI Packaging And Arizona Fab Moves?
+KLAC: Premarket +4.3%
+LRCX: Premarket +5.1% · 28% Upside for Lam Research? Bank of America Thinks So, and Here’s How
+MRVL: Premarket +4.2% · Lumentum Soars 8% With Marvell as China Says Trump Is “Willing to Export More Chips”
+MSTR: Premarket +5.2% · BTC Rebounds Towards $45K: Strategy CEO Says ‘No Proof’ Quantum Computing Threatens Bitcoin – ‘Buy What Fea…
+NVDA: Premarket +5.0% · New York attorney general investigating Nvidia over affairs, Megaspeed relationship
+SMCI: Premarket +4.0% · Forget Nvidia: Super Micro Has More to Lose From Bloomberg’s Report on an Alibaba Executive’s Firm
+SNDK: Premarket +5.1% · MU, SNDK And SKHY Eye December Gains — JPMorgan Maps Out Bull And Bear Cases For Memory Chips Heading Into …
+STX: Premarket +4.1% · Seagate Technology vs. Unity: Why Stanley Druckenmiller Just Tripled One Bet and 5x’d the Other
+TSM: Premarket +3.0% · Here's Where I Think Taiwan Semiconductor Stock Will Be in 3 Years
+WDC: Premarket +4.5%
+AG: Moved −11.0% last session · First Majestic to acquire Endeavour Silver in $2.6bn deal
+ALKS: Moved +27.2% last session · Alkermes Insider Sold Shares Worth $1,330,088, According to a Recent SEC Filing
+AXSM: Moved −9.8% last session · Axsome Sinks 10% as Chief Commercial Officer Resigns: RBC Calls Change “Optically Negative”
+BETA: Moved −6.5% last session
+BMNR: Premarket +5.8%
+CBRS: Moved +17.1% last session · Cerebras (CBRS) Shares Take Off 17% as Analyst Goes Bullish
+CIEN: Premarket +3.7% · Ciena Soars 12% as Susquehanna Starts Coverage, Calls It One of AI’s “Major Beneficiaries”
+CLS: Premarket +4.0% · Celestica (TSX:CLS) Is Back In The Spotlight, What Has Investors Looking Closer?
+CRWV: Premarket +4.3% · CoreWeave (CRWV) Stock is on a Monster Run
+EXK: Moved +16.3% last session · First Majestic to acquire Endeavour Silver in $2.6bn deal
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
-SMCI: short under 21.04 stop 21.44 2R 20.24 (250 sh)
-HOOD: short under 63.88 stop 64.90 2R 61.84 (98 sh)
-INTC: short under 51.26 stop 52.16 2R 49.46 (111 sh)
-VST: long over 132.05 stop 130.68 2R 134.79 (72 sh)
-VST: short under 127.95 stop 129.32 2R 125.21 (72 sh)
-GDX: short under 76.26 stop 77.06 2R 74.66 (125 sh)
-NFLX: short under 57.93 stop 58.45 2R 56.89 (192 sh)
-DHI: short under 134.33 stop 135.51 2R 131.97 (84 sh)
-TOL: short under 128.82 stop 130.07 2R 126.32 (80 sh)
-IGV: short under 95.61 stop 96.37 2R 94.09 (131 sh)
-XLK: short under 151.89 stop 153.11 2R 149.45 (81 sh)
-XOM: short under 146.38 stop 147.25 2R 144.64 (114 sh)
-CVX: short under 191.27 stop 192.38 2R 189.05 (90 sh)
-OXY: short under 47.64 stop 47.98 2R 46.96 (294 sh)
-IWM: short under 256.35 stop 257.54 2R 253.97 (84 sh)
+LEN: short under 68.72 stop 69.43 2R 67.30 (140 sh)
+DHI: long over 133.85 stop 132.74 2R 136.07 (90 sh)
+DHI: short under 131.15 stop 132.26 2R 128.93 (90 sh)
+TOL: long over 128.92 stop 127.76 2R 131.24 (86 sh)
+TOL: short under 125.98 stop 127.14 2R 123.66 (86 sh)
+COP: short under 121.95 stop 122.77 2R 120.31 (121 sh)
+XLC: long over 109.01 stop 108.43 2R 110.17 (172 sh)
+WMT: long over 120.67 stop 120.04 2R 121.93 (158 sh)
+WMT: short under 118.95 stop 119.58 2R 117.69 (158 sh)
+KLAC: short under 137.28 stop 138.78 2R 134.28 (66 sh)
+KBH: short under 39.82 stop 40.23 2R 39.00 (243 sh)
+SLB: short under 41.63 stop 41.97 2R 40.95 (294 sh)
+PLTR: long over 184.09 stop 182.59 2R 187.09 (66 sh)
+PLTR: short under 177.18 stop 178.68 2R 174.18 (66 sh)
+NFLX: long over 59.87 stop 59.38 2R 60.85 (204 sh)
+NFLX: short under 58.50 stop 58.99 2R 57.52 (204 sh)
+PHM: long over 115.37 stop 114.37 2R 117.37 (100 sh)
+PHM: short under 113.07 stop 114.07 2R 111.07 (100 sh)
+JPM: short under 288.04 stop 289.54 2R 285.04 (66 sh)
+ITB: long over 85.66 stop 85.05 2R 86.88 (163 sh)
+ITB: short under 84.25 stop 84.86 2R 83.03 (163 sh)
 
 Full page: https://claude.ai/artifact/C9TorDzSY9gkZ4XNfr6wGL
