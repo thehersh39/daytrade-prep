@@ -1,36 +1,36 @@
 Day-trade prep for Thu 12/17 (levels from the Dec 16 close)
 
 IN PLAY ON NEWS
-LEN: Premarket −8.0% · Reported after the close · Lennar: Fiscal Q4 Earnings Snapshot
-MU: Premarket +3.7% · Earnings after the close today · Stock market today: Dow, S&P 500, Nasdaq rise for second day with Lutnick hearing, Micron earnings on deck
+LEN: Reported after the close
+MU: Earnings after the close today
 ACN: Earnings before the open today
-AMAT: Premarket +4.3% · Applied Materials Stock Gets An AI Sales Boost As Taiwan Demand Grows
-AMD: Premarket +4.3% · Stocks to Watch Recap: Anthropic, Jabil, Nvidia, AMD
-ARM: Premarket +5.2% · Arm’s Next Growth Opportunity Could Change Its 2027 Earnings Outlook
-ASML: Premarket +3.7% · Nvidia's secret weapon, ASML, is suddenly in trouble
-COIN: Premarket +4.4% · HOOD vs COIN pair trade: valuation gap, setup, and timing risks
-HOOD: Premarket +4.0% · Robinhood Markets, Inc. (HOOD) Ascends But Remains Behind Market: Some Facts to Note
-INTC: Premarket +3.4% · What Could Intel (INTC) Gain From Its AI Packaging And Arizona Fab Moves?
-KLAC: Premarket +4.3%
-LRCX: Premarket +5.1% · 28% Upside for Lam Research? Bank of America Thinks So, and Here’s How
-MRVL: Premarket +4.2% · Lumentum Soars 8% With Marvell as China Says Trump Is “Willing to Export More Chips”
-MSTR: Premarket +5.2% · BTC Rebounds Towards $45K: Strategy CEO Says ‘No Proof’ Quantum Computing Threatens Bitcoin – ‘Buy What Fea…
-NVDA: Premarket +5.0% · New York attorney general investigating Nvidia over affairs, Megaspeed relationship
-SMCI: Premarket +4.0% · Forget Nvidia: Super Micro Has More to Lose From Bloomberg’s Report on an Alibaba Executive’s Firm
-SNDK: Premarket +5.1% · MU, SNDK And SKHY Eye December Gains — JPMorgan Maps Out Bull And Bear Cases For Memory Chips Heading Into …
-STX: Premarket +4.1% · Seagate Technology vs. Unity: Why Stanley Druckenmiller Just Tripled One Bet and 5x’d the Other
-TSM: Premarket +3.0% · Here's Where I Think Taiwan Semiconductor Stock Will Be in 3 Years
-WDC: Premarket +4.5%
-AG: Moved −11.0% last session · First Majestic to acquire Endeavour Silver in $2.6bn deal
-ALKS: Moved +27.2% last session · Alkermes Insider Sold Shares Worth $1,330,088, According to a Recent SEC Filing
-AXSM: Moved −9.8% last session · Axsome Sinks 10% as Chief Commercial Officer Resigns: RBC Calls Change “Optically Negative”
-BETA: Moved −6.5% last session
-BMNR: Premarket +5.8%
-CBRS: Moved +17.1% last session · Cerebras (CBRS) Shares Take Off 17% as Analyst Goes Bullish
-CIEN: Premarket +3.7% · Ciena Soars 12% as Susquehanna Starts Coverage, Calls It One of AI’s “Major Beneficiaries”
-CLS: Premarket +4.0% · Celestica (TSX:CLS) Is Back In The Spotlight, What Has Investors Looking Closer?
-CRWV: Premarket +4.3% · CoreWeave (CRWV) Stock is on a Monster Run
-EXK: Moved +16.3% last session · First Majestic to acquire Endeavour Silver in $2.6bn deal
+CTAS: Earnings before the open today
+FDS: Earnings before the open today
+GIS: Earnings before the open today
+KMX: Moved +12.7% last session · Earnings before the open today · KMX vs CVNA: balance sheet and valuation comparison
+NKE: Earnings after the close today
+ALAB: Moved +10.1% last session · Is Astera Labs, Inc. (ALAB) Outperforming Other Computer and Technology Stocks This Year?
+ASTS: Moved +13.1% last session · SpaceX “Can’t Compete Without a Terrestrial Network,” Says Verizon’s CEO. That’s Still Good News for AST Sp…
+BE: Moved +10.4% last session · Bloom Energy Soars 9%, Vertiv Up 6% as AI Infrastructure Rally Extends Ahead of Micron Earnings
+BMNR: Moved +11.7% last session
+CIFR: Moved +21.4% last session
+CRWV: Moved +9.0% last session · What Matters Now For CoreWeave Stock After The Jump?
+FRVO: Moved +6.5% last session · US DOE backs Fervo’s geothermal expansion with conditional $4.8bn loan
+GLXY: Moved +11.2% last session · Galaxy's Texas Data Center Campus Gets 1.63 GW Base Load Confirmation
+GRAL: Moved −6.3% last session · GRAIL Prices Upsized $350M Offering Of Common Stock And Pre-Funded Warrants — Here’s Where The Proceeds Wil…
+INFQ: Moved +9.6% last session · Why Is Infleqtion, Inc. (INFQ) Up 20.7% Since Last Earnings Report?
+INIO: Moved +9.5% last session
+IREN: Moved +11.1% last session · IREN Stock Surges Premarket – Neocloud Firm’s First Nvidia B300-Powered Managed AI Cloud Deployment Goes Live
+MRNA: Moved +14.0% last session · Moderna Soars 14% on Vaccine Data: CEO Hails Promise “For the First Time in Another Tumor Type”
+NBIS: Moved +10.9% last session · Why Baird Just Hit Nebius Stock with a New Downgrade
+NVTS: Moved +12.6% last session · Navitas Semiconductor Has Lost 80% Since May. Could It Actually Climb 88%? Or Is Rosenblatt Totally Wrong?
+SITM: Moved +9.3% last session
+TEM: Moved +8.9% last session
+CB: Zacks Industry Outlook Highlights Berkshire Hathaway, Chubb, Progressive, Travelers Companies and Allstate
+LLY: Eli Lilly Expands PeptiDream Partnership With $65 Million Upfront Payment
+PEP: PepsiCo CEO faces leadership threat as shares rally
+PG: Procter & Gamble Stocks Move Lower Despite Piper Sandler Upgrade to Overweight
+PGR: Zacks Industry Outlook Highlights Berkshire Hathaway, Chubb, Progressive, Travelers Companies and Allstate
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
 LEN: short under 68.72 stop 69.43 2R 67.30 (140 sh)
