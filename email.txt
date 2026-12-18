@@ -1,36 +1,36 @@
 Day-trade prep for Fri 12/18 (levels from the Dec 17 close)
 
 IN PLAY ON NEWS
-MU: Premarket −5.4% · Reported after the close · Oracle, Micron Results Boost AI Sentiment — Nvidia Still Under Scanner As More CEO Affairs Come To Light
+MU: Reported after the close
+BB: Moved +14.9% last session · Reported after the close · BlackBerry Shares Fall 3.5% as Fourth-Quarter Revenue Guidance Misses Estimates Despite Q3 Earnings Beat
 CCL: Earnings before the open today
+DRI: Earnings before the open today
 NKE: Reported after the close
-ARM: Premarket −3.0% · Arm Holdings (ARM) Backs Open Source AI Hardware Standard For Robotics
-COIN: Premarket −3.1% · What The Bulls Got Wrong Before Coinbase Global Fell 61%
-MSTR: Premarket −4.5% · MSTR, HOOD, ASST Stocks Rally As Bitcoin Reclaims $45,000: Analyst Sees $50K In Sight, But Coinbase Executi…
-SNDK: Premarket −5.2% · Micron ‘Needed A Much Bigger Number, Buyback’, Jim Cramer Says As MU Stock Slides After Q1 Report And Drags…
-AGLT: Moved +23.8% last session · Agility Robotics (AGLT) Shares On Fire After $9B Market Opportunity
-ALAB: Moved +14.7% last session · Astera Labs (ALAB) Turns Heads as Xi-Trump Deal Fuels China Hopes
-ALGM: Moved +13.3% last session · Allegro MicroSystems (ALGM) Stock Looks Fully Priced After Its 31% Run
-ASTS: Moved +12.8% last session · SPCX Outruns PL And RKLB But Can’t Catch ASTS In This Week’s Space Race — YSS Trails By A Mile
-BMNR: Premarket −4.6% · Bitmine (BMNR) Is Suddenly Making Big Moves. Here’s What You Need to Know
-BRVE: Moved +13.3% last session
-CIFR: Moved +12.9% last session · Cipher CEO Calls Texas Data Center’s ERCOT Win ‘Extraordinarily Rare’ – CIFR Stock Surges
-CRDO: Moved +15.7% last session · Chip Stocks Enter Bull Market – CRDO, LSCC, COHR, MRVL Lead Year-End Rebound
-FA: Moved −6.2% last session
-GLXY: Moved +16.2% last session · Galaxy Digital (GLXY) Gets Double-Digit Boost as Data Center Inches Closer to Launch
-GRAL: Moved −8.5% last session · Grail's Galleri Approval Offset by Lowered Guidance, RBC Says
-INFQ: Moved +13.8% last session · Infleqtion (INFQ) Takes Off After Analyst Sees Bright Future
-KMX: Moved +13.9% last session · CarMax (KMX) Scores Big as Used Vehicle Sales Rebound
-MRNA: Moved +9.6% last session · Moderna (MRNA) Sees Bladder Cancer Vaccine Milestone In Interim Phase 2 Data
-MXL: Premarket −3.7% · Optical Revenue Outlook Could Change The Case For MaxLinear Stock (MXL)
-PENG: Premarket −3.2%
-PPC: Moved −5.2% last session · Pilgrim's Pride (PPC) Stock Sinks As Market Gains: What You Should Know
-SITM: Moved +13.9% last session
-SKYD: Moved +10.6% last session · ‘Dunesday’ Showdown Reveals What’s at Stake for Disney and Skydance
-AVGO: Broadcom CEO Hock Tan Just Delivered Terrible News for Nvidia Stock Investors
-COST: Costco Stock Cools as Jefferies Downgrades on Valuation. How to Play COST Here.
+ATEN: Moved +6.0% last session
+CHKP: Moved +5.6% last session
+CORZ: Moved +6.6% last session · CoreWeave Soars 9%, Nebius Up 10% on Anthropic’s $17 Billion Nvidia Chip Hunt
+IONQ: Moved +6.1% last session · IonQ Stock Outlook: Should You Consider Buying Ahead of 2027?
+KEP: Moved −5.9% last session
+KMX: Moved +8.4% last session · JPMorgan Upgrades CarMax to Overweight From Neutral, Price Target is $70
+NTSK: Moved +8.2% last session
+OKTA: Moved +5.2% last session · Okta vs. Fortinet: One AI Gatekeeper Surged 142% While the Other Faces a Valuation Ceiling
+PANW: Moved +5.3% last session · Palo Alto Networks (PANW) Plans Clutch Security Acquisition For AI Identity Risks
+QBTS: Moved +7.7% last session · Could D-Wave Quantum Actually Climb 130%? Or Is Needham Totally Wrong?
+QNT: Moved +9.3% last session
+RBRK: Moved +7.2% last session · Data Protection and Replication Software Market Forecast to Grow from $7.74 Billion (2026) to $10.61 Billio…
+RGTI: Moved +7.6% last session · Rigetti Computing Is Still Down 50% This Year Despite a 6% Gain Today Alongside IonQ. Can RGTI Stock Hit $1…
+S: Moved +6.1% last session
+SKHY: Moved −5.3% last session
 CVX: How Power Plant Approval At Chevron (CVX) Has Changed Its Investment Story
 DUK: A season of giving, a year of impact: Duke Energy Florida commits $1.5M to support 60+ local partners, part…
+GS: Goldman Stock Kept Pace After 4 Past Deal Peaks
+HD: Home Depot (HD) Names A New CEO, Is The Stock Still Cheap?
+KLAC: KLA (KLAC) Stock In Focus As $133 Billion Texas Fab Plan Lifts Demand Outlook
+LRCX: Lam Research Is Still Nearly 58% Off Its Peak After China Curbs—1 Hedge Fund Split Explains Why I Can’t Sto…
+NFLX: Netflix's World Cup Deal Could Reshape Subscription Model
+NVDA: Micron's disappointing guidance drags down Nvidia, Sandisk, and other chip stocks
+PGR: Progressive to Acquire Fetch Pet Insurance for $1.2 Billion
+PLTR: Is Palantir's Slowing Contract Growth a Warning Sign or a Misleading Metric?
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
 VST: long over 136.68 stop 135.27 2R 139.50 (70 sh)
