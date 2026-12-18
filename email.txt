@@ -1,58 +1,58 @@
-Day-trade prep for Thu 12/17 (levels from the Dec 16 close)
+Day-trade prep for Fri 12/18 (levels from the Dec 17 close)
 
 IN PLAY ON NEWS
-LEN: Reported after the close
-MU: Earnings after the close today
-ACN: Earnings before the open today
-CTAS: Earnings before the open today
-FDS: Earnings before the open today
-GIS: Earnings before the open today
-KMX: Moved +12.7% last session · Earnings before the open today · KMX vs CVNA: balance sheet and valuation comparison
-NKE: Earnings after the close today
-ALAB: Moved +10.1% last session · Is Astera Labs, Inc. (ALAB) Outperforming Other Computer and Technology Stocks This Year?
-ASTS: Moved +13.1% last session · SpaceX “Can’t Compete Without a Terrestrial Network,” Says Verizon’s CEO. That’s Still Good News for AST Sp…
-BE: Moved +10.4% last session · Bloom Energy Soars 9%, Vertiv Up 6% as AI Infrastructure Rally Extends Ahead of Micron Earnings
-BMNR: Moved +11.7% last session
-CIFR: Moved +21.4% last session
-CRWV: Moved +9.0% last session · What Matters Now For CoreWeave Stock After The Jump?
-FRVO: Moved +6.5% last session · US DOE backs Fervo’s geothermal expansion with conditional $4.8bn loan
-GLXY: Moved +11.2% last session · Galaxy's Texas Data Center Campus Gets 1.63 GW Base Load Confirmation
-GRAL: Moved −6.3% last session · GRAIL Prices Upsized $350M Offering Of Common Stock And Pre-Funded Warrants — Here’s Where The Proceeds Wil…
-INFQ: Moved +9.6% last session · Why Is Infleqtion, Inc. (INFQ) Up 20.7% Since Last Earnings Report?
-INIO: Moved +9.5% last session
-IREN: Moved +11.1% last session · IREN Stock Surges Premarket – Neocloud Firm’s First Nvidia B300-Powered Managed AI Cloud Deployment Goes Live
-MRNA: Moved +14.0% last session · Moderna Soars 14% on Vaccine Data: CEO Hails Promise “For the First Time in Another Tumor Type”
-NBIS: Moved +10.9% last session · Why Baird Just Hit Nebius Stock with a New Downgrade
-NVTS: Moved +12.6% last session · Navitas Semiconductor Has Lost 80% Since May. Could It Actually Climb 88%? Or Is Rosenblatt Totally Wrong?
-SITM: Moved +9.3% last session
-TEM: Moved +8.9% last session
-CB: Zacks Industry Outlook Highlights Berkshire Hathaway, Chubb, Progressive, Travelers Companies and Allstate
-LLY: Eli Lilly Expands PeptiDream Partnership With $65 Million Upfront Payment
-PEP: PepsiCo CEO faces leadership threat as shares rally
-PG: Procter & Gamble Stocks Move Lower Despite Piper Sandler Upgrade to Overweight
-PGR: Zacks Industry Outlook Highlights Berkshire Hathaway, Chubb, Progressive, Travelers Companies and Allstate
+MU: Premarket −5.4% · Reported after the close · Oracle, Micron Results Boost AI Sentiment — Nvidia Still Under Scanner As More CEO Affairs Come To Light
+CCL: Earnings before the open today
+NKE: Reported after the close
+ARM: Premarket −3.0% · Arm Holdings (ARM) Backs Open Source AI Hardware Standard For Robotics
+COIN: Premarket −3.1% · What The Bulls Got Wrong Before Coinbase Global Fell 61%
+MSTR: Premarket −4.5% · MSTR, HOOD, ASST Stocks Rally As Bitcoin Reclaims $45,000: Analyst Sees $50K In Sight, But Coinbase Executi…
+SNDK: Premarket −5.2% · Micron ‘Needed A Much Bigger Number, Buyback’, Jim Cramer Says As MU Stock Slides After Q1 Report And Drags…
+AGLT: Moved +23.8% last session · Agility Robotics (AGLT) Shares On Fire After $9B Market Opportunity
+ALAB: Moved +14.7% last session · Astera Labs (ALAB) Turns Heads as Xi-Trump Deal Fuels China Hopes
+ALGM: Moved +13.3% last session · Allegro MicroSystems (ALGM) Stock Looks Fully Priced After Its 31% Run
+ASTS: Moved +12.8% last session · SPCX Outruns PL And RKLB But Can’t Catch ASTS In This Week’s Space Race — YSS Trails By A Mile
+BMNR: Premarket −4.6% · Bitmine (BMNR) Is Suddenly Making Big Moves. Here’s What You Need to Know
+BRVE: Moved +13.3% last session
+CIFR: Moved +12.9% last session · Cipher CEO Calls Texas Data Center’s ERCOT Win ‘Extraordinarily Rare’ – CIFR Stock Surges
+CRDO: Moved +15.7% last session · Chip Stocks Enter Bull Market – CRDO, LSCC, COHR, MRVL Lead Year-End Rebound
+FA: Moved −6.2% last session
+GLXY: Moved +16.2% last session · Galaxy Digital (GLXY) Gets Double-Digit Boost as Data Center Inches Closer to Launch
+GRAL: Moved −8.5% last session · Grail's Galleri Approval Offset by Lowered Guidance, RBC Says
+INFQ: Moved +13.8% last session · Infleqtion (INFQ) Takes Off After Analyst Sees Bright Future
+KMX: Moved +13.9% last session · CarMax (KMX) Scores Big as Used Vehicle Sales Rebound
+MRNA: Moved +9.6% last session · Moderna (MRNA) Sees Bladder Cancer Vaccine Milestone In Interim Phase 2 Data
+MXL: Premarket −3.7% · Optical Revenue Outlook Could Change The Case For MaxLinear Stock (MXL)
+PENG: Premarket −3.2%
+PPC: Moved −5.2% last session · Pilgrim's Pride (PPC) Stock Sinks As Market Gains: What You Should Know
+SITM: Moved +13.9% last session
+SKYD: Moved +10.6% last session · ‘Dunesday’ Showdown Reveals What’s at Stake for Disney and Skydance
+AVGO: Broadcom CEO Hock Tan Just Delivered Terrible News for Nvidia Stock Investors
+COST: Costco Stock Cools as Jefferies Downgrades on Valuation. How to Play COST Here.
+CVX: How Power Plant Approval At Chevron (CVX) Has Changed Its Investment Story
+DUK: A season of giving, a year of impact: Duke Energy Florida commits $1.5M to support 60+ local partners, part…
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
-LEN: short under 68.72 stop 69.43 2R 67.30 (140 sh)
-DHI: long over 133.85 stop 132.74 2R 136.07 (90 sh)
-DHI: short under 131.15 stop 132.26 2R 128.93 (90 sh)
-TOL: long over 128.92 stop 127.76 2R 131.24 (86 sh)
-TOL: short under 125.98 stop 127.14 2R 123.66 (86 sh)
-COP: short under 121.95 stop 122.77 2R 120.31 (121 sh)
-XLC: long over 109.01 stop 108.43 2R 110.17 (172 sh)
-WMT: long over 120.67 stop 120.04 2R 121.93 (158 sh)
-WMT: short under 118.95 stop 119.58 2R 117.69 (158 sh)
-KLAC: short under 137.28 stop 138.78 2R 134.28 (66 sh)
-KBH: short under 39.82 stop 40.23 2R 39.00 (243 sh)
-SLB: short under 41.63 stop 41.97 2R 40.95 (294 sh)
-PLTR: long over 184.09 stop 182.59 2R 187.09 (66 sh)
-PLTR: short under 177.18 stop 178.68 2R 174.18 (66 sh)
-NFLX: long over 59.87 stop 59.38 2R 60.85 (204 sh)
-NFLX: short under 58.50 stop 58.99 2R 57.52 (204 sh)
-PHM: long over 115.37 stop 114.37 2R 117.37 (100 sh)
-PHM: short under 113.07 stop 114.07 2R 111.07 (100 sh)
-JPM: short under 288.04 stop 289.54 2R 285.04 (66 sh)
-ITB: long over 85.66 stop 85.05 2R 86.88 (163 sh)
-ITB: short under 84.25 stop 84.86 2R 83.03 (163 sh)
+VST: long over 136.68 stop 135.27 2R 139.50 (70 sh)
+VST: short under 132.80 stop 134.21 2R 129.98 (70 sh)
+IGV: long over 101.40 stop 100.66 2R 102.88 (135 sh)
+IGV: short under 99.08 stop 99.82 2R 97.60 (135 sh)
+HAL: short under 28.03 stop 28.29 2R 27.51 (384 sh)
+JNJ: short under 249.86 stop 251.33 2R 246.92 (68 sh)
+PGR: long over 226.15 stop 224.88 2R 228.69 (78 sh)
+PGR: short under 220.96 stop 222.23 2R 218.42 (78 sh)
+OXY: short under 48.76 stop 49.09 2R 48.10 (303 sh)
+LOW: long over 215.76 stop 214.40 2R 218.48 (73 sh)
+LOW: short under 212.44 stop 213.80 2R 209.72 (73 sh)
+XHB: long over 96.07 stop 95.48 2R 97.25 (169 sh)
+XHB: short under 94.39 stop 94.98 2R 93.21 (169 sh)
+XLB: short under 47.88 stop 48.12 2R 47.40 (416 sh)
+TLT: short under 80.54 stop 80.74 2R 80.14 (500 sh)
+XLP: long over 88.13 stop 87.78 2R 88.83 (285 sh)
+XLP: short under 87.00 stop 87.35 2R 86.30 (285 sh)
+XLRE: long over 44.27 stop 44.12 2R 44.57 (666 sh)
+KLAC: long over 151.79 stop 150.29 2R 154.79 (66 sh)
+KLAC: short under 146.76 stop 148.26 2R 143.76 (66 sh)
+AMZN: long over 260.35 stop 258.85 2R 263.35 (66 sh)
 
 Full page: https://claude.ai/artifact/C9TorDzSY9gkZ4XNfr6wGL
