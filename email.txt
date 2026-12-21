@@ -1,36 +1,36 @@
 Day-trade prep for Mon 12/21 (levels from the Dec 18 close)
 
 IN PLAY ON NEWS
-GOOGL: Premarket +3.6%
-NVDA: Premarket +3.2% · A Former Top Wall Street Semiconductor Analyst Just Issued a Major Warning on Nvidia and Other AI Infrastru…
-VST: Premarket +3.7% · Vistra, Amazon, and X-energy Partner to Advance Development of 1-Gigawatt Advanced Nuclear Project in PJM
-ANT: Moved +12.8% last session · Anthropic entering the Nasdaq-100 proves profits can wait in the AI era
-APLD: Premarket +4.9% · Applied Digital's Stronger Lease Terms Tempered by Financing Costs, Share Dilution, Morgan Stanley Says
-APP: Moved +9.2% last session · AppLovin (APP) Makes $1.5 Billion All Cash Offer For An Ad Tech Firm
-ATEN: Premarket +3.6% · A10 Networks (ATEN) Stock May Be 43% Overvalued After Stock Offering
-BABA: Premarket +3.0% · Alibaba’s Qwen3.8 Flash Beats Qwen4 Max and Claude Fable 5.1 on the DualEntry Accounting AI Benchmark
-BRVE: Moved −7.1% last session
-CECO: Moved +8.9% last session · CECO Environmental (CECO) Stock May Be Undervalued On Its Huge Five Year Run
-CELC: Moved −5.4% last session
-CRWV: Premarket +4.6% · ‘Big Short’ Steve Eisman Says CoreWeave Could Go Bankrupt — Here’s How Wall Street Could Bet $100M Against …
-DAN: Moved +11.7% last session
-FLY: Moved +12.2% last session
-GDS: Moved −5.1% last session
-GOOG: Premarket +3.7%
-IONQ: Moved +11.1% last session · Opinion: “The Quantum Computing Emperor Has No Clothes.” So Where Does That Leave IonQ and Rigetti?
-IREN: Premarket +5.2% · $1,000 in IREN Stock at Its Peak Is Now Worth About $174. Its $9.7 Billion Microsoft Deal Explains Why Bull…
-KEP: Moved −6.1% last session
-KOD: Moved −9.9% last session · Kodiak Sciences Closes Offering of Common Shares
-LBTYB: Moved +22.3% last session
-LKNCY: Moved −5.9% last session
-LUMN: Moved +9.7% last session · Lumen Technologies (LUMN) Could Be 10% Undervalued As Digital Growth Frees Up Cash
-NBIS: Premarket +3.5%
-NKE: Moved −6.6% last session · Williams Trading Downgrades Nike to Sell From Hold, Price Target is $21
-NTSK: Premarket +3.5%
-ORCL: Premarket +5.3% · ORCL, AMZN Stocks In Focus As Lenders Reportedly Impose Terms On OpenAI — Broadcom Agrees To Backstop Jalap…
-PRAX: Moved −13.1% last session · Praxis Precision's Recent Issues With Relutrigine Approval Mirror Previous Concerns, Wedbush Says
-QBTS: Premarket +3.7% · D-Wave Quantum (QBTS) Lands A First Gate Model Customer, Is It Fully Priced?
-QNT: Moved +16.2% last session · QNT Stock: The $40 Million Bet Behind Quantinuum’s Laser Plan
+ACMR: Moved −5.8% last session
+AGLT: Moved +13.4% last session · Humanoid Robot Commercialization Report 2026: Logistics and Automotive Manufacturing Lead Paid Deployments …
+ALAB: Moved −7.9% last session · Astera: 3 Key Takeaways for Long-Term Investors
+ANT: Moved −6.6% last session · JPMorgan Sees $12.7 Billion in Anthropic Stock Buying
+ASTS: Moved +15.2% last session · AST SpaceMobile Stock Jumps 26% After AT&T, Verizon and T-Mobile Pick It as Their Satellite Partner
+BOOT: Moved −7.6% last session
+BSP: Moved −6.1% last session · Bending Spoons Cuts Acquired Costs Nearly 60%, and “Revenue Is Up More Than 30%.” Deep Cuts Aren’t Killing …
+CELH: Moved −6.5% last session · Celsius Is Down 40% From Its February High. Is It Time to Sell, or Load Up?
+COCO: Moved −11.5% last session · BTIG Sees 38% Upside in Vita Coco Stock Despite Slump
+ELF: Moved −7.6% last session
+FIVE: Moved −6.3% last session
+GM: Moved +5.3% last session
+HAS: Moved −6.2% last session
+HAWK: Moved +9.1% last session · HawkEye 360 Lands $135 Million in Global Deals: NYSE Content Update
+HSAI: Moved +10.6% last session · Hesai Group Expands Supply Agreement With AI Robotics Firm Sharpa
+IQMX: Moved −7.6% last session · IQM Quantum (IQMX) Suddenly Surged 54%. Here’s What Happened
+JMKE: Moved −7.0% last session · Can PFGC's Jersey Mike's Rollout Revive Second-Half Chain Growth?
+KRMN: Moved +7.6% last session · Karman Wins $180 Million Long-Term Agreement Supporting Munitions Acceleration Council Program
+MAAS: Moved −9.5% last session
+MBX: Moved −9.2% last session
+MGRT: Moved +9.3% last session
+ONDS: Moved +11.4% last session · Ondas May Exceed Revenue Guidance After US Army Contract Selection, Oppenheimer Says
+PBLS: Moved +8.9% last session
+PRAX: Moved +8.7% last session · Praxis Precision Medicines Provides Additional Details on FDA Feedback for Relutrigine Application
+PS: Moved +8.4% last session · Citigroup Upgrades Pershing Square to Buy From Sell, Price Target is $45
+RBLX: Moved +10.5% last session · Roblox Player Activity Surges in December, Helped by New Games, Oppenheimer Says
+RIVN: Moved +8.6% last session · Rivian Will Outperform Lucid in 2027, and Its Homegrown AI Chip Is the Big Reason Why
+SDGR: Moved +9.7% last session · Schrödinger (SDGR) Stock Dropped, So What Is Driving Attention Now?
+U: Moved +9.5% last session
+VKTX: Moved −26.1% last session · Viking Therapeutics Sinks 26% as AbbVie’s $2.2 Billion Obesity Deal Dents Takeover Hopes
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
 KBH: short under 39.43 stop 39.85 2R 38.59 (238 sh)
