@@ -1,58 +1,58 @@
-Day-trade prep for Fri 12/18 (levels from the Dec 17 close)
+Day-trade prep for Mon 12/21 (levels from the Dec 18 close)
 
 IN PLAY ON NEWS
-MU: Reported after the close
-BB: Moved +14.9% last session · Reported after the close · BlackBerry Shares Fall 3.5% as Fourth-Quarter Revenue Guidance Misses Estimates Despite Q3 Earnings Beat
-CCL: Earnings before the open today
-DRI: Earnings before the open today
-NKE: Reported after the close
-ATEN: Moved +6.0% last session
-CHKP: Moved +5.6% last session
-CORZ: Moved +6.6% last session · CoreWeave Soars 9%, Nebius Up 10% on Anthropic’s $17 Billion Nvidia Chip Hunt
-IONQ: Moved +6.1% last session · IonQ Stock Outlook: Should You Consider Buying Ahead of 2027?
-KEP: Moved −5.9% last session
-KMX: Moved +8.4% last session · JPMorgan Upgrades CarMax to Overweight From Neutral, Price Target is $70
-NTSK: Moved +8.2% last session
-OKTA: Moved +5.2% last session · Okta vs. Fortinet: One AI Gatekeeper Surged 142% While the Other Faces a Valuation Ceiling
-PANW: Moved +5.3% last session · Palo Alto Networks (PANW) Plans Clutch Security Acquisition For AI Identity Risks
-QBTS: Moved +7.7% last session · Could D-Wave Quantum Actually Climb 130%? Or Is Needham Totally Wrong?
-QNT: Moved +9.3% last session
-RBRK: Moved +7.2% last session · Data Protection and Replication Software Market Forecast to Grow from $7.74 Billion (2026) to $10.61 Billio…
-RGTI: Moved +7.6% last session · Rigetti Computing Is Still Down 50% This Year Despite a 6% Gain Today Alongside IonQ. Can RGTI Stock Hit $1…
-S: Moved +6.1% last session
-SKHY: Moved −5.3% last session
-CVX: How Power Plant Approval At Chevron (CVX) Has Changed Its Investment Story
-DUK: A season of giving, a year of impact: Duke Energy Florida commits $1.5M to support 60+ local partners, part…
-GS: Goldman Stock Kept Pace After 4 Past Deal Peaks
-HD: Home Depot (HD) Names A New CEO, Is The Stock Still Cheap?
-KLAC: KLA (KLAC) Stock In Focus As $133 Billion Texas Fab Plan Lifts Demand Outlook
-LRCX: Lam Research Is Still Nearly 58% Off Its Peak After China Curbs—1 Hedge Fund Split Explains Why I Can’t Sto…
-NFLX: Netflix's World Cup Deal Could Reshape Subscription Model
-NVDA: Micron's disappointing guidance drags down Nvidia, Sandisk, and other chip stocks
-PGR: Progressive to Acquire Fetch Pet Insurance for $1.2 Billion
-PLTR: Is Palantir's Slowing Contract Growth a Warning Sign or a Misleading Metric?
+GOOGL: Premarket +3.6%
+NVDA: Premarket +3.2% · A Former Top Wall Street Semiconductor Analyst Just Issued a Major Warning on Nvidia and Other AI Infrastru…
+VST: Premarket +3.7% · Vistra, Amazon, and X-energy Partner to Advance Development of 1-Gigawatt Advanced Nuclear Project in PJM
+ANT: Moved +12.8% last session · Anthropic entering the Nasdaq-100 proves profits can wait in the AI era
+APLD: Premarket +4.9% · Applied Digital's Stronger Lease Terms Tempered by Financing Costs, Share Dilution, Morgan Stanley Says
+APP: Moved +9.2% last session · AppLovin (APP) Makes $1.5 Billion All Cash Offer For An Ad Tech Firm
+ATEN: Premarket +3.6% · A10 Networks (ATEN) Stock May Be 43% Overvalued After Stock Offering
+BABA: Premarket +3.0% · Alibaba’s Qwen3.8 Flash Beats Qwen4 Max and Claude Fable 5.1 on the DualEntry Accounting AI Benchmark
+BRVE: Moved −7.1% last session
+CECO: Moved +8.9% last session · CECO Environmental (CECO) Stock May Be Undervalued On Its Huge Five Year Run
+CELC: Moved −5.4% last session
+CRWV: Premarket +4.6% · ‘Big Short’ Steve Eisman Says CoreWeave Could Go Bankrupt — Here’s How Wall Street Could Bet $100M Against …
+DAN: Moved +11.7% last session
+FLY: Moved +12.2% last session
+GDS: Moved −5.1% last session
+GOOG: Premarket +3.7%
+IONQ: Moved +11.1% last session · Opinion: “The Quantum Computing Emperor Has No Clothes.” So Where Does That Leave IonQ and Rigetti?
+IREN: Premarket +5.2% · $1,000 in IREN Stock at Its Peak Is Now Worth About $174. Its $9.7 Billion Microsoft Deal Explains Why Bull…
+KEP: Moved −6.1% last session
+KOD: Moved −9.9% last session · Kodiak Sciences Closes Offering of Common Shares
+LBTYB: Moved +22.3% last session
+LKNCY: Moved −5.9% last session
+LUMN: Moved +9.7% last session · Lumen Technologies (LUMN) Could Be 10% Undervalued As Digital Growth Frees Up Cash
+NBIS: Premarket +3.5%
+NKE: Moved −6.6% last session · Williams Trading Downgrades Nike to Sell From Hold, Price Target is $21
+NTSK: Premarket +3.5%
+ORCL: Premarket +5.3% · ORCL, AMZN Stocks In Focus As Lenders Reportedly Impose Terms On OpenAI — Broadcom Agrees To Backstop Jalap…
+PRAX: Moved −13.1% last session · Praxis Precision's Recent Issues With Relutrigine Approval Mirror Previous Concerns, Wedbush Says
+QBTS: Premarket +3.7% · D-Wave Quantum (QBTS) Lands A First Gate Model Customer, Is It Fully Priced?
+QNT: Moved +16.2% last session · QNT Stock: The $40 Million Bet Behind Quantinuum’s Laser Plan
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
-VST: long over 136.68 stop 135.27 2R 139.50 (70 sh)
-VST: short under 132.80 stop 134.21 2R 129.98 (70 sh)
-IGV: long over 101.40 stop 100.66 2R 102.88 (135 sh)
-IGV: short under 99.08 stop 99.82 2R 97.60 (135 sh)
-HAL: short under 28.03 stop 28.29 2R 27.51 (384 sh)
-JNJ: short under 249.86 stop 251.33 2R 246.92 (68 sh)
-PGR: long over 226.15 stop 224.88 2R 228.69 (78 sh)
-PGR: short under 220.96 stop 222.23 2R 218.42 (78 sh)
-OXY: short under 48.76 stop 49.09 2R 48.10 (303 sh)
-LOW: long over 215.76 stop 214.40 2R 218.48 (73 sh)
-LOW: short under 212.44 stop 213.80 2R 209.72 (73 sh)
-XHB: long over 96.07 stop 95.48 2R 97.25 (169 sh)
-XHB: short under 94.39 stop 94.98 2R 93.21 (169 sh)
-XLB: short under 47.88 stop 48.12 2R 47.40 (416 sh)
-TLT: short under 80.54 stop 80.74 2R 80.14 (500 sh)
-XLP: long over 88.13 stop 87.78 2R 88.83 (285 sh)
-XLP: short under 87.00 stop 87.35 2R 86.30 (285 sh)
-XLRE: long over 44.27 stop 44.12 2R 44.57 (666 sh)
-KLAC: long over 151.79 stop 150.29 2R 154.79 (66 sh)
-KLAC: short under 146.76 stop 148.26 2R 143.76 (66 sh)
-AMZN: long over 260.35 stop 258.85 2R 263.35 (66 sh)
+KBH: short under 39.43 stop 39.85 2R 38.59 (238 sh)
+DHI: short under 130.53 stop 131.61 2R 128.37 (92 sh)
+LEN: short under 63.20 stop 63.97 2R 61.66 (129 sh)
+PHM: long over 115.37 stop 114.37 2R 117.37 (100 sh)
+PHM: short under 113.38 stop 114.38 2R 111.38 (100 sh)
+TOL: short under 129.06 stop 130.21 2R 126.76 (86 sh)
+ITB: short under 84.29 stop 84.89 2R 83.09 (166 sh)
+SO: long over 92.29 stop 91.95 2R 92.97 (294 sh)
+SO: short under 91.37 stop 91.71 2R 90.69 (294 sh)
+XHB: long over 96.92 stop 96.34 2R 98.08 (172 sh)
+XHB: short under 95.75 stop 96.33 2R 94.59 (172 sh)
+TLT: long over 80.43 stop 80.24 2R 80.81 (526 sh)
+TLT: short under 80.18 stop 80.37 2R 79.80 (526 sh)
+AAPL: long over 338.85 stop 337.35 2R 341.85 (66 sh)
+SOXX: long over 148.84 stop 147.34 2R 151.84 (66 sh)
+SOXX: short under 143.15 stop 144.65 2R 140.15 (66 sh)
+GOOGL: long over 283.32 stop 281.82 2R 286.32 (66 sh)
+GOOGL: short under 275.98 stop 277.48 2R 272.98 (66 sh)
+HD: long over 334.29 stop 332.79 2R 337.29 (66 sh)
+HD: short under 329.61 stop 331.11 2R 326.61 (66 sh)
+XLC: long over 114.10 stop 113.51 2R 115.28 (169 sh)
 
 Full page: https://claude.ai/artifact/C9TorDzSY9gkZ4XNfr6wGL
