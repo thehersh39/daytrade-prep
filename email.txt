@@ -1,58 +1,55 @@
-Day-trade prep for Mon 12/21 (levels from the Dec 18 close)
+Day-trade prep for Tue 12/22 (levels from the Dec 21 close)
 
 IN PLAY ON NEWS
-ACMR: Moved −5.8% last session
-AGLT: Moved +13.4% last session · Humanoid Robot Commercialization Report 2026: Logistics and Automotive Manufacturing Lead Paid Deployments …
-ALAB: Moved −7.9% last session · Astera: 3 Key Takeaways for Long-Term Investors
-ANT: Moved −6.6% last session · JPMorgan Sees $12.7 Billion in Anthropic Stock Buying
-ASTS: Moved +15.2% last session · AST SpaceMobile Stock Jumps 26% After AT&T, Verizon and T-Mobile Pick It as Their Satellite Partner
-BOOT: Moved −7.6% last session
-BSP: Moved −6.1% last session · Bending Spoons Cuts Acquired Costs Nearly 60%, and “Revenue Is Up More Than 30%.” Deep Cuts Aren’t Killing …
-CELH: Moved −6.5% last session · Celsius Is Down 40% From Its February High. Is It Time to Sell, or Load Up?
-COCO: Moved −11.5% last session · BTIG Sees 38% Upside in Vita Coco Stock Despite Slump
-ELF: Moved −7.6% last session
-FIVE: Moved −6.3% last session
-GM: Moved +5.3% last session
-HAS: Moved −6.2% last session
-HAWK: Moved +9.1% last session · HawkEye 360 Lands $135 Million in Global Deals: NYSE Content Update
-HSAI: Moved +10.6% last session · Hesai Group Expands Supply Agreement With AI Robotics Firm Sharpa
-IQMX: Moved −7.6% last session · IQM Quantum (IQMX) Suddenly Surged 54%. Here’s What Happened
-JMKE: Moved −7.0% last session · Can PFGC's Jersey Mike's Rollout Revive Second-Half Chain Growth?
-KRMN: Moved +7.6% last session · Karman Wins $180 Million Long-Term Agreement Supporting Munitions Acceleration Council Program
-MAAS: Moved −9.5% last session
-MBX: Moved −9.2% last session
-MGRT: Moved +9.3% last session
-ONDS: Moved +11.4% last session · Ondas May Exceed Revenue Guidance After US Army Contract Selection, Oppenheimer Says
-PBLS: Moved +8.9% last session
-PRAX: Moved +8.7% last session · Praxis Precision Medicines Provides Additional Details on FDA Feedback for Relutrigine Application
-PS: Moved +8.4% last session · Citigroup Upgrades Pershing Square to Buy From Sell, Price Target is $45
-RBLX: Moved +10.5% last session · Roblox Player Activity Surges in December, Helped by New Games, Oppenheimer Says
-RIVN: Moved +8.6% last session · Rivian Will Outperform Lucid in 2027, and Its Homegrown AI Chip Is the Big Reason Why
-SDGR: Moved +9.7% last session · Schrödinger (SDGR) Stock Dropped, So What Is Driving Attention Now?
-U: Moved +9.5% last session
-VKTX: Moved −26.1% last session · Viking Therapeutics Sinks 26% as AbbVie’s $2.2 Billion Obesity Deal Dents Takeover Hopes
+KBH: Earnings after the close today
+AMAT: Premarket −4.6% · Chip Equipment Stocks Are Falling On New China Export Rules But Retail Traders Are Turning Bullish On AMAT,…
+AMD: Premarket −4.8% · Micron Just Delivered Incredible News for AMD and Intel Stock Investors for 2027
+ARM: Premarket −5.0%
+ASML: Premarket −4.3% · ASML Maintains 2027 DUV Immersion Capacity Expansion Plans Despite MATCH Act Vote
+AVGO: Premarket −3.7% · Is Broadcom a Millionaire-Maker Stock?
+INTC: Premarket −3.1% · Exclusive-Intel wins major China AI chip commitments as Nvidia falters
+KLAC: Premarket −4.3% · Is KLA (KLAC) Still Undervalued On Its New Board Appointment?
+LRCX: Premarket −5.0% · How Tighter China Export Rules Will Impact Lam Research (LRCX) Investors
+MRVL: Premarket −5.8% · Marvell Technology Insider Sold Shares Worth $264,824, According to a Recent SEC Filing
+MU: Premarket −3.6% · Micron Just Delivered Incredible News for AMD and Intel Stock Investors for 2027
+NVDA: Premarket −4.3% · Trump held millions in Nvidia just before scrutiny intensified and stock foundered
+SMCI: Premarket −4.2% · Zacks.com featured highlights include Super Micro Computer, Versant Media, Gray Media, Arrow Electronics an…
+SNDK: Premarket −4.7% · NVDA, MU, SNDK, APLD Slide Overnight — China Reportedly Weighs Pushback Against US Chip Bill Targeting GPU …
+STX: Premarket −4.6%
+TSM: Premarket −3.9%
+WDC: Premarket −4.6%
+AGLT: Premarket −5.4% · What’s Behind Agility Robotics’ (AGLT) Eye-Popping 57% Rally in Just 3 Days?
+ALAB: Premarket −5.1%
+APLD: Premarket −3.8% · NVDA, MU, SNDK, APLD Slide Overnight — China Reportedly Weighs Pushback Against US Chip Bill Targeting GPU …
+ASTS: Premarket −3.3% · ASTS Stock Gets Another Boost After Big Three Carrier Win As Nokia Pushes FCC To Approve 96-Satellite Broad…
+BBWI: Moved −7.3% last session
+CAR: Moved +8.8% last session
+COCO: Moved −12.3% last session · Coast Copper Corp. Announces Stock Option Grants (TSXV:COCO)
+CSGP: Moved +8.8% last session · CoStar Group (CSGP) Gets a Major Boost From AI Boom. Here’s What You Need to Know
+ELF: Moved −9.4% last session
+F: Moved +5.4% last session · Franciscan University Student Families File Wrongful Death Suits Against Ford Motor Company in Ohio Federal…
+HAS: Moved −6.5% last session
+HAWK: Moved +12.7% last session
+HSAI: Moved +8.7% last session · Hesai Group Expands Supply Agreement With AI Robotics Firm Sharpa
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
-KBH: short under 39.43 stop 39.85 2R 38.59 (238 sh)
-DHI: short under 130.53 stop 131.61 2R 128.37 (92 sh)
-LEN: short under 63.20 stop 63.97 2R 61.66 (129 sh)
-PHM: long over 115.37 stop 114.37 2R 117.37 (100 sh)
-PHM: short under 113.38 stop 114.38 2R 111.38 (100 sh)
-TOL: short under 129.06 stop 130.21 2R 126.76 (86 sh)
-ITB: short under 84.29 stop 84.89 2R 83.09 (166 sh)
-SO: long over 92.29 stop 91.95 2R 92.97 (294 sh)
-SO: short under 91.37 stop 91.71 2R 90.69 (294 sh)
-XHB: long over 96.92 stop 96.34 2R 98.08 (172 sh)
-XHB: short under 95.75 stop 96.33 2R 94.59 (172 sh)
-TLT: long over 80.43 stop 80.24 2R 80.81 (526 sh)
-TLT: short under 80.18 stop 80.37 2R 79.80 (526 sh)
-AAPL: long over 338.85 stop 337.35 2R 341.85 (66 sh)
-SOXX: long over 148.84 stop 147.34 2R 151.84 (66 sh)
-SOXX: short under 143.15 stop 144.65 2R 140.15 (66 sh)
-GOOGL: long over 283.32 stop 281.82 2R 286.32 (66 sh)
-GOOGL: short under 275.98 stop 277.48 2R 272.98 (66 sh)
-HD: long over 334.29 stop 332.79 2R 337.29 (66 sh)
-HD: short under 329.61 stop 331.11 2R 326.61 (66 sh)
-XLC: long over 114.10 stop 113.51 2R 115.28 (169 sh)
+KBH: short under 37.42 stop 37.86 2R 36.54 (227 sh)
+TOL: short under 128.36 stop 129.50 2R 126.08 (87 sh)
+DHI: short under 127.73 stop 128.80 2R 125.59 (93 sh)
+GDX: short under 75.15 stop 75.84 2R 73.77 (144 sh)
+XLC: long over 116.38 stop 115.78 2R 117.58 (166 sh)
+XLK: long over 169.72 stop 168.49 2R 172.18 (81 sh)
+XLK: short under 167.03 stop 168.26 2R 164.57 (81 sh)
+IGV: long over 106.05 stop 105.29 2R 107.57 (131 sh)
+IGV: short under 104.30 stop 105.06 2R 102.78 (131 sh)
+JNJ: short under 251.50 stop 252.89 2R 248.72 (71 sh)
+IWM: short under 265.78 stop 266.90 2R 263.54 (89 sh)
+XLY: long over 118.63 stop 118.12 2R 119.65 (196 sh)
+XLF: short under 54.62 stop 54.85 2R 54.16 (434 sh)
+RSP: short under 213.63 stop 214.39 2R 212.11 (131 sh)
+XLU: long over 42.94 stop 42.77 2R 43.28 (588 sh)
+XLU: short under 42.44 stop 42.61 2R 42.10 (588 sh)
+PG: long over 174.65 stop 174.00 2R 175.95 (153 sh)
+PG: short under 172.35 stop 173.00 2R 171.05 (153 sh)
 
 Full page: https://claude.ai/artifact/C9TorDzSY9gkZ4XNfr6wGL
