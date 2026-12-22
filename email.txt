@@ -2,35 +2,35 @@ Day-trade prep for Tue 12/22 (levels from the Dec 21 close)
 
 IN PLAY ON NEWS
 KBH: Earnings after the close today
-AMAT: Premarket −4.6% · Chip Equipment Stocks Are Falling On New China Export Rules But Retail Traders Are Turning Bullish On AMAT,…
-AMD: Premarket −4.8% · Micron Just Delivered Incredible News for AMD and Intel Stock Investors for 2027
-ARM: Premarket −5.0%
-ASML: Premarket −4.3% · ASML Maintains 2027 DUV Immersion Capacity Expansion Plans Despite MATCH Act Vote
-AVGO: Premarket −3.7% · Is Broadcom a Millionaire-Maker Stock?
-INTC: Premarket −3.1% · Exclusive-Intel wins major China AI chip commitments as Nvidia falters
-KLAC: Premarket −4.3% · Is KLA (KLAC) Still Undervalued On Its New Board Appointment?
-LRCX: Premarket −5.0% · How Tighter China Export Rules Will Impact Lam Research (LRCX) Investors
-MRVL: Premarket −5.8% · Marvell Technology Insider Sold Shares Worth $264,824, According to a Recent SEC Filing
-MU: Premarket −3.6% · Micron Just Delivered Incredible News for AMD and Intel Stock Investors for 2027
-NVDA: Premarket −4.3% · Trump held millions in Nvidia just before scrutiny intensified and stock foundered
-SMCI: Premarket −4.2% · Zacks.com featured highlights include Super Micro Computer, Versant Media, Gray Media, Arrow Electronics an…
-SNDK: Premarket −4.7% · NVDA, MU, SNDK, APLD Slide Overnight — China Reportedly Weighs Pushback Against US Chip Bill Targeting GPU …
-STX: Premarket −4.6%
-TSM: Premarket −3.9%
-WDC: Premarket −4.6%
-AGLT: Premarket −5.4% · What’s Behind Agility Robotics’ (AGLT) Eye-Popping 57% Rally in Just 3 Days?
-ALAB: Premarket −5.1%
-APLD: Premarket −3.8% · NVDA, MU, SNDK, APLD Slide Overnight — China Reportedly Weighs Pushback Against US Chip Bill Targeting GPU …
-ASTS: Premarket −3.3% · ASTS Stock Gets Another Boost After Big Three Carrier Win As Nokia Pushes FCC To Approve 96-Satellite Broad…
-BBWI: Moved −7.3% last session
-CAR: Moved +8.8% last session
-COCO: Moved −12.3% last session · Coast Copper Corp. Announces Stock Option Grants (TSXV:COCO)
-CSGP: Moved +8.8% last session · CoStar Group (CSGP) Gets a Major Boost From AI Boom. Here’s What You Need to Know
-ELF: Moved −9.4% last session
-F: Moved +5.4% last session · Franciscan University Student Families File Wrongful Death Suits Against Ford Motor Company in Ohio Federal…
-HAS: Moved −6.5% last session
-HAWK: Moved +12.7% last session
-HSAI: Moved +8.7% last session · Hesai Group Expands Supply Agreement With AI Robotics Firm Sharpa
+PAYX: Earnings before the open today
+AAOI: Moved −9.3% last session
+ACLS: Moved −7.8% last session · Are Computer and Technology Stocks Lagging  Axcelis Technologies (ACLS) This Year?
+AXTI: Moved −14.5% last session
+CBRS: Moved −9.6% last session · Cerebras Systems vs. Nebius: Here's the Artificial Intelligence Stock That's a Better Buy for 2027
+CDNS: Moved −9.5% last session · Cadence's Margin Pressure: Can AI Revenue Offset Rising Investments?
+COHR: Moved −13.5% last session · BofA’s Vivek Arya Upgraded Coherent to Buy With a $325 Target Last Week. Today It’s Tumbling 12% as Chip St…
+IQMX: Moved +5.8% last session
+IREN: Moved −8.2% last session · ‘Big Short’ Investor Steve Eisman Warns CoreWeave May Go Bankrupt. Is IREN the Safer AI Cloud Stock?
+KBR: Moved +5.3% last session
+LEGN: Moved −15.5% last session · Legend Biotech plunges after FDA approves rival Gilead’s Arcellx-developed therapy
+LITE: Moved −9.5% last session · LRCX, MRVL, and LITE compared: valuation, growth, and risk
+MP: Moved +12.4% last session · Should You Buy MP Materials While It's Below $35?
+MPWR: Moved −8.5% last session
+MXL: Moved −11.3% last session
+SMTC: Moved −7.9% last session · 6 Big Funds Bought Semtech Last Quarter. It’s Down 33% Since. Time to Buy?
+SNPS: Moved −8.4% last session · Anthropic latest launch hits Autodesk, Synopsys shares Monday
+TSEM: Moved −8.4% last session
+USAR: Moved +8.4% last session · USA Rare Earth warns of default risk on $1.6 billion government financing deal
+ABBV: VKTX, ABBV Stocks In Focus: Analysts Weigh Obesity Drug Deal As Drugmaker Resubmits TrenibotE To FDA
+AMAT: Semiconductor Metrology Equipment Market Forecast to Grow from $7.1 Billion (2025) to $13.4 Billion by 2032…
+ASML: Semiconductor Metrology Equipment Market Forecast to Grow from $7.1 Billion (2025) to $13.4 Billion by 2032…
+CB: Chubb to Acquire Grupo ASSA's Insurance Business for $1.2 Billion
+COIN: Bullish upgraded, Coinbase downgraded: Wall Street's top analyst calls
+HAL: Distributed Temperature Sensing (DTS) Market Forecast to Grow from $873.6 Million (2025) to $1.3 Billion by…
+INTC: 3D XPoint Technology Market Forecast to Grow from $1.96 Billion (2026) to $3.63 Billion by 2030, Profiling …
+MRK: Merck, Moderna's Cancer Therapy Gets FDA Priority Review for Melanoma
+MSTR: Will Strategy Keep Spending More on Buybacks Than Bitcoin as BTC Trades Below $50,000?
+MU: 3D XPoint Technology Market Forecast to Grow from $1.96 Billion (2026) to $3.63 Billion by 2030, Profiling …
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
 KBH: short under 37.42 stop 37.86 2R 36.54 (227 sh)
