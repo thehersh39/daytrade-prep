@@ -1,36 +1,36 @@
-Day-trade prep for Tue 12/22 (levels from the Dec 21 close)
+Day-trade prep for Wed 12/23 (levels from the Dec 21 close)
 
 IN PLAY ON NEWS
-KBH: Earnings after the close today
-PAYX: Earnings before the open today
-AAOI: Moved −9.3% last session
-ACLS: Moved −7.8% last session · Are Computer and Technology Stocks Lagging  Axcelis Technologies (ACLS) This Year?
-AXTI: Moved −14.5% last session
-CBRS: Moved −9.6% last session · Cerebras Systems vs. Nebius: Here's the Artificial Intelligence Stock That's a Better Buy for 2027
-CDNS: Moved −9.5% last session · Cadence's Margin Pressure: Can AI Revenue Offset Rising Investments?
-COHR: Moved −13.5% last session · BofA’s Vivek Arya Upgraded Coherent to Buy With a $325 Target Last Week. Today It’s Tumbling 12% as Chip St…
-IQMX: Moved +5.8% last session
-IREN: Moved −8.2% last session · ‘Big Short’ Investor Steve Eisman Warns CoreWeave May Go Bankrupt. Is IREN the Safer AI Cloud Stock?
-KBR: Moved +5.3% last session
-LEGN: Moved −15.5% last session · Legend Biotech plunges after FDA approves rival Gilead’s Arcellx-developed therapy
-LITE: Moved −9.5% last session · LRCX, MRVL, and LITE compared: valuation, growth, and risk
-MP: Moved +12.4% last session · Should You Buy MP Materials While It's Below $35?
-MPWR: Moved −8.5% last session
-MXL: Moved −11.3% last session
-SMTC: Moved −7.9% last session · 6 Big Funds Bought Semtech Last Quarter. It’s Down 33% Since. Time to Buy?
-SNPS: Moved −8.4% last session · Anthropic latest launch hits Autodesk, Synopsys shares Monday
-TSEM: Moved −8.4% last session
-USAR: Moved +8.4% last session · USA Rare Earth warns of default risk on $1.6 billion government financing deal
+KBH: Premarket −3.1% · KBH Stock Tumbles Overnight: KB Home Q4 Deliveries Decline On ‘Challenging’ Housing Market— CEO Calls For A…
+AMRX: Moved +5.1% last session · Oppenheimer Raises Price Target on Amneal Pharmaceuticals to $30 From $27
+AXTI: Moved −15.0% last session · COHR Stock Plunges As Chip Export Curbs Rattle AI Infrastructure Trade — LITE, AXTI, AAOI Also Fall
+BEKE: Moved +5.4% last session
+CAMT: Moved −10.2% last session
+CBRS: Moved −9.5% last session · Nvidia Rival Cerebras Faces a $26 Billion Question
+CDNS: Moved −13.9% last session · Synopsys, Cadence Design Stocks Plunge: Anthropic’s New Claude Model’s 3D Modeling And Simulation Gains Add…
+CIFR: Moved −9.5% last session · Cantor Fitzgerald Cut Its Cipher Digital Target for the Third Time Since October. It Still Sees 50% Upside
+COHR: Moved −12.6% last session · Trump Reportedly Says New Chip Export Legislation Could Harm US Industry — Photonic Stocks COHR, AAOI Worst…
+DAO: Moved +9.5% last session
+INFQ: Moved −9.4% last session · INFQ Stock Drops 10%: Infleqtion Announces First Acquisition Since Trading Debut
+IONQ: Moved −9.7% last session · IonQ (IONQ) Stock Looks Rich Against Its Earnings Outlook
+IQMX: Moved +5.9% last session · IQM Quantum Computers Plc – Managers’ Transactions – Tremson Capital Management, LLC
+IREN: Moved −8.6% last session · IREN Sinks 10% as Chip Bill Targets GPU Rentals: China Warns U.S. Is “Hurting Itself”
+KBR: Moved +5.9% last session
+LEGN: Moved −12.1% last session · Legend Biotech plunges after FDA approves rival Gilead’s Arcellx-developed therapy
+MP: Premarket +6.4% · MP Materials Stock And Other Rare Earth Shares In Focus As China Supply Risks Return
+QBTS: Moved −10.6% last session · D-Wave CEO warns quantum computers could break today's encryption in just 5 to 7 years
+RGTI: Moved −10.9% last session · Rigetti Strengthens Quantum Roadmap With New Strategic Investments
+SN: Moved −6.9% last session · SN Stock Eyes Worst Day In Over Three Months As FDA Probes Safety Of CryoGlow LED Face Masks
+SNPS: Moved −10.7% last session · Synopsys, Cadence Design Stocks Plunge: Anthropic’s New Claude Model’s 3D Modeling And Simulation Gains Add…
+TREX: Moved +6.2% last session
+TSEM: Moved −8.6% last session
+TWST: Moved −9.3% last session
+USAR: Premarket +6.1% · USA Rare Earth warns of default risk on $1.6 billion government financing deal
+VSNT: Moved +5.6% last session · Versant Media rises after Len Blavatnik agrees to buy one-third voting stake
 ABBV: VKTX, ABBV Stocks In Focus: Analysts Weigh Obesity Drug Deal As Drugmaker Resubmits TrenibotE To FDA
-AMAT: Semiconductor Metrology Equipment Market Forecast to Grow from $7.1 Billion (2025) to $13.4 Billion by 2032…
-ASML: Semiconductor Metrology Equipment Market Forecast to Grow from $7.1 Billion (2025) to $13.4 Billion by 2032…
 CB: Chubb to Acquire Grupo ASSA's Insurance Business for $1.2 Billion
-COIN: Bullish upgraded, Coinbase downgraded: Wall Street's top analyst calls
-HAL: Distributed Temperature Sensing (DTS) Market Forecast to Grow from $873.6 Million (2025) to $1.3 Billion by…
-INTC: 3D XPoint Technology Market Forecast to Grow from $1.96 Billion (2026) to $3.63 Billion by 2030, Profiling …
-MRK: Merck, Moderna's Cancer Therapy Gets FDA Priority Review for Melanoma
-MSTR: Will Strategy Keep Spending More on Buybacks Than Bitcoin as BTC Trades Below $50,000?
-MU: 3D XPoint Technology Market Forecast to Grow from $1.96 Billion (2026) to $3.63 Billion by 2030, Profiling …
+COIN: BMNR Has Billions In Staked Ethereum At Stake As It Leads Quantum Security Push With Coinbase, BNY
+COST: Costco cutting prices on popular items after receiving tariff refunds
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
 KBH: short under 37.42 stop 37.86 2R 36.54 (227 sh)
