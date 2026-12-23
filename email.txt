@@ -1,36 +1,36 @@
 Day-trade prep for Wed 12/23 (levels from the Dec 21 close)
 
 IN PLAY ON NEWS
-KBH: Premarket −3.1% · KBH Stock Tumbles Overnight: KB Home Q4 Deliveries Decline On ‘Challenging’ Housing Market— CEO Calls For A…
-AMRX: Moved +5.1% last session · Oppenheimer Raises Price Target on Amneal Pharmaceuticals to $30 From $27
-AXTI: Moved −15.0% last session · COHR Stock Plunges As Chip Export Curbs Rattle AI Infrastructure Trade — LITE, AXTI, AAOI Also Fall
-BEKE: Moved +5.4% last session
-CAMT: Moved −10.2% last session
-CBRS: Moved −9.5% last session · Nvidia Rival Cerebras Faces a $26 Billion Question
-CDNS: Moved −13.9% last session · Synopsys, Cadence Design Stocks Plunge: Anthropic’s New Claude Model’s 3D Modeling And Simulation Gains Add…
-CIFR: Moved −9.5% last session · Cantor Fitzgerald Cut Its Cipher Digital Target for the Third Time Since October. It Still Sees 50% Upside
-COHR: Moved −12.6% last session · Trump Reportedly Says New Chip Export Legislation Could Harm US Industry — Photonic Stocks COHR, AAOI Worst…
-DAO: Moved +9.5% last session
-INFQ: Moved −9.4% last session · INFQ Stock Drops 10%: Infleqtion Announces First Acquisition Since Trading Debut
-IONQ: Moved −9.7% last session · IonQ (IONQ) Stock Looks Rich Against Its Earnings Outlook
-IQMX: Moved +5.9% last session · IQM Quantum Computers Plc – Managers’ Transactions – Tremson Capital Management, LLC
-IREN: Moved −8.6% last session · IREN Sinks 10% as Chip Bill Targets GPU Rentals: China Warns U.S. Is “Hurting Itself”
-KBR: Moved +5.9% last session
-LEGN: Moved −12.1% last session · Legend Biotech plunges after FDA approves rival Gilead’s Arcellx-developed therapy
-MP: Premarket +6.4% · MP Materials Stock And Other Rare Earth Shares In Focus As China Supply Risks Return
-QBTS: Moved −10.6% last session · D-Wave CEO warns quantum computers could break today's encryption in just 5 to 7 years
-RGTI: Moved −10.9% last session · Rigetti Strengthens Quantum Roadmap With New Strategic Investments
-SN: Moved −6.9% last session · SN Stock Eyes Worst Day In Over Three Months As FDA Probes Safety Of CryoGlow LED Face Masks
-SNPS: Moved −10.7% last session · Synopsys, Cadence Design Stocks Plunge: Anthropic’s New Claude Model’s 3D Modeling And Simulation Gains Add…
-TREX: Moved +6.2% last session
-TSEM: Moved −8.6% last session
-TWST: Moved −9.3% last session
-USAR: Premarket +6.1% · USA Rare Earth warns of default risk on $1.6 billion government financing deal
-VSNT: Moved +5.6% last session · Versant Media rises after Len Blavatnik agrees to buy one-third voting stake
+AGLT: Moved −5.6% last session · Agility Robotics (AGLT) Moves Digit Into Commercial Deployments Ahead Of SPAC Listing
+ALM: Moved +10.9% last session · Almonty Stock Joins Russell 2000 As Sangdong Expansion Begins
+ANT: Moved +8.8% last session · Opinion: Some AI Companies Will Make Profit “Big Time” Next Year, per Masayoshi Son. Anthropic Has to Prove It
+CDNA: Moved −9.4% last session · CareDx Stock Gains Focus After Relapse Test Data At ASH
+IONQ: Moved −5.7% last session · IonQ (IONQ) Stock Looks Rich Against Its Earnings Outlook
+MP: Moved +5.9% last session · MP Materials Climbs 6% as China Weighs Rare Earth Ban: Gavin Baker Calls DUV Curbs “Ill-Conceived”
+RGTI: Moved −5.3% last session · Rigetti Computing, Inc. (RGTI) Is a Trending Stock: Facts to Know Before Betting on It
+SA: Moved +10.9% last session · Seabridge Gold Gets Regulatory Certainty to Advance KSM Project in British Columbia
+SMDS: Moved +5.4% last session
+SPCX: Moved +6.1% last session · SpaceX upgraded, eBay downgraded: Wall Street's top analyst calls
+USAR: Moved +12.7% last session · USA Rare Earth Soars 19% as China Weighs Rare Earth Export Ban Over U.S. Chip Bill
+AAPL: Warren Buffett’s Apple Bet Turned $100,000 Into $1.2 Million. Berkshire’s Stake Was Worth $76 Billion at La…
 ABBV: VKTX, ABBV Stocks In Focus: Analysts Weigh Obesity Drug Deal As Drugmaker Resubmits TrenibotE To FDA
+ARM: SoftBank CEO Masayoshi Son Sees AI Industry Growing 50-Fold By 2040, Says Arm Holdings Has ‘Great Opportuni…
 CB: Chubb to Acquire Grupo ASSA's Insurance Business for $1.2 Billion
-COIN: BMNR Has Billions In Staked Ethereum At Stake As It Leads Quantum Security Push With Coinbase, BNY
-COST: Costco cutting prices on popular items after receiving tariff refunds
+COIN: ‘No Immediate Threat’: Coinbase CEO Says Crypto Is Preparing for Quantum Computing Threat Faster Than the R…
+COST: Costco Is Giving Shoppers Most of Its $489 Million in Tariff Refunds. Charlie Munger Told Shareholders in 2…
+CRWD: CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks
+CVX: Update: Chevron, Shell, Chinese Firms Sign Gas Exploration Deal With Kazakhstan
+HAL: Distributed Temperature Sensing (DTS) Market Forecast to Grow from $873.6 Million (2025) to $1.3 Billion by…
+JNJ: Liposomal Chemotherapy Market Forecast to Grow from $3.39 Billion (2026) to $4.87 Billion by 2030, Profilin…
+KO: Coca-Cola vs. Lululemon: Coca-Cola Is Raising Its Profit Outlook While Lululemon Faces a Major Reset. Which…
+LEN: Lennar Profit Outlook Cut on Weaker 2027 Prices, Deliveries, Morgan Stanley Says
+LLY: Weight Loss Drugs Market Forecast to Grow from $39.18 Billion (2026) to $108.53 Billion by 2030, Profiling …
+MRK: MRK vs. PFE: Which Drugmaker Holds an Edge Amid Soft 2027 Outlook?
+MRVL: China Risk Hangs Over MRVL-LITE Deal, Says Rosenblatt — Flags COHR As Most Exposed To Optical Supply Curbs
+MSFT: Veterinary Data Lakehouse Platforms Market Forecast to Grow from $1.12 Billion (2026) to $1.89 Billion by 2…
+PEP: A 67-Year-Old Bought 1,000 PepsiCo Shares the Day Elliott Disclosed a $4 Billion Stake. Now the Hedge Fund …
+PG: Postbiotic Ferment Lysates Market Forecast to Grow from $1.31 Billion (2026) to $2.19 Billion by 2030, Prof…
+PLTR: Open-Source Intelligence (OSINT) Fusion for Defense Intelligence Market Forecast to Grow from $5.68 Billion…
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
 KBH: short under 37.42 stop 37.86 2R 36.54 (227 sh)
