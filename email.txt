@@ -1,36 +1,32 @@
 Day-trade prep for Thu 12/24 (levels from the Dec 23 close)
 
 IN PLAY ON NEWS
-MSTR: Premarket +3.5% · Strategy Eliminated eBay (EBAY) Position as Stock Reaches Valuation Targets
-ABVX: Moved +7.8% last session · Abivax rises after filing FDA application for ulcerative colitis drug obefazimod
-ACAD: Moved +5.8% last session
-AGLT: Premarket +5.2%
-ALM: Moved +10.3% last session · Almonty Industries Stock Jumps as Sangdong Tungsten Plant Reaches Steady State
-ANT: Moved +10.9% last session · Market Chatter: Anthropic Pushed by SEC to Use White House's Preferred Term 'Super Intelligence' in IPO Filing
-APLD: Moved +8.4% last session · Applied Digital Soars 8% as Gerstner Buys Back Into CoreWeave: “Too Cheap to Ignore”
-ASTS: Moved −5.2% last session · SpaceX’s Starship Double Catch Wins Retail Bulls, But ASTS Leads Weekly Gains – SPCX Edges Past VOYG As RKL…
-AXTI: Moved +5.8% last session
-BKD: Moved +5.8% last session
-BMNR: Premarket +3.0% · Tom Lee Defends $188M Bitmine Pay Package, But SEC Filing Reveals Millions In Cash Awards Without Performan…
-BRVE: Moved −7.0% last session
-COLD: Moved +6.1% last session · A $400,000 Portfolio in Americold Realty Trust, UPS and First Interstate BancSystem Pays $23,480 a Year in …
-CRCL: Premarket +3.0% · Circle Internet Group (CRCL) Backs $300 Million Arc Deal With Omni Migration
-CRWV: Moved +6.6% last session · CoreWeave Insider Sold Shares Worth $3,000,024, According to a Recent SEC Filing
-DXC: Moved −5.2% last session
-ERAS: Moved +7.7% last session
-KBR: Moved −5.4% last session
-LYCA: Moved −5.4% last session
-POWI: Moved +7.0% last session
-RGTI: Moved −6.4% last session · Rigetti vs. D-Wave: Which Quantum Computing Stock Is the Better Buy?
-SA: Moved +14.5% last session · Seabridge Gold jumps 12% as British Columbia restores key mining approval
-USAR: Premarket −8.4% · MP, USAR, CRML, UAMY Stocks Tumble Overnight: Critical Metals CEO Says China Truce Won’t Fix Supply Chains …
-VERA: Moved +7.6% last session · VERA Stock Rises After FDA Fast-Tracks Full Approval Bid For Kidney Disease Therapy
-WING: Moved +7.2% last session
-WIX: Moved −6.7% last session
-WULF: Moved +5.6% last session
-YOU: Moved −5.9% last session
+AGLT: Moved +19.5% last session
+ETON: Moved +5.3% last session
+GLXY: Moved +6.0% last session
+GNRC: Moved +6.4% last session · TD Cowen Adjusts Price Target on Generac Holdings to $300 From $295
+HSAI: Moved +7.2% last session
+IREN: Moved +7.3% last session · IREN Emerges as a Top 2027 Pick Despite Jim Cramer’s Skepticism
+MAAS: Moved +6.8% last session
+MGNI: Moved +5.9% last session
+NLST: Moved +5.6% last session
+XE: Moved +11.3% last session · Amazon Goes Nuclear: What Its Power Deal Means for Vistra and X-Energy
 AMAT: Why Applied Materials (AMAT) Drew a Downgrade After Record Sales
-AMD: AMD Stock And 2 AI Chip Names Facing Tariff And Supply Pressure
+AVGO: Broadcom CEO Hock Tan Sells $17 Million of AVGO Stock Near $400
+CB: CB's Proposed ASSA Deal to Expand Overseas General Insurance Business
+COST: Costco says it’s slashing prices after tariff refunds to help strapped consumers. Which items can you snag …
+HOOD: Robinhood Markets CEO Tenev Awarded 20.75 Million Performance Stock Units
+KBH: KB Home (KBH) After Weak Earnings And Guidance Reset The Valuation Debate
+LEN: Should Weaker Outlook Require Action From Lennar (LEN) Investors?
+NVDA: Now, right after the downgrade, is not the time to buy Nvidia
+PLTR: Cathie Wood’s ARK Buys Archer Aviation Again, Cuts Palantir Stake
+SNDK: Investor: Sandisk Will Report “FCF of $30 Billion a Year” Within Six Months. Its Contract Floors Have to Hold
+UNH: UnitedHealth (UNH) Lost 17 Hedge Fund Holders. One Fund Grew Its Stake Sixfold
+VST: Vistra Just Gained 14% in a Week on Amazon’s Nuclear Deal. Take Profits, or Buy More?
+ANET: Arista Networks Soars 19% in a Week on Jabil’s AI Outlook and Nvidia’s Rebound. Take Profits, or Buy More?
+CRCL: Circle Soars 15% in a Week, Coinbase Up 13%: “The Market Has Lost the Plot,” Says Circle’s CEO
+FTNT: Enterprise Data Loss Prevention Product Market Forecast to Grow from $4.28 Billion (2026) to $6.91 Billion …
+PANW: Correction: Update: Palo Alto Networks to Acquire Terra Security in $550 Million Deal
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
 MSTR: short under 58.42 stop 59.59 2R 56.08 (85 sh)
