@@ -1,55 +1,56 @@
-Day-trade prep for Wed 12/23 (levels from the Dec 21 close)
+Day-trade prep for Thu 12/24 (levels from the Dec 23 close)
 
 IN PLAY ON NEWS
-AGLT: Moved −5.6% last session · Agility Robotics (AGLT) Moves Digit Into Commercial Deployments Ahead Of SPAC Listing
-ALM: Moved +10.9% last session · Almonty Stock Joins Russell 2000 As Sangdong Expansion Begins
-ANT: Moved +8.8% last session · Opinion: Some AI Companies Will Make Profit “Big Time” Next Year, per Masayoshi Son. Anthropic Has to Prove It
-CDNA: Moved −9.4% last session · CareDx Stock Gains Focus After Relapse Test Data At ASH
-IONQ: Moved −5.7% last session · IonQ (IONQ) Stock Looks Rich Against Its Earnings Outlook
-MP: Moved +5.9% last session · MP Materials Climbs 6% as China Weighs Rare Earth Ban: Gavin Baker Calls DUV Curbs “Ill-Conceived”
-RGTI: Moved −5.3% last session · Rigetti Computing, Inc. (RGTI) Is a Trending Stock: Facts to Know Before Betting on It
-SA: Moved +10.9% last session · Seabridge Gold Gets Regulatory Certainty to Advance KSM Project in British Columbia
-SMDS: Moved +5.4% last session
-SPCX: Moved +6.1% last session · SpaceX upgraded, eBay downgraded: Wall Street's top analyst calls
-USAR: Moved +12.7% last session · USA Rare Earth Soars 19% as China Weighs Rare Earth Export Ban Over U.S. Chip Bill
-AAPL: Warren Buffett’s Apple Bet Turned $100,000 Into $1.2 Million. Berkshire’s Stake Was Worth $76 Billion at La…
-ABBV: VKTX, ABBV Stocks In Focus: Analysts Weigh Obesity Drug Deal As Drugmaker Resubmits TrenibotE To FDA
-ARM: SoftBank CEO Masayoshi Son Sees AI Industry Growing 50-Fold By 2040, Says Arm Holdings Has ‘Great Opportuni…
-CB: Chubb to Acquire Grupo ASSA's Insurance Business for $1.2 Billion
-COIN: ‘No Immediate Threat’: Coinbase CEO Says Crypto Is Preparing for Quantum Computing Threat Faster Than the R…
-COST: Costco Is Giving Shoppers Most of Its $489 Million in Tariff Refunds. Charlie Munger Told Shareholders in 2…
-CRWD: CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks
-CVX: Update: Chevron, Shell, Chinese Firms Sign Gas Exploration Deal With Kazakhstan
-HAL: Distributed Temperature Sensing (DTS) Market Forecast to Grow from $873.6 Million (2025) to $1.3 Billion by…
-JNJ: Liposomal Chemotherapy Market Forecast to Grow from $3.39 Billion (2026) to $4.87 Billion by 2030, Profilin…
-KO: Coca-Cola vs. Lululemon: Coca-Cola Is Raising Its Profit Outlook While Lululemon Faces a Major Reset. Which…
-LEN: Lennar Profit Outlook Cut on Weaker 2027 Prices, Deliveries, Morgan Stanley Says
-LLY: Weight Loss Drugs Market Forecast to Grow from $39.18 Billion (2026) to $108.53 Billion by 2030, Profiling …
-MRK: MRK vs. PFE: Which Drugmaker Holds an Edge Amid Soft 2027 Outlook?
-MRVL: China Risk Hangs Over MRVL-LITE Deal, Says Rosenblatt — Flags COHR As Most Exposed To Optical Supply Curbs
-MSFT: Veterinary Data Lakehouse Platforms Market Forecast to Grow from $1.12 Billion (2026) to $1.89 Billion by 2…
-PEP: A 67-Year-Old Bought 1,000 PepsiCo Shares the Day Elliott Disclosed a $4 Billion Stake. Now the Hedge Fund …
-PG: Postbiotic Ferment Lysates Market Forecast to Grow from $1.31 Billion (2026) to $2.19 Billion by 2030, Prof…
-PLTR: Open-Source Intelligence (OSINT) Fusion for Defense Intelligence Market Forecast to Grow from $5.68 Billion…
+MSTR: Premarket +3.5% · Strategy Eliminated eBay (EBAY) Position as Stock Reaches Valuation Targets
+ABVX: Moved +7.8% last session · Abivax rises after filing FDA application for ulcerative colitis drug obefazimod
+ACAD: Moved +5.8% last session
+AGLT: Premarket +5.2%
+ALM: Moved +10.3% last session · Almonty Industries Stock Jumps as Sangdong Tungsten Plant Reaches Steady State
+ANT: Moved +10.9% last session · Market Chatter: Anthropic Pushed by SEC to Use White House's Preferred Term 'Super Intelligence' in IPO Filing
+APLD: Moved +8.4% last session · Applied Digital Soars 8% as Gerstner Buys Back Into CoreWeave: “Too Cheap to Ignore”
+ASTS: Moved −5.2% last session · SpaceX’s Starship Double Catch Wins Retail Bulls, But ASTS Leads Weekly Gains – SPCX Edges Past VOYG As RKL…
+AXTI: Moved +5.8% last session
+BKD: Moved +5.8% last session
+BMNR: Premarket +3.0% · Tom Lee Defends $188M Bitmine Pay Package, But SEC Filing Reveals Millions In Cash Awards Without Performan…
+BRVE: Moved −7.0% last session
+COLD: Moved +6.1% last session · A $400,000 Portfolio in Americold Realty Trust, UPS and First Interstate BancSystem Pays $23,480 a Year in …
+CRCL: Premarket +3.0% · Circle Internet Group (CRCL) Backs $300 Million Arc Deal With Omni Migration
+CRWV: Moved +6.6% last session · CoreWeave Insider Sold Shares Worth $3,000,024, According to a Recent SEC Filing
+DXC: Moved −5.2% last session
+ERAS: Moved +7.7% last session
+KBR: Moved −5.4% last session
+LYCA: Moved −5.4% last session
+POWI: Moved +7.0% last session
+RGTI: Moved −6.4% last session · Rigetti vs. D-Wave: Which Quantum Computing Stock Is the Better Buy?
+SA: Moved +14.5% last session · Seabridge Gold jumps 12% as British Columbia restores key mining approval
+USAR: Premarket −8.4% · MP, USAR, CRML, UAMY Stocks Tumble Overnight: Critical Metals CEO Says China Truce Won’t Fix Supply Chains …
+VERA: Moved +7.6% last session · VERA Stock Rises After FDA Fast-Tracks Full Approval Bid For Kidney Disease Therapy
+WING: Moved +7.2% last session
+WIX: Moved −6.7% last session
+WULF: Moved +5.6% last session
+YOU: Moved −5.9% last session
+AMAT: Why Applied Materials (AMAT) Drew a Downgrade After Record Sales
+AMD: AMD Stock And 2 AI Chip Names Facing Tariff And Supply Pressure
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
-KBH: short under 37.42 stop 37.86 2R 36.54 (227 sh)
-TOL: short under 128.36 stop 129.50 2R 126.08 (87 sh)
-DHI: short under 127.73 stop 128.80 2R 125.59 (93 sh)
-GDX: short under 75.15 stop 75.84 2R 73.77 (144 sh)
-XLC: long over 116.38 stop 115.78 2R 117.58 (166 sh)
-XLK: long over 169.72 stop 168.49 2R 172.18 (81 sh)
-XLK: short under 167.03 stop 168.26 2R 164.57 (81 sh)
-IGV: long over 106.05 stop 105.29 2R 107.57 (131 sh)
-IGV: short under 104.30 stop 105.06 2R 102.78 (131 sh)
-JNJ: short under 251.50 stop 252.89 2R 248.72 (71 sh)
-IWM: short under 265.78 stop 266.90 2R 263.54 (89 sh)
-XLY: long over 118.63 stop 118.12 2R 119.65 (196 sh)
-XLF: short under 54.62 stop 54.85 2R 54.16 (434 sh)
-RSP: short under 213.63 stop 214.39 2R 212.11 (131 sh)
-XLU: long over 42.94 stop 42.77 2R 43.28 (588 sh)
-XLU: short under 42.44 stop 42.61 2R 42.10 (588 sh)
-PG: long over 174.65 stop 174.00 2R 175.95 (153 sh)
-PG: short under 172.35 stop 173.00 2R 171.05 (153 sh)
+MSTR: short under 58.42 stop 59.59 2R 56.08 (85 sh)
+LEN: short under 61.94 stop 62.69 2R 60.44 (133 sh)
+XLU: long over 43.45 stop 43.29 2R 43.77 (625 sh)
+XLY: long over 118.53 stop 118.04 2R 119.51 (204 sh)
+PHM: short under 112.34 stop 113.29 2R 110.44 (105 sh)
+DHI: short under 129.91 stop 130.96 2R 127.81 (95 sh)
+SO: long over 93.54 stop 93.22 2R 94.18 (312 sh)
+IGV: long over 103.94 stop 103.22 2R 105.38 (138 sh)
+IGV: short under 102.64 stop 103.36 2R 101.20 (138 sh)
+LOW: long over 218.42 stop 217.12 2R 221.02 (76 sh)
+LOW: short under 216.29 stop 217.59 2R 213.69 (76 sh)
+WMT: long over 123.55 stop 122.97 2R 124.71 (172 sh)
+WMT: short under 122.59 stop 123.17 2R 121.43 (172 sh)
+CVX: long over 209.25 stop 208.20 2R 211.35 (95 sh)
+CVX: short under 206.61 stop 207.66 2R 204.51 (95 sh)
+JNJ: short under 254.37 stop 255.70 2R 251.71 (75 sh)
+ABBV: long over 292.70 stop 291.22 2R 295.66 (67 sh)
+ABBV: short under 289.40 stop 290.88 2R 286.44 (67 sh)
+PEP: long over 140.21 stop 139.50 2R 141.63 (140 sh)
 
 Full page: https://claude.ai/artifact/C9TorDzSY9gkZ4XNfr6wGL
