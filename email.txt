@@ -1,52 +1,53 @@
-Day-trade prep for Thu 12/24 (levels from the Dec 23 close)
+Day-trade prep for Fri 12/25 (levels from the Dec 24 close)
 
 IN PLAY ON NEWS
-AGLT: Moved +19.5% last session
-ETON: Moved +5.3% last session
-GLXY: Moved +6.0% last session
-GNRC: Moved +6.4% last session · TD Cowen Adjusts Price Target on Generac Holdings to $300 From $295
-HSAI: Moved +7.2% last session
-IREN: Moved +7.3% last session · IREN Emerges as a Top 2027 Pick Despite Jim Cramer’s Skepticism
-MAAS: Moved +6.8% last session
-MGNI: Moved +5.9% last session
-NLST: Moved +5.6% last session
-XE: Moved +11.3% last session · Amazon Goes Nuclear: What Its Power Deal Means for Vistra and X-Energy
-AMAT: Why Applied Materials (AMAT) Drew a Downgrade After Record Sales
-AVGO: Broadcom CEO Hock Tan Sells $17 Million of AVGO Stock Near $400
-CB: CB's Proposed ASSA Deal to Expand Overseas General Insurance Business
-COST: Costco says it’s slashing prices after tariff refunds to help strapped consumers. Which items can you snag …
-HOOD: Robinhood Markets CEO Tenev Awarded 20.75 Million Performance Stock Units
-KBH: KB Home (KBH) After Weak Earnings And Guidance Reset The Valuation Debate
-LEN: Should Weaker Outlook Require Action From Lennar (LEN) Investors?
-NVDA: Now, right after the downgrade, is not the time to buy Nvidia
-PLTR: Cathie Wood’s ARK Buys Archer Aviation Again, Cuts Palantir Stake
-SNDK: Investor: Sandisk Will Report “FCF of $30 Billion a Year” Within Six Months. Its Contract Floors Have to Hold
-UNH: UnitedHealth (UNH) Lost 17 Hedge Fund Holders. One Fund Grew Its Stake Sixfold
-VST: Vistra Just Gained 14% in a Week on Amazon’s Nuclear Deal. Take Profits, or Buy More?
-ANET: Arista Networks Soars 19% in a Week on Jabil’s AI Outlook and Nvidia’s Rebound. Take Profits, or Buy More?
-CRCL: Circle Soars 15% in a Week, Coinbase Up 13%: “The Market Has Lost the Plot,” Says Circle’s CEO
-FTNT: Enterprise Data Loss Prevention Product Market Forecast to Grow from $4.28 Billion (2026) to $6.91 Billion …
-PANW: Correction: Update: Palo Alto Networks to Acquire Terra Security in $550 Million Deal
+AGLT: Moved +22.8% last session
+ATEX: Moved −5.5% last session
+GLXY: Moved +8.9% last session
+GNRC: Moved +6.4% last session · Generac’s ‘Bulk Power Overhang Is Over,’ Says Jefferies After DOE’s Power Grid Security Proposal — GNRC Sto…
+HSAI: Moved +5.7% last session
+IREN: Moved +8.6% last session · IREN Is Surging 9% Today but Remains Down 64% This Year. What Will It Take to Get IREN Stock Back to $20?
+LYCA: Moved +10.2% last session
+MAAS: Moved +18.9% last session
+MGNI: Moved +5.6% last session
+ONDS: Moved +10.0% last session · Ondas Soars 10% as Drone Stocks Rally and It Confirms Up to $500 Million Army Contract
+TPR: Moved +5.8% last session
+XE: Moved +7.4% last session
+AAPL: Apple's New Way to Pay for an iPhone Could Keep Upgrades Coming in 2027
+ABBV: AbbVie (ABBV) Could Be 6% Undervalued On FDA Resubmission News
+AMD: Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning
+CVX: Chevron (CVX) Could Be 50% Undervalued On Kazakhstan Gas Deal News
+GS: Goldman Sachs (GS) Faces a Dealmaking Slowdown as Hedge Fund Ownership Rises
+HOOD: Robinhood CEO Wants Every Employee to Be a '24/7 Employee,' Even While They're Sleeping
+LLY: Beyond Obesity: How Eli Lilly’s $30B-Plus Acquisition Spree Is Reshaping Its Drug Pipeline
+MU: Do Longer Contracts Make Micron Stock a Buy?
+NEE: NextEra Energy (NEE) Will Keep 30% Of XPLR Infrastructure After $1.04 Billion Deal
+NFLX: Netflix World Cup deal sparks 'paywall' backlash in Washington
+PLTR: Palantir Stock Hinges On Contracts, Not Sales Growth
+VST: PJM’s CEO Warns of a “Legitimate Reliability Threat” and Possible Outages in 2027. That’s Pricing Power for…
+MRNA: Moderna CEO Stéphane Bancel Just Announced Great News for Investors
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
-MSTR: short under 58.42 stop 59.59 2R 56.08 (85 sh)
-LEN: short under 61.94 stop 62.69 2R 60.44 (133 sh)
-XLU: long over 43.45 stop 43.29 2R 43.77 (625 sh)
-XLY: long over 118.53 stop 118.04 2R 119.51 (204 sh)
-PHM: short under 112.34 stop 113.29 2R 110.44 (105 sh)
-DHI: short under 129.91 stop 130.96 2R 127.81 (95 sh)
-SO: long over 93.54 stop 93.22 2R 94.18 (312 sh)
-IGV: long over 103.94 stop 103.22 2R 105.38 (138 sh)
-IGV: short under 102.64 stop 103.36 2R 101.20 (138 sh)
-LOW: long over 218.42 stop 217.12 2R 221.02 (76 sh)
-LOW: short under 216.29 stop 217.59 2R 213.69 (76 sh)
-WMT: long over 123.55 stop 122.97 2R 124.71 (172 sh)
-WMT: short under 122.59 stop 123.17 2R 121.43 (172 sh)
-CVX: long over 209.25 stop 208.20 2R 211.35 (95 sh)
-CVX: short under 206.61 stop 207.66 2R 204.51 (95 sh)
-JNJ: short under 254.37 stop 255.70 2R 251.71 (75 sh)
-ABBV: long over 292.70 stop 291.22 2R 295.66 (67 sh)
-ABBV: short under 289.40 stop 290.88 2R 286.44 (67 sh)
-PEP: long over 140.21 stop 139.50 2R 141.63 (140 sh)
+INTC: short under 56.51 stop 57.31 2R 54.91 (125 sh)
+HOOD: short under 75.35 stop 76.25 2R 73.55 (111 sh)
+DHI: short under 131.06 stop 132.04 2R 129.10 (102 sh)
+VST: long over 149.74 stop 148.29 2R 152.64 (68 sh)
+VST: short under 146.97 stop 148.42 2R 144.07 (68 sh)
+PGR: long over 230.51 stop 229.43 2R 232.67 (92 sh)
+GDX: short under 77.26 stop 77.89 2R 76.00 (158 sh)
+NFLX: long over 65.77 stop 65.29 2R 66.73 (208 sh)
+NFLX: short under 64.80 stop 65.28 2R 63.84 (208 sh)
+XLK: long over 168.33 stop 167.17 2R 170.65 (86 sh)
+XLK: short under 166.74 stop 167.90 2R 164.42 (86 sh)
+TOL: short under 129.98 stop 131.05 2R 127.84 (93 sh)
+IGV: long over 105.19 stop 104.49 2R 106.59 (142 sh)
+IGV: short under 103.98 stop 104.68 2R 102.58 (142 sh)
+COP: long over 136.94 stop 136.12 2R 138.58 (121 sh)
+COP: short under 135.16 stop 135.98 2R 133.52 (121 sh)
+XOM: long over 160.29 stop 159.46 2R 161.95 (120 sh)
+XOM: short under 159.22 stop 160.05 2R 157.56 (120 sh)
+LOW: long over 219.85 stop 218.61 2R 222.33 (80 sh)
+LOW: short under 217.79 stop 219.03 2R 215.31 (80 sh)
+XLC: long over 118.14 stop 117.60 2R 119.22 (185 sh)
 
 Full page: https://claude.ai/artifact/C9TorDzSY9gkZ4XNfr6wGL
