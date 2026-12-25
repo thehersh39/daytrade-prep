@@ -1,31 +1,32 @@
 Day-trade prep for Fri 12/25 (levels from the Dec 24 close)
 
 IN PLAY ON NEWS
-AGLT: Moved +22.8% last session
+AGLT: Moved +22.8% last session · Santa Delivers Big Gains for Agility Robotics (AGLT) Investors
 ATEX: Moved −5.5% last session
-GLXY: Moved +8.9% last session
+GLXY: Moved +8.9% last session · Galaxy Digital (GLXY) Rallies Into Year-End. Here’s What’s Driving the Gains
 GNRC: Moved +6.4% last session · Generac’s ‘Bulk Power Overhang Is Over,’ Says Jefferies After DOE’s Power Grid Security Proposal — GNRC Sto…
 HSAI: Moved +5.7% last session
-IREN: Moved +8.6% last session · IREN Is Surging 9% Today but Remains Down 64% This Year. What Will It Take to Get IREN Stock Back to $20?
+IREN: Moved +8.6% last session · Santa Claus Rally Sends IREN Ltd. (IREN) Stock Soaring
 LYCA: Moved +10.2% last session
 MAAS: Moved +18.9% last session
 MGNI: Moved +5.6% last session
-ONDS: Moved +10.0% last session · Ondas Soars 10% as Drone Stocks Rally and It Confirms Up to $500 Million Army Contract
-TPR: Moved +5.8% last session
-XE: Moved +7.4% last session
-AAPL: Apple's New Way to Pay for an iPhone Could Keep Upgrades Coming in 2027
+ONDS: Moved +10.0% last session · Boeing, RTX Rake Up Multi-Million-Dollar Contracts — But Ondas Is The Standout Pick This Week
+TPR: Moved +5.8% last session · Wall Street Analysts Believe Tapestry (TPR) Could Rally 26.06%: Here's is How to Trade
+XE: Moved +7.4% last session · X-Energy (XE) Catches the Santa Claus Rally Wave
+AAPL: Apple Could “Become the Kings of Local AI,” Says Hugging Face’s CEO. That’s Why It Can Skip the Capex Race
 ABBV: AbbVie (ABBV) Could Be 6% Undervalued On FDA Resubmission News
-AMD: Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning
 CVX: Chevron (CVX) Could Be 50% Undervalued On Kazakhstan Gas Deal News
 GS: Goldman Sachs (GS) Faces a Dealmaking Slowdown as Hedge Fund Ownership Rises
-HOOD: Robinhood CEO Wants Every Employee to Be a '24/7 Employee,' Even While They're Sleeping
 LLY: Beyond Obesity: How Eli Lilly’s $30B-Plus Acquisition Spree Is Reshaping Its Drug Pipeline
-MU: Do Longer Contracts Make Micron Stock a Buy?
+LRCX: Trump Will Sign the Chip Bill He Said Could Drive Stocks Down “Very Substantially.” Lam Has More at Stake
+MRVL: Trump Will Sign the Chip Bill. Lumentum’s $115 Billion Marvell Deal Still Needs Beijing’s Approval
+MU: Micron Now Holds a 9.6% Stake in Wolfspeed After Its $600 Million Deal. Memory Profits Are Buying Into Sili…
 NEE: NextEra Energy (NEE) Will Keep 30% Of XPLR Infrastructure After $1.04 Billion Deal
 NFLX: Netflix World Cup deal sparks 'paywall' backlash in Washington
 PLTR: Palantir Stock Hinges On Contracts, Not Sales Growth
+SNDK: SanDisk Is Down 9% in a Week Even After a 195% Run This Year as Wall Street Splits on Memory. Can SNDK Stoc…
 VST: PJM’s CEO Warns of a “Legitimate Reliability Threat” and Possible Outages in 2027. That’s Pricing Power for…
-MRNA: Moderna CEO Stéphane Bancel Just Announced Great News for Investors
+RTX: Boeing, RTX Rake Up Multi-Million-Dollar Contracts — But Ondas Is The Standout Pick This Week
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
 INTC: short under 56.51 stop 57.31 2R 54.91 (125 sh)
