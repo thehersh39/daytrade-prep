@@ -1,36 +1,36 @@
 Day-trade prep for Mon 12/28 (levels from the Dec 24 close)
 
 IN PLAY ON NEWS
-ARM: Premarket −3.5% · Linked to Nvidia’s Top Job, Arm’s CEO Is Now Up for a $273 Million Package
-COIN: Premarket −3.7% · Coinbase, Robinhood And Circle Stocks Give Back Christmas Gains As Bitcoin Slides Below $50K Amid US Strike…
-HOOD: Premarket −3.0% · Robinhood's CEO Could Get $17.3 Billion. Buy The Stock?
-MRVL: Premarket −3.3% · Marvell Technology Stock Has Soared 80% in 2026. This Is Where the Stock Will Be at the End of 2027.
-MSTR: Premarket −4.1% · Short Sellers Target ASST, MSTR, IBIT – But Bitcoin’s Rebound In December Has Complicated The Trade
-MU: Premarket −3.4% · Not Micron. Not AMD. The Hottest Stock in the S&P 500 Is a COVID-19 Darling Now Up Roughly 750% This Year
-SMCI: Premarket −5.7% · Why Is SMCI Down 7% Overnight?
-SNDK: Premarket −4.2% · Sandisk (SNDK) Stock Fair Value Edges Lower As Analysts Cut Multiples On 2028 Demand Questions
-WDC: Premarket −3.3%
-AGLT: Premarket −4.4% · Santa Delivers Big Gains for Agility Robotics (AGLT) Investors
-ATEX: Moved −5.5% last session
-CRWV: Premarket −5.0% · CRWV, NBIS, ORCL: OpenAI Suppliers Plunge Premarket As AI Lab Reportedly Misses Internal Q4 Target
-GLXY: Premarket −5.0% · Galaxy Digital (GLXY) Rallies Into Year-End. Here’s What’s Driving the Gains
-GNRC: Moved +6.4% last session · Generac (GNRC) Stock May Be 11% Undervalued Following AI Backup Power Demand
-HSAI: Premarket −3.6% · Soft Q4 Outlook Puts Hesai Group Stock Focus On China Auto Demand
-IREN: Premarket −5.4% · “At Least Four Neocloud Acquisitions” Are Coming in 2027, per SemiAnalysis. So Where Does That Leave Nebius…
-LYCA: Moved +10.2% last session
-MAAS: Premarket −3.3%
-MGNI: Moved +5.6% last session
-NBIS: Premarket −4.6% · CRWV, NBIS, ORCL: OpenAI Suppliers Plunge Premarket As AI Lab Reportedly Misses Internal Q4 Target
-ONDS: Moved +10.0% last session · Boeing, RTX Rake Up Multi-Million-Dollar Contracts — But Ondas Is The Standout Pick This Week
-SKHY: Premarket −3.6% · SKHY Stock In Focus: South Korean Giant Starts Mass Production Of New Memory Chip Ahead Of Schedule
-TPR: Moved +5.8% last session · Wall Street Analysts Believe Tapestry (TPR) Could Rally 26.06%: Here's is How to Trade
-USAR: Premarket +10.1% · USAR, MP, UUUU Stocks Jump Overnight After Trump’s China Chip Move: Retail Traders Speculate Nvidia, Micron…
-XE: Premarket −3.7% · X-Energy's Q3: An Early Permit and a 12-Unit Deal
-AAPL: Apple Beats Nvidia In AI’s Biggest Year — Dan Niles Says AI Stocks Could Hit A ‘Rough’ Patch In Q1 2027 Bef…
-CVX: Zacks Industry Outlook Highlights ExxonMobil, Chevron, BP and Shell
+AGLT: Moved −12.1% last session · Santa Delivers Big Gains for Agility Robotics (AGLT) Investors
+BILI: Moved −8.0% last session · Has Bilibili (NasdaqGS:BILI) Fallen Too Far Below Its Cash Flow Value?
+BOOT: Moved +7.1% last session
+CBRS: Moved −7.5% last session · Cerebras Lawsuit Highlights a $36 Billion AI Accounting Risk for Big Tech
+DAVE: Moved −5.8% last session · Dave Stock Already Prices In Worse-Than-Expected Bank Charter Outcome, StoneX Says
+IONQ: Moved −5.6% last session · How Much Could You Lose In IonQ Stock Now?
+IQMX: Moved −6.1% last session · 3 Key Takeaways Investors Should Know About IQM Quantum Computers Stock
+LEGN: Moved −6.0% last session
+MAAS: Moved −11.8% last session
+MRNA: Moved −8.4% last session · Moderna, Recordati Post Positive Results for Rare Metabolic Disorder
+NLST: Moved +13.0% last session
+QBTS: Moved −5.9% last session · Here's How International Collabs Drive QBTS's Global Expansion in 2026
+QNT: Moved −7.0% last session · Down 25% and 50%, Quantum Computing Leaders Quantinuum and IonQ Could Be Worth This Much by Year-End 2027
+RGTI: Moved −6.1% last session · Not IonQ. Not Rigetti. This Is the Quantum Stock I'd Buy for 2027 and Beyond.
+SLS: Moved −6.1% last session
+SNAP: Moved −5.1% last session · SNAP near-term technical setup: cautiously bullish
+USAR: Moved +13.0% last session · USA Rare Earth Surges 30% in Five Trading Sessions as China Weighs Export Restrictions. The Rare Earths Ex-…
+WRBY: Moved −7.6% last session
+XPEV: Moved −5.8% last session
+ABBV: Can AbbVie (ABBV) Trade At A Discount After New Drug Deals?
+AMD: AMD CEO Lisa Su Sold $16 Million of Stock Earlier This Month. Shares Are Still Up 120% This Year Despite a …
+ARM: Linked to Nvidia’s Top Job, Arm’s CEO Is Now Up for a $273 Million Package
 DUK: Rate Approval Could Be A Big Deal For Duke Energy Stock (DUK)
-GS: Oppenheimer Upgraded Goldman Sachs (GS), but Flagged One Risk
+GS: Update: Goldman Sachs Alternatives to Take Controlling Stake in Korean Navigation Service
 HD: Robinhood CEO Says a $1 Trillion IPO Would Need to Hit $1 Quadrillion to Match The Home Depot's 1,000x Return
+JNJ: Johnson & Johnson Completes $2.2 Billion Acquisition of Ollin Biosciences
+KO: PepsiCo Downgraded, Coca-Cola Price Target Raised As Freedom Broker Plays Down Weight-Loss Drug Fears
+MSTR: Strategy buys no Bitcoin for a week, spends $242.6M on STRC buyback
+PEP: PepsiCo Downgraded, Coca-Cola Price Target Raised As Freedom Broker Plays Down Weight-Loss Drug Fears
+SMCI: Super Micro Seeks Approval for 750 Million More Shares as Its Headroom Runs Low
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
 INTC: short under 56.51 stop 57.31 2R 54.91 (125 sh)
