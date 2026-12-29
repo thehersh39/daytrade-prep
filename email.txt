@@ -1,46 +1,48 @@
 Day-trade prep for Tue 12/29 (levels from the Dec 28 close)
 
 IN PLAY ON NEWS
-AGLT: Moved −6.4% last session · Agility Robotics (AGLT) Just Fell Double Digits. Here’s What Happened
-ALAB: Moved −5.2% last session · Astera Labs Is Down 58% From Its June High. What Will It Take to Get Back to $490?
-IONQ: Moved +9.6% last session · IonQ to join S&P MidCap 400, lifting quantum stocks
-MAAS: Moved −35.6% last session
-MRNA: Moved +6.0% last session · Moderna Wins Appeals Court Ruling in Covid Vaccine Patent Case
-SITM: Moved −5.2% last session · SITM Stock's Dip Pays Only If The Cash Follows
+AGLT: Moved −7.3% last session · Tesla's Optimus vs. Agility's Digit: Only 1 Humanoid Robot Has Paying Customers Today
+ALAB: Moved −6.1% last session · Astera Labs Is Down 58% From Its June High. What Will It Take to Get Back to $490?
+BEP: Moved +6.5% last session · Brookfield Renewable Subsidiaries to Renew Normal Course Issuer Bids (NYSE/TSX:BEP)
+BILI: Moved −5.2% last session · Bilibili (BILI) Loses Steam Ahead of 2027
+CIFR: Moved −5.8% last session · What Next For Cipher Digital Stock After The Jump?
+GLXY: Moved −6.4% last session
+INSW: Moved +6.5% last session · International Seaways (INSW): Spot Rate Surge Drives Highest Quarterly Earnings in 10 Years
+IONQ: Moved +7.8% last session · IonQ Stock Gains After S&P 400 Move as Rigetti and D-Wave Shares Recover
+MAAS: Moved −40.0% last session
+MRNA: Moved +7.2% last session · Update: Moderna Shares Rise After Appeals Court Ruling in Covid Vaccine Patent Case
+NMM: Moved +5.3% last session
+PBF: Moved +6.0% last session
+PLBL: Moved −16.4% last session
+PURR: Moved −8.8% last session
+SITM: Moved −6.1% last session · SITM Stock's Dip Pays Only If The Cash Follows
 ABBV: Can AbbVie (ABBV) Trade At A Discount After New Drug Deals?
-ARM: AI Agents Would Need “Something Like 40x” More CPUs, Says Cloudflare’s CEO. That’s Great News for AMD and Arm
-COIN: Wall Street Downgraded Coinbase Right After It Landed a Bank Charter. I’m Buying
-HOOD: 'Nice looking guy' Robinhood's Vlad Tenev Gets Trump's Praise as CEO Calls Trump Accounts 'Most Powerful' C…
+COIN: Kalshi, Coinbase and Bitnomial Face Legal Setback Over Single-Stock Contracts
+JNJ: Market Chatter: Johnson & Johnson Proceeds With $5.5 Billion Baby Powder, Talc Products Lawsuits Settlement
 MSTR: Strategy’s CEO Says STRC “Can Absolutely Be a Multi-Trillion-Dollar Product.” Common Holders Foot the Divid…
-NVDA: S&P Global casts fresh doubt on Nvidia's financial outlook
-PEP: PepsiCo Trades at 17x Earnings, Below Its 21x Average. Is Freedom Broker Wrong to Downgrade It?
-PLTR: Palantir CEO has an answer for why ordinary Americans dislike AI
-SNDK: Sandisk Spent $5 Billion on Buybacks Last Quarter, About 5% of Its Value. Holders’ Slice Grows Fast at That…
-UNH: UnitedHealth's $28 Bid for Surgery Partners: What's at Stake?
+PEP: PepsiCo Stock Has Little Room to Run -- Wall Street Slaps It With a Downgrade
+SNDK: SanDisk Has $10.5B Left in Buybacks—Here’s the Contrarian Math
+TSLA: Musk: Grok 4.8 Is “Just Beta Testing Within SpaceX, Tesla and Trusted Partners.” Anthropic Gets a Little Mo…
+UNH: UnitedHealth Bids $28 For Surgery Partners. The Stock Is Already $27.53. Too Late To Buy?
+ANT: Musk: Grok 4.8 Is “Just Beta Testing Within SpaceX, Tesla and Trusted Partners.” Anthropic Gets a Little Mo…
 IBM: What Could The U.S. Equity Stake Mean For IBM (IBM) Quantum Plans?
-PANW: Is Palo Alto Networks (PANW) Priced For Perfection After Its AI Deals?
-SPCX: SpaceX stock rises after seeking approval to bring Starlink-like network to the moon
+KMB: Kimberly Clark (KMB) Stock Looks Reasonable Despite The Kenvue Deal
+SPCX: Musk: Grok 4.8 Is “Just Beta Testing Within SpaceX, Tesla and Trusted Partners.” Anthropic Gets a Little Mo…
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
-COIN: short under 96.84 stop 98.29 2R 93.94 (68 sh)
-HOOD: long over 75.42 stop 74.53 2R 77.20 (112 sh)
+INTC: long over 58.76 stop 57.98 2R 60.32 (128 sh)
 HOOD: short under 73.63 stop 74.52 2R 71.85 (112 sh)
+COIN: short under 96.84 stop 98.29 2R 93.94 (68 sh)
 VST: long over 148.23 stop 146.83 2R 151.03 (71 sh)
 KBH: short under 39.36 stop 39.78 2R 38.52 (238 sh)
-GDX: short under 75.79 stop 76.42 2R 74.53 (158 sh)
+LEN: long over 64.70 stop 63.99 2R 66.12 (140 sh)
+GDX: long over 76.84 stop 76.21 2R 78.10 (158 sh)
 TOL: short under 130.28 stop 131.31 2R 128.22 (97 sh)
-DHI: short under 130.59 stop 131.51 2R 128.75 (108 sh)
 PHM: short under 113.15 stop 114.01 2R 111.43 (116 sh)
+CB: short under 362.99 stop 364.41 2R 360.15 (70 sh)
 COP: long over 137.93 stop 137.15 2R 139.49 (128 sh)
-COP: short under 136.82 stop 137.60 2R 135.26 (128 sh)
-HAL: long over 31.31 stop 31.07 2R 31.79 (416 sh)
 HAL: short under 30.98 stop 31.22 2R 30.50 (416 sh)
 XHB: short under 95.27 stop 95.78 2R 94.25 (196 sh)
-ABBV: long over 294.80 stop 293.38 2R 297.64 (70 sh)
-ABBV: short under 292.44 stop 293.86 2R 289.60 (70 sh)
-XLE: long over 62.53 stop 62.23 2R 63.13 (333 sh)
-XLE: short under 62.08 stop 62.38 2R 61.48 (333 sh)
-HD: long over 332.68 stop 331.27 2R 335.50 (70 sh)
-HD: short under 330.20 stop 331.61 2R 327.38 (70 sh)
+SLB: short under 46.83 stop 47.16 2R 46.17 (303 sh)
 
 Full page: https://claude.ai/artifact/C9TorDzSY9gkZ4XNfr6wGL
