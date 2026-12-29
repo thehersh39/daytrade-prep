@@ -1,58 +1,57 @@
-Day-trade prep for Mon 12/28 (levels from the Dec 24 close)
+Day-trade prep for Tue 12/29 (levels from the Dec 28 close)
 
 IN PLAY ON NEWS
-AGLT: Moved −12.1% last session · Santa Delivers Big Gains for Agility Robotics (AGLT) Investors
-BILI: Moved −8.0% last session · Has Bilibili (NasdaqGS:BILI) Fallen Too Far Below Its Cash Flow Value?
-BOOT: Moved +7.1% last session
-CBRS: Moved −7.5% last session · Cerebras Lawsuit Highlights a $36 Billion AI Accounting Risk for Big Tech
-DAVE: Moved −5.8% last session · Dave Stock Already Prices In Worse-Than-Expected Bank Charter Outcome, StoneX Says
-IONQ: Moved −5.6% last session · How Much Could You Lose In IonQ Stock Now?
-IQMX: Moved −6.1% last session · 3 Key Takeaways Investors Should Know About IQM Quantum Computers Stock
-LEGN: Moved −6.0% last session
-MAAS: Moved −11.8% last session
-MRNA: Moved −8.4% last session · Moderna, Recordati Post Positive Results for Rare Metabolic Disorder
-NLST: Moved +13.0% last session
-QBTS: Moved −5.9% last session · Here's How International Collabs Drive QBTS's Global Expansion in 2026
-QNT: Moved −7.0% last session · Down 25% and 50%, Quantum Computing Leaders Quantinuum and IonQ Could Be Worth This Much by Year-End 2027
-RGTI: Moved −6.1% last session · Not IonQ. Not Rigetti. This Is the Quantum Stock I'd Buy for 2027 and Beyond.
-SLS: Moved −6.1% last session
-SNAP: Moved −5.1% last session · SNAP near-term technical setup: cautiously bullish
-USAR: Moved +13.0% last session · USA Rare Earth Surges 30% in Five Trading Sessions as China Weighs Export Restrictions. The Rare Earths Ex-…
-WRBY: Moved −7.6% last session
-XPEV: Moved −5.8% last session
+AGLT: Premarket +7.5% · Agility Robotics (AGLT) Just Fell Double Digits. Here’s What Happened
+BILI: Moved −8.1% last session · Bilibili (BILI) Loses Steam Ahead of 2027
+BOOT: Moved +5.6% last session · Boot Barn (BOOT) Stock Could Be 30% Overvalued On Cash Flow
+CBRS: Moved −5.1% last session · Why Cerebras Systems (CBRS) is Getting Dumped Ahead of 2027
+CIFR: Moved +5.7% last session
+DAVE: Moved −6.6% last session · Dave Stock Already Prices In Worse-Than-Expected Bank Charter Outcome, StoneX Says
+IONQ: Premarket +5.2% · S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage —  BE, NVDA, ASML, AAPL, IONQ In Focus
+IQMX: Moved −5.4% last session
+LEGN: Moved −5.3% last session
+MAAS: Moved −16.3% last session
+MRNA: Moved −6.4% last session · Moderna (MRNA) Hits a Wall Before 2027 After an 858% Run
+NLST: Moved +17.0% last session · Netlist (NLST) Stock Looks Fully Priced As Earnings Face A Durability Test
+PLBL: Moved +8.3% last session
+QBTS: Moved −5.0% last session
+QNT: Moved −7.3% last session
+RGTI: Moved −5.1% last session · Why Investors Are Dumping Rigetti Computing (RGTI) Ahead of 2027
+USAR: Moved +13.1% last session · USA Rare Earth Surges 30% in Five Trading Sessions as China Weighs Export Restrictions. The Rare Earths Ex-…
+XPEV: Moved −5.8% last session · XPENG's XENITH Forms Strategic Partnership with SENIOR AUTO and JOYNEXT to Accelerate the Commercial Adopti…
+YOU: Moved +6.5% last session
+AAPL: Nvidia Will Reportedly Spend Its Full $227 Billion Buyback in 5 Quarters, About 1.6x Apple’s Record Pace. T…
 ABBV: Can AbbVie (ABBV) Trade At A Discount After New Drug Deals?
-AMD: AMD CEO Lisa Su Sold $16 Million of Stock Earlier This Month. Shares Are Still Up 120% This Year Despite a …
-ARM: Linked to Nvidia’s Top Job, Arm’s CEO Is Now Up for a $273 Million Package
-DUK: Rate Approval Could Be A Big Deal For Duke Energy Stock (DUK)
-GS: Update: Goldman Sachs Alternatives to Take Controlling Stake in Korean Navigation Service
-HD: Robinhood CEO Says a $1 Trillion IPO Would Need to Hit $1 Quadrillion to Match The Home Depot's 1,000x Return
-JNJ: Johnson & Johnson Completes $2.2 Billion Acquisition of Ollin Biosciences
+AVGO: Broadcom CEO Hock Tan Delivers Bad News for Nvidia Stock Investors. Is It Time to Sell?
+GS: “Take the Capital” When It’s Available, Says Goldman’s CEO. SpaceX Needs It for a Reported $250 Billion of …
+HOOD: 'Nice looking guy' Robinhood's Vlad Tenev Gets Trump's Praise as CEO Calls Trump Accounts 'Most Powerful' C…
+INTC: Intel's Data Center Sales Jumped 78%, but Its Forecast Points Lower
+KLAC: KLA Corp stock analysis: fairly valued as earnings forecasts drive the outlook
 KO: PepsiCo Downgraded, Coca-Cola Price Target Raised As Freedom Broker Plays Down Weight-Loss Drug Fears
-MSTR: Strategy buys no Bitcoin for a week, spends $242.6M on STRC buyback
-PEP: PepsiCo Downgraded, Coca-Cola Price Target Raised As Freedom Broker Plays Down Weight-Loss Drug Fears
-SMCI: Super Micro Seeks Approval for 750 Million More Shares as Its Headroom Runs Low
+LLY: Eli Lilly (LLY) Stock May Be 23% Undervalued After Raised 2026 Guidance
+META: Kingdom Holding Sells Stakes in Citigroup, Meta, Others for $2.07 Billion
+MSFT: Microsoft CEO pours cold water on Wall Street’s biggest bet
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
-INTC: short under 56.51 stop 57.31 2R 54.91 (125 sh)
-HOOD: short under 75.35 stop 76.25 2R 73.55 (111 sh)
-DHI: short under 131.06 stop 132.04 2R 129.10 (102 sh)
-VST: long over 149.74 stop 148.29 2R 152.64 (68 sh)
-VST: short under 146.97 stop 148.42 2R 144.07 (68 sh)
-PGR: long over 230.51 stop 229.43 2R 232.67 (92 sh)
-GDX: short under 77.26 stop 77.89 2R 76.00 (158 sh)
-NFLX: long over 65.77 stop 65.29 2R 66.73 (208 sh)
-NFLX: short under 64.80 stop 65.28 2R 63.84 (208 sh)
-XLK: long over 168.33 stop 167.17 2R 170.65 (86 sh)
-XLK: short under 166.74 stop 167.90 2R 164.42 (86 sh)
-TOL: short under 129.98 stop 131.05 2R 127.84 (93 sh)
-IGV: long over 105.19 stop 104.49 2R 106.59 (142 sh)
-IGV: short under 103.98 stop 104.68 2R 102.58 (142 sh)
-COP: long over 136.94 stop 136.12 2R 138.58 (121 sh)
-COP: short under 135.16 stop 135.98 2R 133.52 (121 sh)
-XOM: long over 160.29 stop 159.46 2R 161.95 (120 sh)
-XOM: short under 159.22 stop 160.05 2R 157.56 (120 sh)
-LOW: long over 219.85 stop 218.61 2R 222.33 (80 sh)
-LOW: short under 217.79 stop 219.03 2R 215.31 (80 sh)
-XLC: long over 118.14 stop 117.60 2R 119.22 (185 sh)
+COIN: short under 96.84 stop 98.29 2R 93.94 (68 sh)
+HOOD: long over 75.42 stop 74.53 2R 77.20 (112 sh)
+HOOD: short under 73.63 stop 74.52 2R 71.85 (112 sh)
+VST: long over 148.23 stop 146.83 2R 151.03 (71 sh)
+KBH: short under 39.36 stop 39.78 2R 38.52 (238 sh)
+GDX: short under 75.79 stop 76.42 2R 74.53 (158 sh)
+TOL: short under 130.28 stop 131.31 2R 128.22 (97 sh)
+DHI: short under 130.59 stop 131.51 2R 128.75 (108 sh)
+PHM: short under 113.15 stop 114.01 2R 111.43 (116 sh)
+COP: long over 137.93 stop 137.15 2R 139.49 (128 sh)
+COP: short under 136.82 stop 137.60 2R 135.26 (128 sh)
+HAL: long over 31.31 stop 31.07 2R 31.79 (416 sh)
+HAL: short under 30.98 stop 31.22 2R 30.50 (416 sh)
+XHB: short under 95.27 stop 95.78 2R 94.25 (196 sh)
+ABBV: long over 294.80 stop 293.38 2R 297.64 (70 sh)
+ABBV: short under 292.44 stop 293.86 2R 289.60 (70 sh)
+XLE: long over 62.53 stop 62.23 2R 63.13 (333 sh)
+XLE: short under 62.08 stop 62.38 2R 61.48 (333 sh)
+HD: long over 332.68 stop 331.27 2R 335.50 (70 sh)
+HD: short under 330.20 stop 331.61 2R 327.38 (70 sh)
 
 Full page: https://claude.ai/artifact/C9TorDzSY9gkZ4XNfr6wGL
