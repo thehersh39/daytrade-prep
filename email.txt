@@ -1,36 +1,25 @@
 Day-trade prep for Tue 12/29 (levels from the Dec 28 close)
 
 IN PLAY ON NEWS
-AGLT: Premarket +7.5% · Agility Robotics (AGLT) Just Fell Double Digits. Here’s What Happened
-BILI: Moved −8.1% last session · Bilibili (BILI) Loses Steam Ahead of 2027
-BOOT: Moved +5.6% last session · Boot Barn (BOOT) Stock Could Be 30% Overvalued On Cash Flow
-CBRS: Moved −5.1% last session · Why Cerebras Systems (CBRS) is Getting Dumped Ahead of 2027
-CIFR: Moved +5.7% last session
-DAVE: Moved −6.6% last session · Dave Stock Already Prices In Worse-Than-Expected Bank Charter Outcome, StoneX Says
-IONQ: Premarket +5.2% · S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage —  BE, NVDA, ASML, AAPL, IONQ In Focus
-IQMX: Moved −5.4% last session
-LEGN: Moved −5.3% last session
-MAAS: Moved −16.3% last session
-MRNA: Moved −6.4% last session · Moderna (MRNA) Hits a Wall Before 2027 After an 858% Run
-NLST: Moved +17.0% last session · Netlist (NLST) Stock Looks Fully Priced As Earnings Face A Durability Test
-PLBL: Moved +8.3% last session
-QBTS: Moved −5.0% last session
-QNT: Moved −7.3% last session
-RGTI: Moved −5.1% last session · Why Investors Are Dumping Rigetti Computing (RGTI) Ahead of 2027
-USAR: Moved +13.1% last session · USA Rare Earth Surges 30% in Five Trading Sessions as China Weighs Export Restrictions. The Rare Earths Ex-…
-XPEV: Moved −5.8% last session · XPENG's XENITH Forms Strategic Partnership with SENIOR AUTO and JOYNEXT to Accelerate the Commercial Adopti…
-YOU: Moved +6.5% last session
-AAPL: Nvidia Will Reportedly Spend Its Full $227 Billion Buyback in 5 Quarters, About 1.6x Apple’s Record Pace. T…
+AGLT: Moved −6.4% last session · Agility Robotics (AGLT) Just Fell Double Digits. Here’s What Happened
+ALAB: Moved −5.2% last session · Astera Labs Is Down 58% From Its June High. What Will It Take to Get Back to $490?
+IONQ: Moved +9.6% last session · IonQ to join S&P MidCap 400, lifting quantum stocks
+MAAS: Moved −35.6% last session
+MRNA: Moved +6.0% last session · Moderna Wins Appeals Court Ruling in Covid Vaccine Patent Case
+SITM: Moved −5.2% last session · SITM Stock's Dip Pays Only If The Cash Follows
 ABBV: Can AbbVie (ABBV) Trade At A Discount After New Drug Deals?
-AVGO: Broadcom CEO Hock Tan Delivers Bad News for Nvidia Stock Investors. Is It Time to Sell?
-GS: “Take the Capital” When It’s Available, Says Goldman’s CEO. SpaceX Needs It for a Reported $250 Billion of …
+ARM: AI Agents Would Need “Something Like 40x” More CPUs, Says Cloudflare’s CEO. That’s Great News for AMD and Arm
+COIN: Wall Street Downgraded Coinbase Right After It Landed a Bank Charter. I’m Buying
 HOOD: 'Nice looking guy' Robinhood's Vlad Tenev Gets Trump's Praise as CEO Calls Trump Accounts 'Most Powerful' C…
-INTC: Intel's Data Center Sales Jumped 78%, but Its Forecast Points Lower
-KLAC: KLA Corp stock analysis: fairly valued as earnings forecasts drive the outlook
-KO: PepsiCo Downgraded, Coca-Cola Price Target Raised As Freedom Broker Plays Down Weight-Loss Drug Fears
-LLY: Eli Lilly (LLY) Stock May Be 23% Undervalued After Raised 2026 Guidance
-META: Kingdom Holding Sells Stakes in Citigroup, Meta, Others for $2.07 Billion
-MSFT: Microsoft CEO pours cold water on Wall Street’s biggest bet
+MSTR: Strategy’s CEO Says STRC “Can Absolutely Be a Multi-Trillion-Dollar Product.” Common Holders Foot the Divid…
+NVDA: S&P Global casts fresh doubt on Nvidia's financial outlook
+PEP: PepsiCo Trades at 17x Earnings, Below Its 21x Average. Is Freedom Broker Wrong to Downgrade It?
+PLTR: Palantir CEO has an answer for why ordinary Americans dislike AI
+SNDK: Sandisk Spent $5 Billion on Buybacks Last Quarter, About 5% of Its Value. Holders’ Slice Grows Fast at That…
+UNH: UnitedHealth's $28 Bid for Surgery Partners: What's at Stake?
+IBM: What Could The U.S. Equity Stake Mean For IBM (IBM) Quantum Plans?
+PANW: Is Palo Alto Networks (PANW) Priced For Perfection After Its AI Deals?
+SPCX: SpaceX stock rises after seeking approval to bring Starlink-like network to the moon
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
 COIN: short under 96.84 stop 98.29 2R 93.94 (68 sh)
