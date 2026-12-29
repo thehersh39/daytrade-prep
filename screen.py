@@ -20,7 +20,7 @@ while sess.weekday() >= 5: sess += dt.timedelta(days=1)
 today = sess.strftime("%Y%m%d")
 
 # ---- daily candles ----
-raw = yf.download(T, period="6mo", interval="1d", group_by="ticker", auto_adjust=False, threads=True, progress=False)
+raw = yf.download(T, period="1y", interval="1d", group_by="ticker", auto_adjust=False, threads=True, progress=False)
 B = {}
 for t in T:
     try:
@@ -76,40 +76,97 @@ for t, q in Q.items():
     if p and (q.get("marketState") in ("PRE", "PREPRE") or dt.datetime.fromtimestamp(pt, CT).date() == now_ct.date()):
         PRE[t] = round(float(p), 2)
 
-# ---- setups (same rules as the original browser screen) ----
+# ---- setups ----
 f = lambda v: round(v + 0.0, 2)
+def ema(X, n):
+    k, e, out = 2 / (n + 1), X[0], []
+    for x in X: e = x * k + e * (1 - k); out.append(e)
+    return out
+def rsi(X, n=2):
+    out, ag, al = [50.0] * len(X), 0.0, 0.0
+    for k in range(1, len(X)):
+        ch = X[k] - X[k-1]; g, l = max(ch, 0), max(-ch, 0)
+        if k <= n: ag += g / n; al += l / n
+        else: ag = (ag * (n - 1) + g) / n; al = (al * (n - 1) + l) / n
+        if k >= n: out[k] = 100.0 if al == 0 else 100 - 100 / (1 + ag / al)
+    return out
+COIL = {"Bollinger squeeze", "Inside day", "NR7 coil"}
 R = []
 for t, D in B.items():
     n = len(D); i = n - 1
-    C = [b["c"] for b in D]; H = [b["h"] for b in D]; L = [b["l"] for b in D]; V = [b["v"] for b in D]
+    O = [b["o"] for b in D]; C = [b["c"] for b in D]; H = [b["h"] for b in D]; L = [b["l"] for b in D]; V = [b["v"] for b in D]
     TR = [D[0]["h"] - D[0]["l"]] + [max(D[k]["h"] - D[k]["l"], abs(D[k]["h"] - C[k-1]), abs(D[k]["l"] - C[k-1])) for k in range(1, n)]
     avg = lambda X, a, b: sum(X[a:b+1]) / (b - a + 1)
     atr = avg(TR, i-13, i); c = C[i]; atrp = atr / c * 100
     vavg = avg(V, i-20, i-1); rvol = V[i] / vavg if vavg else 1
     dv = avg([V[k] * C[k] for k in range(n)], i-19, i) / 1e6
     s20, s50 = avg(C, i-19, i), avg(C, i-49, i); w0 = max(0, n-90)
+    s200 = avg(C, i-199, i) if n >= 201 else None; s200p = avg(C, i-200, i-1) if n >= 201 else None
     h90, l90, h5, l5 = max(H[w0:]), min(L[w0:]), max(H[i-4:]), min(L[i-4:])
     rng = H[i] - L[i]; clv = (c - L[i]) / rng if rng else .5; chg = (c / C[i-1] - 1) * 100
-    inside = H[i] < H[i-1] and L[i] > L[i-1]; nr7 = rng <= min(D[k]["h"] - D[k]["l"] for k in range(i-6, i))
-    tags, bias = [], 0
-    if h90 - c <= atr and clv >= .6: tags.append("Near 90-day high"); bias += 1
-    if c - l90 <= atr and clv <= .4: tags.append("Near 90-day low"); bias -= 1
-    if inside: tags.append("Inside day")
-    elif nr7: tags.append("NR7 coil")
-    if abs(c - C[i-1]) >= 1.3 * atr and rvol >= 1.3:
-        if chg > 0 and clv >= .75: tags.append("Momentum up"); bias += 1
-        elif chg < 0 and clv <= .25: tags.append("Momentum down"); bias -= 1
-    if abs(L[i] - s50) <= .35 * atr and c > s50 and clv >= .6 and s20 > s50: tags.append("Bounce off 50-day"); bias += 1
-    if abs(H[i] - s50) <= .35 * atr and c < s50 and clv <= .4 and s20 < s50: tags.append("Rejected at 50-day"); bias -= 1
-    if abs(L[i] - s20) <= .3 * atr and c > s20 and clv >= .6 and c > s50: tags.append("Bounce off 20-day"); bias += 1
+    body = abs(c - O[i]); upw = H[i] - max(c, O[i]); dnw = min(c, O[i]) - L[i]
     trend = 1 if c > s20 > s50 else -1 if c < s20 < s50 else 0
+    E8, E21, RS = ema(C, 8), ema(C, 21), rsi(C, 2)
+    def bw(k):
+        m = avg(C, k-19, k); sd = (sum((x - m) ** 2 for x in C[k-19:k+1]) / 20) ** .5
+        return 4 * sd / m if m else 0
+    bws = [bw(k) for k in range(max(19, i-125), i)]
+    squeeze = bool(bws) and bw(i) <= min(bws)
+    inside = H[i] < H[i-1] and L[i] > L[i-1]; nr7 = rng <= min(D[k]["h"] - D[k]["l"] for k in range(i-6, i))
+    tags, acc = [], [0]
+    def tag(name, b=0): tags.append(name); acc[0] += b
+    # location
+    if h90 - c <= atr and clv >= .6: tag("Near 90-day high", 1)
+    if c - l90 <= atr and clv <= .4: tag("Near 90-day low", -1)
+    # compression: only the strongest one counts
+    if squeeze: tag("Bollinger squeeze")
+    elif inside: tag("Inside day")
+    elif nr7: tag("NR7 coil")
+    # momentum and breakouts
+    if abs(c - C[i-1]) >= 1.3 * atr and rvol >= 1.3:
+        if chg > 0 and clv >= .75: tag("Momentum up", 1)
+        elif chg < 0 and clv <= .25: tag("Momentum down", -1)
+    if rvol >= 1.2 and c > max(H[i-20:i]): tag("20-day breakout", 1)
+    elif rvol >= 1.2 and c < min(L[i-20:i]): tag("20-day breakdown", -1)
+    # gaps (at least half a normal day's range)
+    gap = O[i] - C[i-1]
+    if gap >= .5 * atr:
+        if c >= O[i] and clv >= .5: tag("Gap up held", 1)
+        elif c < O[i] and clv <= .4: tag("Gap up faded", -1)
+    elif gap <= -.5 * atr:
+        if c <= O[i] and clv <= .5: tag("Gap down held", -1)
+        elif c > O[i] and clv >= .6: tag("Gap down reversed", 1)
+    # reversal candles
+    if C[i-1] < O[i-1] and c > O[i] and O[i] <= C[i-1] and c >= O[i-1] and body > abs(C[i-1] - O[i-1]): tag("Bullish engulfing", 1)
+    elif C[i-1] > O[i-1] and c < O[i] and O[i] >= C[i-1] and c <= O[i-1] and body > abs(C[i-1] - O[i-1]): tag("Bearish engulfing", -1)
+    if rng and L[i] <= min(L[i-10:i]) and dnw >= 2 * max(body, .05 * rng) and upw <= max(body, .15 * rng) and clv >= .6: tag("Hammer at 10-day low", 1)
+    if rng and H[i] >= max(H[i-10:i]) and upw >= 2 * max(body, .05 * rng) and dnw <= max(body, .15 * rng) and clv <= .4: tag("Shooting star at 10-day high", -1)
+    # trend pullbacks
+    if trend == 1 and H[i] < H[i-1] < H[i-2] and c > s20: tag("Bull flag", 1)
+    elif trend == -1 and L[i] > L[i-1] > L[i-2] and c < s20: tag("Bear flag", -1)
+    # mean reversion inside the bigger trend
+    if s200 and RS[i] <= 10 and c > s200 and s50 > s200: tag("RSI(2) washout in uptrend", 1)
+    elif s200 and RS[i] >= 90 and c < s200 and s50 < s200: tag("RSI(2) overbought in downtrend", -1)
+    # moving averages
+    if s200 and C[i-1] < s200p and c > s200: tag("Reclaimed 200-day", 1)
+    elif s200 and C[i-1] > s200p and c < s200: tag("Lost 200-day", -1)
+    if E8[i-1] <= E21[i-1] and E8[i] > E21[i]: tag("8 EMA crossed above 21", 1)
+    elif E8[i-1] >= E21[i-1] and E8[i] < E21[i]: tag("8 EMA crossed below 21", -1)
+    if abs(L[i] - s50) <= .35 * atr and c > s50 and clv >= .6 and s20 > s50: tag("Bounce off 50-day", 1)
+    if abs(H[i] - s50) <= .35 * atr and c < s50 and clv <= .4 and s20 < s50: tag("Rejected at 50-day", -1)
+    if abs(L[i] - s20) <= .3 * atr and c > s20 and clv >= .6 and c > s50: tag("Bounce off 20-day", 1)
+    # volume
+    if rvol >= 2 and abs(c - C[i-1]) <= .5 * atr: tag("Heavy volume, flat price")
+    bias = acc[0]
     if not bias and tags: bias = trend
+    bias = max(-1, min(1, bias))
     ewk = ""
     et = earn_ts(Q.get(t, {}))
     if et:
         md = dt.datetime.fromtimestamp(et, ET).strftime("%m-%d")
         if md in wkset: ewk = md
-    sc = round(min(atrp, 6) * 7 + min(rvol, 3) * 10 + len(tags) * 12 + (8 if dv > 500 else 4 if dv > 150 else 0) + (6 if ewk else 0))
+    real = sum(1 for g in tags if g not in COIL); coil = len(tags) - real
+    sc = round(min(atrp, 6) * 7 + min(rvol, 3) * 10 + real * 12 + coil * 5 + (8 if dv > 500 else 4 if dv > 150 else 0) + (6 if ewk else 0))
     R.append(dict(t=t, c=f(c), chg=round(chg, 1), atr=f(atr), atrp=round(atrp, 1), rvol=round(rvol, 1), dv=round(dv), h=f(H[i]), l=f(L[i]),
                   h5=f(h5), l5=f(l5), h90=f(h90), l90=f(l90), s20=f(s20), s50=f(s50), clv=round(clv, 2), tags=tags, bias=bias, trend=trend, ewk=ewk, sc=sc))
 R.sort(key=lambda r: -r["sc"])
@@ -183,3 +240,4 @@ json.dump(out, open("data.json", "w"), separators=(",", ":"))
 json.dump(dict(pulled_utc=dt.datetime.utcnow().isoformat() + "Z", session=today, asof=asof, flagged=len(rows), charts=len(enc2),
                premarket=len(pre), news=len(NEWS), missing=bad), open("status.json", "w"), indent=1)
 log(f"ok asof={asof} session={today} flagged={len(rows)} charts={len(enc2)} pre={len(pre)} news={len(NEWS)} missing={bad}")
+
