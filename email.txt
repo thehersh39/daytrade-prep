@@ -1,33 +1,36 @@
-Day-trade prep for Tue 12/29 (levels from the Dec 28 close)
+Day-trade prep for Wed 12/30 (levels from the Dec 28 close)
 
 IN PLAY ON NEWS
 AGLT: Moved −7.3% last session · Tesla's Optimus vs. Agility's Digit: Only 1 Humanoid Robot Has Paying Customers Today
-ALAB: Moved −6.1% last session · Astera Labs Is Down 58% From Its June High. What Will It Take to Get Back to $490?
-BEP: Moved +6.5% last session · Brookfield Renewable Subsidiaries to Renew Normal Course Issuer Bids (NYSE/TSX:BEP)
-BILI: Moved −5.2% last session · Bilibili (BILI) Loses Steam Ahead of 2027
-CIFR: Moved −5.8% last session · What Next For Cipher Digital Stock After The Jump?
-GLXY: Moved −6.4% last session
-INSW: Moved +6.5% last session · International Seaways (INSW): Spot Rate Surge Drives Highest Quarterly Earnings in 10 Years
-IONQ: Moved +7.8% last session · IonQ Stock Gains After S&P 400 Move as Rigetti and D-Wave Shares Recover
-MAAS: Moved −40.0% last session
-MRNA: Moved +7.2% last session · Update: Moderna Shares Rise After Appeals Court Ruling in Covid Vaccine Patent Case
+ALAB: Moved −5.3% last session · Astera Labs, Inc. (ALAB) Suffers a Larger Drop Than the General Market: Key Insights
+BCO: Moved +5.0% last session
+BEP: Moved +6.9% last session · Brookfield Renewable Subsidiaries to Renew Normal Course Issuer Bids (NYSE/TSX:BEP)
+BILI: Moved −5.4% last session · Bilibili (BILI) Loses Steam Ahead of 2027
+CIFR: Moved −5.9% last session · Cipher Digital (CIFR) Wins Final ERCOT Base Load Status For Colchis And Stingray
+GLXY: Moved −6.3% last session
+INSW: Moved +6.1% last session · International Seaways (INSW): Spot Rate Surge Drives Highest Quarterly Earnings in 10 Years
+IONQ: Moved +8.4% last session · Why IonQ's Sold-Out Year Doesn't Settle The Stock
+MAAS: Moved −40.6% last session
+MRNA: Moved +6.9% last session · Arbutus Biopharma and Genevant Sciences Provide Update on Federal Circuit Decision in Moderna Litigation
 NMM: Moved +5.3% last session
-PBF: Moved +6.0% last session
-PLBL: Moved −16.4% last session
-PURR: Moved −8.8% last session
-SITM: Moved −6.1% last session · SITM Stock's Dip Pays Only If The Cash Follows
+PBF: Moved +5.8% last session
+PLBL: Moved −15.4% last session
+PURR: Moved −8.5% last session
+S: Moved +5.0% last session · SentinelOne Is Up 130% in 2026 and Still Below Its 2021 IPO Price
+SITM: Moved −5.2% last session · SITM Stock's Dip Pays Only If The Cash Follows
+USAR: Moved +5.0% last session · USA Rare Earth stock rallies despite steep Wall Street target cuts
 ABBV: Can AbbVie (ABBV) Trade At A Discount After New Drug Deals?
-COIN: Kalshi, Coinbase and Bitnomial Face Legal Setback Over Single-Stock Contracts
-JNJ: Market Chatter: Johnson & Johnson Proceeds With $5.5 Billion Baby Powder, Talc Products Lawsuits Settlement
-MSTR: Strategy’s CEO Says STRC “Can Absolutely Be a Multi-Trillion-Dollar Product.” Common Holders Foot the Divid…
-PEP: PepsiCo Stock Has Little Room to Run -- Wall Street Slaps It With a Downgrade
+CVX: Jensen Huang Takes His Own Phone to China. Chevron's CEO Won't: His Devices Come Back Loaded With Unknown S…
+GS: Goldman Sachs CEO delivers a blunt warning behind closed doors
+JNJ: Johnson & Johnson (JNJ) Could Be 8% Above Fair Value After Talc Settlement Progress
+NFLX: Michael Burry Warns Netflix Could Make a Surprising Mistake
+PEP: PepsiCo Stock Gets a Downgrade amid ‘Expanding Adoption of GLP-1 Medications’
+PGR: Progressive (PGR) Stock May Be 47% Undervalued Despite Its $1.2B Pet Insurance Deal
 SNDK: SanDisk Has $10.5B Left in Buybacks—Here’s the Contrarian Math
-TSLA: Musk: Grok 4.8 Is “Just Beta Testing Within SpaceX, Tesla and Trusted Partners.” Anthropic Gets a Little Mo…
-UNH: UnitedHealth Bids $28 For Surgery Partners. The Stock Is Already $27.53. Too Late To Buy?
-ANT: Musk: Grok 4.8 Is “Just Beta Testing Within SpaceX, Tesla and Trusted Partners.” Anthropic Gets a Little Mo…
-IBM: What Could The U.S. Equity Stake Mean For IBM (IBM) Quantum Plans?
-KMB: Kimberly Clark (KMB) Stock Looks Reasonable Despite The Kenvue Deal
-SPCX: Musk: Grok 4.8 Is “Just Beta Testing Within SpaceX, Tesla and Trusted Partners.” Anthropic Gets a Little Mo…
+TSLA: Tesla Q4 Deliveries Forecast To Rise 15% YoY Despite Slight Sequential Dip
+UNH: Mark Cuban: “Where You at, FTC?” as He Criticizes UnitedHealth Surgery Partners Bid
+VST: Vistra (VST) Stock Looks Reasonable After Fresh Nuclear Power Deals
+XPEV: XPeng's Latest AI Chip Deal Reveals a Bigger Ambition
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
 INTC: long over 58.76 stop 57.98 2R 60.32 (128 sh)
