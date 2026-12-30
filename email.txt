@@ -1,11 +1,11 @@
-Day-trade prep for Wed 12/30 (levels from the Dec 28 close)
+Day-trade prep for Wed 12/30 (levels from the Dec 29 close)
 
 IN PLAY ON NEWS
 AGLT: Moved −7.3% last session · Tesla's Optimus vs. Agility's Digit: Only 1 Humanoid Robot Has Paying Customers Today
 ALAB: Moved −5.3% last session · Astera Labs, Inc. (ALAB) Suffers a Larger Drop Than the General Market: Key Insights
 BCO: Moved +5.0% last session
-BEP: Moved +6.9% last session · Brookfield Renewable Subsidiaries to Renew Normal Course Issuer Bids (NYSE/TSX:BEP)
-BILI: Moved −5.4% last session · Bilibili (BILI) Loses Steam Ahead of 2027
+BEP: Moved +6.9% last session
+BILI: Moved −5.4% last session
 CIFR: Moved −5.9% last session · Cipher Digital (CIFR) Wins Final ERCOT Base Load Status For Colchis And Stingray
 GLXY: Moved −6.3% last session
 INSW: Moved +6.1% last session · International Seaways (INSW): Spot Rate Surge Drives Highest Quarterly Earnings in 10 Years
@@ -16,10 +16,9 @@ NMM: Moved +5.3% last session
 PBF: Moved +5.8% last session
 PLBL: Moved −15.4% last session
 PURR: Moved −8.5% last session
-S: Moved +5.0% last session · SentinelOne Is Up 130% in 2026 and Still Below Its 2021 IPO Price
-SITM: Moved −5.2% last session · SITM Stock's Dip Pays Only If The Cash Follows
+S: Moved +5.0% last session
+SITM: Moved −5.2% last session
 USAR: Moved +5.0% last session · USA Rare Earth stock rallies despite steep Wall Street target cuts
-ABBV: Can AbbVie (ABBV) Trade At A Discount After New Drug Deals?
 CVX: Jensen Huang Takes His Own Phone to China. Chevron's CEO Won't: His Devices Come Back Loaded With Unknown S…
 GS: Goldman Sachs CEO delivers a blunt warning behind closed doors
 JNJ: Johnson & Johnson (JNJ) Could Be 8% Above Fair Value After Talc Settlement Progress
@@ -33,19 +32,20 @@ VST: Vistra (VST) Stock Looks Reasonable After Fresh Nuclear Power Deals
 XPEV: XPeng's Latest AI Chip Deal Reveals a Bigger Ambition
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
-INTC: long over 58.76 stop 57.98 2R 60.32 (128 sh)
-HOOD: short under 73.63 stop 74.52 2R 71.85 (112 sh)
-COIN: short under 96.84 stop 98.29 2R 93.94 (68 sh)
-VST: long over 148.23 stop 146.83 2R 151.03 (71 sh)
-KBH: short under 39.36 stop 39.78 2R 38.52 (238 sh)
-LEN: long over 64.70 stop 63.99 2R 66.12 (140 sh)
-GDX: long over 76.84 stop 76.21 2R 78.10 (158 sh)
-TOL: short under 130.28 stop 131.31 2R 128.22 (97 sh)
-PHM: short under 113.15 stop 114.01 2R 111.43 (116 sh)
-CB: short under 362.99 stop 364.41 2R 360.15 (70 sh)
-COP: long over 137.93 stop 137.15 2R 139.49 (128 sh)
-HAL: short under 30.98 stop 31.22 2R 30.50 (416 sh)
-XHB: short under 95.27 stop 95.78 2R 94.25 (196 sh)
-SLB: short under 46.83 stop 47.16 2R 46.17 (303 sh)
+LEN: short under 62.84 stop 63.52 2R 61.48 (147 sh)
+INTC: long over 58.23 stop 57.47 2R 59.75 (131 sh)
+INTC: short under 57.24 stop 58.00 2R 55.72 (131 sh)
+AMZN: long over 274.68 stop 273.23 2R 277.58 (68 sh)
+VST: short under 146.54 stop 147.91 2R 143.80 (72 sh)
+GDX: short under 75.17 stop 75.80 2R 73.91 (158 sh)
+XLU: long over 43.66 stop 43.51 2R 43.96 (666 sh)
+XLK: short under 165.80 stop 166.89 2R 163.62 (91 sh)
+XLE: long over 63.21 stop 62.91 2R 63.81 (333 sh)
+JNJ: short under 257.72 stop 258.88 2R 255.40 (86 sh)
+XOM: long over 163.68 stop 162.87 2R 165.30 (123 sh)
+CVX: long over 216.09 stop 215.03 2R 218.21 (94 sh)
+SLB: short under 47.07 stop 47.39 2R 46.43 (312 sh)
+XLC: long over 116.81 stop 116.31 2R 117.81 (200 sh)
+PEP: long over 142.24 stop 141.55 2R 143.62 (144 sh)
 
 Full page: https://claude.ai/artifact/C9TorDzSY9gkZ4XNfr6wGL
