@@ -1,36 +1,36 @@
 Day-trade prep for Wed 12/30 (levels from the Dec 29 close)
 
 IN PLAY ON NEWS
-CRWD: Premarket +3.6% · Bill Ackman Flags ‘Massive Global Cyber Security Problem’ As Palantir Security Chief Posts Tips After Googl…
-AGLT: Moved −7.3% last session · Agility Robotics (AGLT) Loses Big Ahead of 2027. Here’s Why
-AKAM: Premarket +3.1%
-ALAB: Moved −5.3% last session · Astera Labs, Inc. (ALAB) Suffers a Larger Drop Than the General Market: Key Insights
-BCO: Moved +5.0% last session
-BEP: Moved +6.9% last session
-BILI: Premarket +3.1%
-CIFR: Moved −5.9% last session · Cipher Digital (CIFR) Stock Dropped, What Is Behind The Fresh Attention?
-FTNT: Premarket +3.8% · Dow, S&P 500, Nasdaq Futures Recover Overnight Ahead Of Fed December Minutes — PANW, RBLX, AAPL, FTNT In Focus
-GLXY: Moved −6.3% last session · Why Galaxy Digital (GLXY) Shed This Much Ahead of 2027
-INSW: Moved +6.1% last session · International Seaways (INSW): Spot Rate Surge Drives Highest Quarterly Earnings in 10 Years
-IONQ: Moved +8.4% last session · Why IonQ's Sold-Out Year Doesn't Settle The Stock
-MAAS: Moved −40.6% last session
-MRNA: Moved +6.9% last session · Arbutus Biopharma and Genevant Sciences Provide Update on Federal Circuit Decision in Moderna Litigation
-NET: Premarket +3.1%
-NMM: Moved +5.3% last session
-NTSK: Premarket +4.2%
-OKTA: Premarket +4.2% · Bill Ackman Flags ‘Massive Global Cyber Security Problem’ As Palantir Security Chief Posts Tips After Googl…
-PANW: Premarket +3.6% · Bill Ackman Flags ‘Massive Global Cyber Security Problem’ As Palantir Security Chief Posts Tips After Googl…
-PBF: Moved +5.8% last session
-PLBL: Moved −15.4% last session
-PURR: Moved −8.5% last session · Hyperliquid (PURR) Takes Massive Hit as Court Ruling Poses Threat to US Expansion
-RBRK: Premarket +4.7% · CRWD, PANW, RBRK Stocks Could Ride This AI-Driven Cybersecurity Wave In 2027 — What Wedbush Sees Coming
-S: Premarket +4.0%
-SITM: Moved −5.2% last session
-USAR: Moved +5.0% last session · USAR, MP, CRML, UUUU Head For 2026 Losses — Thailand Seeks Myanmar Mine Suspensions As China Weighs Export …
-ZS: Premarket +3.8%
-ASML: SK Hynix to Acquire Deep Ultraviolet Scanner from ASML for $6.99 Billion
-COIN: Judge Freezes the CFTC Approvals That Let Coinbase and Kalshi Offer Stock Perpetuals
-CVX: Chevron (CVX) Stock May Be A Bargain As Iraq Oilfield Deals Loom
+AGLT: Moved −7.1% last session · Agility Robotics (AGLT) Loses Big Ahead of 2027. Here’s Why
+AKAM: Moved +5.4% last session
+ASTS: Moved −6.3% last session · Why Is AST SpaceMobile (ASTS) Central To A New Push To End Dead Zones?
+AVPT: Moved +10.9% last session
+BB: Moved +12.9% last session · BlackBerry Eyes Canada’s Stock Market Crown After 2026 Wall Street Rally — Retail Bets On Nvidia-Powered AI…
+DDOG: Moved +6.9% last session · Wall Street Analysts Predict a 41.56% Upside in Datadog (DDOG): Here's  What You Should Know
+ELVN: Moved −6.5% last session · Enliven Therapeutics Insider Sold Shares Worth $325,589, According to a Recent SEC Filing
+ESTC: Moved +7.3% last session
+FSLY: Moved +9.0% last session
+HUT: Moved −5.4% last session
+MAAS: Moved −9.8% last session
+NET: Moved +7.2% last session
+NTSK: Moved +6.9% last session · Rosenblatt Adjusts Price Target on Netskope to $48 From $38, Maintains Buy Rating
+OKTA: Moved +8.2% last session · Is It Worth Investing in Okta (OKTA) Based on Wall Street's Bullish Views?
+PANW: Moved +5.3% last session · Zscaler Soars 6%, Palo Alto Up 5% as FBI Probes Theft of Google’s Gemini Code
+PLBL: Moved −8.0% last session
+RBRK: Moved +10.8% last session · CRWD, PANW, RBRK Stocks Could Ride This AI-Driven Cybersecurity Wave In 2027 — What Wedbush Sees Coming
+RDWR: Moved +8.1% last session
+S: Moved +11.9% last session · 4 cybersecurity stocks to buy in the sector’s new golden age
+SAIL: Moved +7.0% last session
+TENB: Moved +6.9% last session · Tenable Holdings, Inc. (TENB) Hit a 52 Week High, Can the Run Continue?
+USAR: Moved −7.6% last session · USA Rare Earth Stock Hinges On Cash Holding Out
+WULF: Moved −5.7% last session · Terawulf Insider Sold Shares Worth $5,004,250, According to a Recent SEC Filing
+ZS: Moved +6.6% last session · Zscaler Soars 6%, Palo Alto Up 5% as FBI Probes Theft of Google’s Gemini Code
+ASML: ASML Lands $6.94 Billion Chip Equipment Deal From SK Hynix
+CRWD: CrowdStrike CEO Says Anthropic Is Losing Trust “in Buckets.” That Was Supposed to Be Its Competitive Advant…
+INTC: Market Chatter: Intel CEO Hints at Acquisition of Startup Chip Firm
+LRCX: Lam Stock Is Down $16 Since The China Chip Vote. New Tariffs Could Hurt It More
+META: Meta Canceled 6,000 Open Roles on Top of 8,000 Layoffs as AI Replaces Hiring. That’s Great News for Meta’s …
+MSFT: CoreWeave Could Become a Microsoft Takeover Target Near Build Cost. Its $62 Billion of Debt Is the Catch
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
 AMZN: long over 274.68 stop 273.23 2R 277.58 (68 sh)
@@ -43,10 +43,11 @@ XLU: long over 43.66 stop 43.51 2R 43.96 (666 sh)
 XLE: long over 63.21 stop 62.91 2R 63.81 (333 sh)
 XLK: short under 165.81 stop 166.90 2R 163.63 (91 sh)
 JNJ: short under 257.72 stop 258.88 2R 255.40 (86 sh)
-XOM: long over 163.69 stop 162.88 2R 165.31 (123 sh)
 CVX: long over 216.09 stop 215.03 2R 218.21 (94 sh)
 SLB: short under 47.08 stop 47.40 2R 46.44 (312 sh)
 XLC: long over 116.81 stop 116.31 2R 117.81 (200 sh)
 PEP: long over 142.24 stop 141.55 2R 143.62 (144 sh)
+LOW: long over 220.49 stop 219.39 2R 222.69 (90 sh)
+LOW: short under 218.17 stop 219.27 2R 215.97 (90 sh)
 
 Full page: https://claude.ai/artifact/C9TorDzSY9gkZ4XNfr6wGL
