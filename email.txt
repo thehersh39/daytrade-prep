@@ -1,36 +1,36 @@
 Day-trade prep for Wed 12/30 (levels from the Dec 29 close)
 
 IN PLAY ON NEWS
-AGLT: Moved −10.3% last session · Agility Robotics (AGLT) Loses Big Ahead of 2027. Here’s Why
+AGLT: Moved −9.7% last session · Agility Robotics (AGLT) Loses Big Ahead of 2027. Here’s Why
 APLD: Moved −6.1% last session · Applied Digital Is Down 59% in 2026 While Hut 8 Is Up 10%: Which Is the Better Buy?
-ASTS: Moved −7.9% last session · AST SpaceMobile Is Down 7% Today and 66% This Year as Its Carrier-Deal Rally Fades. What Will It Take to Ge…
-AVPT: Moved +13.5% last session
-BB: Moved +11.2% last session · BlackBerry Soars 12% as Google’s Gemini Code Theft Lifts Cyber Stocks: Google Urges “Collective Defense”
-BRVE: Moved −6.4% last session
+ASTS: Moved −6.8% last session · AST SpaceMobile Is Down 7% Today and 66% This Year as Its Carrier-Deal Rally Fades. What Will It Take to Ge…
+AVPT: Moved +13.0% last session
+BB: Moved +10.3% last session · BlackBerry Soars 12% as Google’s Gemini Code Theft Lifts Cyber Stocks: Google Urges “Collective Defense”
+BRVE: Moved −6.2% last session
 CIFR: Moved −7.1% last session · Cipher Digital Is Down 79% From Its June High. What Will It Take to Get Back to $30?
-COAG: Moved −7.2% last session
-ELVN: Moved −7.2% last session · Enliven Therapeutics Insider Sold Shares Worth $325,589, According to a Recent SEC Filing
-ETSY: Moved −6.3% last session · Rosenblatt Adjusts Price Target on Etsy to $95 From $105, Maintains Buy Rating
-FIGS: Moved −6.7% last session
-FSLY: Moved +6.7% last session
-HUT: Moved −7.8% last session · Applied Digital Is Down 59% in 2026 While Hut 8 Is Up 10%: Which Is the Better Buy?
-IONQ: Moved +6.6% last session · Why IonQ Looks Like the Quantum Stock to Own as It Joins the S&P MidCap 400
-IREN: Moved −6.9% last session
-MAAS: Moved −12.4% last session
-NTSK: Moved +7.7% last session · Rosenblatt Adjusts Price Target on Netskope to $48 From $38, Maintains Buy Rating
-OKTA: Moved +5.0% last session · Why Okta Stock Rallied on Wednesday
-PLBL: Moved −6.9% last session
-QXO: Moved −5.6% last session
-RBRK: Moved +9.3% last session · Rubrik CEO warns companies could perish as AI cyberattacks trigger a 2027 reckoning
-RDWR: Moved +5.2% last session
-RGC: Moved +10.9% last session
-S: Moved +7.8% last session · What Did SentinelOne Tell You Before Its Stock Ran?
-ULCC: Moved +7.3% last session
+COAG: Moved −7.5% last session
+ELVN: Moved −8.5% last session · Enliven Therapeutics Insider Sold Shares Worth $325,589, According to a Recent SEC Filing
+ETSY: Moved −6.6% last session · Rosenblatt Adjusts Price Target on Etsy to $95 From $105, Maintains Buy Rating
+FIGS: Moved −6.2% last session
+FSLY: Moved +6.2% last session
+HUT: Moved −7.5% last session · Applied Digital Is Down 59% in 2026 While Hut 8 Is Up 10%: Which Is the Better Buy?
+IONQ: Moved +7.4% last session · Why IonQ Looks Like the Quantum Stock to Own as It Joins the S&P MidCap 400
+IREN: Moved −7.3% last session
+MAAS: Moved −12.2% last session
+NTSK: Moved +7.1% last session · Rosenblatt Adjusts Price Target on Netskope to $48 From $38, Maintains Buy Rating
+PLBL: Moved −7.8% last session
+RBRK: Moved +8.8% last session · Rubrik CEO warns companies could perish as AI cyberattacks trigger a 2027 reckoning
+RGC: Moved +14.6% last session
+S: Moved +7.4% last session · What Did SentinelOne Tell You Before Its Stock Ran?
 USAR: Moved −9.3% last session · USA Rare Earth Stock Is Falling Today. What Comes Next?
 WULF: Moved −7.5% last session · Terawulf Insider Sold Shares Worth $5,004,250, According to a Recent SEC Filing
+ASML: SK hynix’s $7 Billion ASML Deal Raises the Stakes for Micron as AI Memory Race Intensifies
 INTC: Intel Reportedly Eyes Acquiring Chip Startup RosaicLabs To Boost CPU Sales
 JNJ: Johnson & Johnson Moves Ahead With $5.5 Billion Talc Settlement
 KO: 5 Stocks From Warren Buffett’s Final Portfolio as CEO That Beat Coca-Cola on Dividend Growth
+LEN: Lennar (LEN) Spent Nearly Twice as Much on Buybacks as on Dividends in Fiscal 2026
+MRVL: Lumentum (LITE) Gained 11 Hedge Fund Holders in Q3 Before Marvell’s Buyout Offer
+MU: SK hynix’s $7 Billion ASML Deal Raises the Stakes for Micron as AI Memory Race Intensifies
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
 AMZN: long over 274.68 stop 273.23 2R 277.58 (68 sh)
