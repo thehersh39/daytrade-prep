@@ -1,12 +1,10 @@
 {
- "pulled_utc": "2026-12-30T01:27:51.086153Z",
+ "pulled_utc": "2026-12-30T10:38:28.681007Z",
  "session": "20261230",
  "asof": "20261229",
  "flagged": 54,
  "charts": 14,
- "premarket": 0,
- "news": 29,
- "missing": [
-  "XLY"
- ]
+ "premarket": 37,
+ "news": 41,
+ "missing": []
 }
