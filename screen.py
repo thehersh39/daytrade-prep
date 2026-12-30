@@ -77,6 +77,25 @@ for t, q in Q.items():
     if p and (q.get("marketState") in ("PRE", "PREPRE") or dt.datetime.fromtimestamp(pt, CT).date() == now_ct.date()):
         PRE[t] = round(float(p), 2)
 
+# ---- fill in the latest close if the daily history doesn't have it yet ----
+# Yahoo often adds a session's daily candle only the next morning, so evening runs would
+# otherwise use the session before. Build that candle from the end-of-day quote instead.
+filled = 0
+for t, D in B.items():
+    q = Q.get(t) or {}
+    ts = q.get("regularMarketTime")
+    o, h, l = q.get("regularMarketOpen"), q.get("regularMarketDayHigh"), q.get("regularMarketDayLow")
+    c, v = q.get("regularMarketPrice") or q.get("currentPrice"), q.get("regularMarketVolume")
+    if not (ts and o and h and l and c): continue
+    try: x = dt.datetime.fromtimestamp(int(ts), ET)
+    except Exception: continue
+    d = x.strftime("%Y%m%d")
+    if d >= today or d <= D[-1]["d"] or x.weekday() >= 5: continue
+    D.append(dict(d=d, o=float(o), h=max(float(h), float(o), float(c)), l=min(float(l), float(o), float(c)), c=float(c), v=float(v or 0)))
+    filled += 1
+if filled: log("filled latest close from quotes for", filled, "tickers")
+asof = B["SPY"][-1]["d"]
+
 # ---- setups ----
 f = lambda v: round(v + 0.0, 2)
 def ema(X, n):
