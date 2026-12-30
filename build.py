@@ -80,3 +80,42 @@ for r, k in best:
 if page_url: lines += ["", f"Full page: {page_url}"]
 open(mail_p.rsplit('.', 1)[0] + '.txt', 'w').write("\n".join(lines) + "\n")
 print(f"page ok, email ok: {len(best)} names, {len(rows)} flagged, asof {asof}, session {D['session']}, premarket {len(PRE)}")
+
+# ---- short premarket gap check (gap.html / gap.txt), sent before the open ----
+day = DN[D['week'][0][0]]
+past, near, quiet, nopre = [], [], [], []
+for r, k in best:
+    p = PRE.get(r['t'])
+    if not p: nopre.append(r['t']); continue
+    lt, st = k['long'][0], k['short'][0]
+    if p > lt: past.append((r['t'], f"Premarket {f2(p)} is above the long trigger {f2(lt)}. Don't chase; skip or rebuild around the premarket high."))
+    elif p < st: past.append((r['t'], f"Premarket {f2(p)} is below the short trigger {f2(st)}. Don't chase; skip or rebuild around the premarket low."))
+    elif lt - p <= k['stop'] and 'long' in k['dirs']: near.append((r['t'], f"Premarket {f2(p)}, {lt - p:.2f} below the long trigger {f2(lt)}"))
+    elif p - st <= k['stop'] and 'short' in k['dirs']: near.append((r['t'], f"Premarket {f2(p)}, {p - st:.2f} above the short trigger {f2(st)}"))
+    else: quiet.append(r['t'])
+overnight = [n for n in NEWS if n[2] in ('E', 'R') or n[1].startswith('Premarket')][:12]
+def sect(title, items, note=''):
+    if not items: return ''
+    rows_ = ''.join(f'<tr><td style="{td}font-weight:bold;vertical-align:top">{html.escape(t)}</td><td style="{td}font-family:Arial,sans-serif;white-space:normal">{html.escape(x)}</td></tr>' for t, x in items)
+    return f'<h3 style="margin:16px 0 4px;font-family:Georgia,serif">{title}</h3>{note}<table style="border-collapse:collapse;width:100%">{rows_}</table>'
+gh = f'''<div style="font-family:Arial,Helvetica,sans-serif;color:{INK};max-width:760px">
+<h2 style="margin:0 0 4px;font-family:Georgia,serif">Gap check for {day}</h2>
+<p style="margin:0 0 12px;color:{M};font-size:13px">Premarket quotes pulled {html.escape(D['pulled'])} against last night's levels from the {asof_txt} close. The levels haven't changed.</p>
+{sect("Gapped past a trigger", past) or '<p style="font-size:14px"><b>Nothing on last night\'s list has gapped past a trigger.</b></p>'}
+{sect("Within one stop of a trigger", near, f'<p style="font-size:12px;color:{M};margin:0 0 6px">Watch these at the open; a small push sets them off.</p>')}
+{f'<p style="font-size:14px;margin:14px 0 0"><b>Quiet premarket, plan unchanged:</b> {" ".join(quiet)}</p>' if quiet else ''}
+{f'<p style="font-size:13px;margin:6px 0 0;color:{M}">No premarket quote yet: {" ".join(nopre)}</p>' if nopre else ''}
+{sect("Overnight news and premarket movers", [(n[0], n[1]) for n in overnight])}
+{f'<p style="font-size:14px;margin:16px 0 0"><a href="{page_url}" style="color:#2F4F86">Open the full page</a></p>' if page_url else ''}
+<p style="font-size:11px;color:{M};margin-top:16px">Premarket quotes from Yahoo Finance can lag; confirm in your platform. Educational only, not financial advice.</p></div>'''
+gdir = mail_p.rsplit('/', 1)[0] + '/' if '/' in mail_p else ''
+open(gdir + 'gap.html', 'w').write(gh)
+gl = [f"Gap check for {day} (levels from the {asof_txt} close)", ""]
+gl += ["GAPPED PAST A TRIGGER"] + [f"{t}: {x}" for t, x in past] if past else ["Nothing on last night's list has gapped past a trigger."]
+if near: gl += ["", "WITHIN ONE STOP OF A TRIGGER"] + [f"{t}: {x}" for t, x in near]
+if quiet: gl += ["", "Quiet premarket, plan unchanged: " + " ".join(quiet)]
+if nopre: gl += ["No premarket quote yet: " + " ".join(nopre)]
+if overnight: gl += ["", "OVERNIGHT NEWS AND PREMARKET MOVERS"] + [f"{n[0]}: {n[1]}" for n in overnight]
+if page_url: gl += ["", f"Full page: {page_url}"]
+open(gdir + 'gap.txt', 'w').write("\n".join(gl) + "\n")
+print(f"gap ok: {len(past)} past, {len(near)} near, {len(quiet)} quiet, {len(nopre)} no quote")
