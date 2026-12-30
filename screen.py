@@ -20,7 +20,8 @@ while sess.weekday() >= 5: sess += dt.timedelta(days=1)
 today = sess.strftime("%Y%m%d")
 
 # ---- daily candles ----
-raw = yf.download(T, period="1y", interval="1d", group_by="ticker", auto_adjust=False, threads=True, progress=False)
+# Explicit dates: a "period" request can leave out the session that just closed when run in the evening.
+raw = yf.download(T, start=(sess - dt.timedelta(days=400)).isoformat(), end=(sess + dt.timedelta(days=1)).isoformat(), interval="1d", group_by="ticker", auto_adjust=False, threads=True, progress=False)
 B = {}
 for t in T:
     try:
