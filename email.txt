@@ -1,29 +1,31 @@
 Day-trade prep for Thu 12/31 (levels from the Dec 30 close)
 
 IN PLAY ON NEWS
-ALGT: Moved −5.5% last session
-ALK: Moved −5.3% last session
-ANT: Moved −6.1% last session · Anthropic stock sinks as CEO prioritizes security and Musk releases Grok 5 beta
-ERO: Moved +5.7% last session
-FCX: Moved +12.8% last session · What's The One Risk Freeport-McMoRan Investors Should Know?
-FTAI: Moved −5.9% last session
-HAWK: Moved −5.3% last session
-HBM: Moved +11.9% last session
-KC: Moved +5.1% last session
-LBRT: Moved −5.2% last session · Liberty Energy Confirms Two Energy Services Agreements Signed in December
-RGTI: Moved −5.2% last session · Rigetti Just Delivered India’s Largest Operational Quantum Computer. Here’s the $8.4 Million Question Befor…
-SCCO: Moved +5.2% last session
-TGB: Moved +23.9% last session
-USAR: Moved −5.1% last session · Could USA Rare Earth Actually Climb 51%? Or Is Canaccord Totally Wrong?
-YOU: Moved −5.0% last session
-AMD: CBRS Hyperscaler Deals Lift Demand Visibility: Can It Beat AMD & INTC?
-COST: Costco to Pay $15M in Class Action Labor Settlement
+ALGT: Moved −5.7% last session
+ALK: Moved −7.1% last session
+ANT: Moved −5.8% last session · Anthropic Stock Loses $144 Billion Amid Claude Privacy Scandal
+ERO: Moved +5.4% last session
+FCX: Moved +13.3% last session
+FTAI: Moved −6.7% last session
+HAWK: Moved −5.2% last session
+HBM: Moved +12.5% last session
+KC: Moved +5.8% last session
+KRMN: Moved −5.2% last session
+LFST: Moved −5.4% last session
+LYCA: Moved −5.7% last session
+NCLH: Moved −5.1% last session · Investors Heavily Search Norwegian Cruise Line Holdings Ltd. (NCLH): Here is What You Need to Know
+NWL: Moved −5.5% last session · Better Dividend Stock for Retirees: Newell Brands vs. General Mills
+PSLV: Moved +5.3% last session
+RGTI: Moved −5.4% last session · Rigetti Just Delivered India’s Largest Operational Quantum Computer. Here’s the $8.4 Million Question Befor…
+SLS: Moved +8.1% last session · SELLAS Life Sciences Group (SLS) Could Be 75% Undervalued As SLS009 Approval Plans Come Into Focus
+TGB: Moved +24.1% last session · Trekor Metals Soars 14%, Freeport Up 9% as Trump’s 15% Copper Tariff Lifts Miners
+YOU: Moved −5.9% last session
+AVGO: Broadcom’s Reported $15.7B Oracle Deal Locks Out Nvidia—Buy the Custom Silicon Breakout
+COIN: A Judge Halts Stock Perpetuals, Finding Trump’s CFTC Likely Overstepped. That’s a Setback for Coinbase
 GS: HOOD Stock Headed For Its First Annual Decline In 4 Years: Goldman Sachs Cuts Q4 Earnings Outlook By 4% On …
 HOOD: “The Tokenization Supercycle Is Picking Up Speed,” Declares Robinhood’s CEO. Can It Lift a Stock Down 38% i…
-INTC: CBRS Hyperscaler Deals Lift Demand Visibility: Can It Beat AMD & INTC?
 LEN: Lennar (LEN) Spent Nearly Twice as Much on Buybacks as on Dividends in Fiscal 2026
 LRCX: China’s Yttrium Could “Grind Much of the Semiconductor Supply Chain Down to a Halt.” Lam Research and TSMC …
-MRVL: Options Price A $10,000 Marvell Stake To Swing Thousands
 NFLX: Netflix (NFLX) Could Chase A Risky Acquisition As Growth Slows
 PEP: Wall Street Wrap: Analysts Back SPCX, SHOP and ANT– GEV, PANW, PEP Draw Downgrades
 PLTR: Palantir stock hits record high as its biggest Pentagon contract surges
