@@ -1,26 +1,6 @@
 Gap check for Thu 12/31 (levels from the Dec 30 close)
 
-GAPPED PAST A TRIGGER
-MSTR: Premarket 66.91 is above the long trigger 65.48. Don't chase; skip or rebuild around the premarket high.
-INTC: Premarket 56.15 is below the short trigger 56.18. Don't chase; skip or rebuild around the premarket low.
-LEN: Premarket 60.10 is below the short trigger 60.50. Don't chase; skip or rebuild around the premarket low.
-CVX: Premarket 215.80 is above the long trigger 214.50. Don't chase; skip or rebuild around the premarket high.
-AMZN: Premarket 269.56 is below the short trigger 269.89. Don't chase; skip or rebuild around the premarket low.
-WMT: Premarket 122.53 is below the short trigger 122.90. Don't chase; skip or rebuild around the premarket low.
-
-WITHIN ONE STOP OF A TRIGGER
-SMCI: Premarket 25.82, 0.03 above the short trigger 25.79
-JPM: Premarket 307.77, 0.13 above the short trigger 307.64
-No premarket quote yet: LOW DHI ITB XLC TOL HD
-
-OVERNIGHT NEWS AND PREMARKET MOVERS
-COIN: Premarket +4.0% · Coinbase CEO Sees Bitcoin At $400,000 By 2030 — Now His Own Strategist Warns The Rally Could Take Years
-MSTR: Premarket +7.2% · Strategy’s CEO Says It Bought Too Much Bitcoin. Now a $6 Billion Debt Cliff Looms.
-BMNR: Premarket +5.1% · Bitmine Is Down 63% From Its January High. What Will It Take to Get Back to $34?
-CRCL: Premarket +4.2% · Circle Internet vs. Strategy: Which Cryptoccurrency Business Has the Better Revenue Trend?
-CVLT: Premarket +3.7%
-FCX: Premarket +12.2%
-RBRK: Premarket +5.5% · Rubrik CEO Calls for "AI Speed Recovery" as the Stock Jumps 10.9%
-SCCO: Premarket +6.8%
+Nothing on last night's list has gapped past a trigger.
+No premarket quote yet: MSTR SMCI INTC LOW LEN CVX DHI ITB XLC AMZN TOL JPM HD WMT
 
 Full page: https://claude.ai/artifact/C9TorDzSY9gkZ4XNfr6wGL
