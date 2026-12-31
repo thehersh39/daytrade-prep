@@ -1,52 +1,51 @@
-Day-trade prep for Wed 12/30 (levels from the Dec 29 close)
+Day-trade prep for Thu 12/31 (levels from the Dec 30 close)
 
 IN PLAY ON NEWS
-AGLT: Moved −9.7% last session · Agility Robotics (AGLT) Loses Big Ahead of 2027. Here’s Why
-APLD: Moved −6.1% last session · Applied Digital Is Down 59% in 2026 While Hut 8 Is Up 10%: Which Is the Better Buy?
-ASTS: Moved −6.8% last session · AST SpaceMobile Is Down 7% Today and 66% This Year as Its Carrier-Deal Rally Fades. What Will It Take to Ge…
-AVPT: Moved +13.0% last session
-BB: Moved +10.3% last session · BlackBerry Soars 12% as Google’s Gemini Code Theft Lifts Cyber Stocks: Google Urges “Collective Defense”
-BRVE: Moved −6.2% last session
-CIFR: Moved −7.1% last session · Cipher Digital Is Down 79% From Its June High. What Will It Take to Get Back to $30?
-COAG: Moved −7.5% last session
-ELVN: Moved −8.5% last session · Enliven Therapeutics Insider Sold Shares Worth $325,589, According to a Recent SEC Filing
-ETSY: Moved −6.6% last session · Rosenblatt Adjusts Price Target on Etsy to $95 From $105, Maintains Buy Rating
-FIGS: Moved −6.2% last session
-FSLY: Moved +6.2% last session
-HUT: Moved −7.5% last session · Applied Digital Is Down 59% in 2026 While Hut 8 Is Up 10%: Which Is the Better Buy?
-IONQ: Moved +7.4% last session · Why IonQ Looks Like the Quantum Stock to Own as It Joins the S&P MidCap 400
-IREN: Moved −7.3% last session
-MAAS: Moved −12.2% last session
-NTSK: Moved +7.1% last session · Rosenblatt Adjusts Price Target on Netskope to $48 From $38, Maintains Buy Rating
-PLBL: Moved −7.8% last session
-RBRK: Moved +8.8% last session · Rubrik CEO warns companies could perish as AI cyberattacks trigger a 2027 reckoning
-RGC: Moved +14.6% last session
-S: Moved +7.4% last session · What Did SentinelOne Tell You Before Its Stock Ran?
-USAR: Moved −9.3% last session · USA Rare Earth Stock Is Falling Today. What Comes Next?
-WULF: Moved −7.5% last session · Terawulf Insider Sold Shares Worth $5,004,250, According to a Recent SEC Filing
-ASML: SK hynix’s $7 Billion ASML Deal Raises the Stakes for Micron as AI Memory Race Intensifies
-INTC: Intel Reportedly Eyes Acquiring Chip Startup RosaicLabs To Boost CPU Sales
-JNJ: Johnson & Johnson Moves Ahead With $5.5 Billion Talc Settlement
-KO: 5 Stocks From Warren Buffett’s Final Portfolio as CEO That Beat Coca-Cola on Dividend Growth
-LEN: Lennar (LEN) Spent Nearly Twice as Much on Buybacks as on Dividends in Fiscal 2026
-MRVL: Lumentum (LITE) Gained 11 Hedge Fund Holders in Q3 Before Marvell’s Buyout Offer
-MU: SK hynix’s $7 Billion ASML Deal Raises the Stakes for Micron as AI Memory Race Intensifies
+AGLT: Moved −9.6% last session
+APLD: Moved −6.4% last session · Applied Digital Is the Real Winner in CoreWeave’s Takeover Talk. Here’s the $11 Billion Reason
+AVPT: Moved +13.5% last session
+BB: Moved +11.7% last session · BlackBerry Stock Hits New High With One Big Warning
+CIFR: Moved −6.4% last session · Cipher Digital Is No Longer Just A Bitcoin Miner
+COAG: Moved −5.9% last session
+CVLT: Moved +5.3% last session
+ELVN: Moved −7.4% last session · Enliven Therapeutics Says First Patient Dosed in Phase 3 Trial of Relcobatinib to Treat Myeloid Leukemia
+ETSY: Moved −8.0% last session
+FIGS: Moved −6.4% last session
+FSLY: Moved +6.7% last session · Fastly vs. Snowflake: Which Tech Stock Is a Better Buy for 2027?
+GLXY: Moved −5.8% last session
+HUT: Moved −7.2% last session · Applied Digital Is Down 59% in 2026 While Hut 8 Is Up 10%: Which Is the Better Buy?
+IONQ: Moved +5.8% last session · Rigetti Computing vs. IonQ: Which Is the Better Quantum Computing Stock to Own for the Next 5 Years?
+IREN: Moved −7.6% last session
+MAAS: Moved −9.6% last session
+NTSK: Moved +8.2% last session
+PLBL: Moved −10.0% last session
+RBRK: Moved +10.2% last session · Rubrik CEO Calls for "AI Speed Recovery" as the Stock Jumps 10.9%
+RDWR: Moved +5.7% last session
+RGC: Moved +16.3% last session · Regencell Bioscience Holdings (RGC) Stock Could Be Overvalued As Book Value Lags
+S: Moved +7.7% last session · Bank of America sees $412 billion cybersecurity market as SentinelOne rallies
+SKYD: Moved −6.3% last session
+SNAP: Moved +5.7% last session · Snap Settles Teen Safety Claims for $350 Million, Payable Over Eight Years
+USAR: Moved −8.4% last session · USA Rare Earth Stock Is Falling Today. What Comes Next?
+WULF: Moved −7.7% last session · WULF Stock Drops On CEO Share Sale: But Prager Says ‘I Have Considerable Skin In The Game’
+AAPL: Your Apple iPhone upgrade may soon get more expensive
+ASML: ASML's Last Regular Stock Split Was in 2000. Here's Whether I Expect Another in 2027.
+COIN: Coinbase’s CEO Says SpaceX And Anthropic IPOs Were ‘Great For The Companies’ and ‘Not So Great For Average …
+COST: Costco (COST) Stock May Look Fully Priced Following Tariff Refund Price Cuts
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
-AMZN: long over 274.68 stop 273.23 2R 277.58 (68 sh)
-LEN: short under 62.84 stop 63.52 2R 61.48 (147 sh)
-INTC: long over 58.23 stop 57.47 2R 59.75 (131 sh)
-INTC: short under 57.21 stop 57.97 2R 55.69 (131 sh)
-VST: short under 146.55 stop 147.92 2R 143.81 (72 sh)
-GDX: short under 75.17 stop 75.80 2R 73.91 (158 sh)
-XLU: long over 43.66 stop 43.51 2R 43.96 (666 sh)
-XLE: long over 63.21 stop 62.91 2R 63.81 (333 sh)
-XLK: short under 165.81 stop 166.90 2R 163.63 (91 sh)
-JNJ: short under 257.72 stop 258.88 2R 255.40 (86 sh)
-XOM: long over 163.69 stop 162.88 2R 165.31 (123 sh)
-CVX: long over 216.09 stop 215.03 2R 218.21 (94 sh)
-SLB: short under 47.08 stop 47.40 2R 46.44 (312 sh)
-XLC: long over 116.81 stop 116.31 2R 117.81 (200 sh)
-PEP: long over 142.24 stop 141.55 2R 143.62 (144 sh)
+MSTR: short under 61.72 stop 62.78 2R 59.60 (94 sh)
+SMCI: short under 25.79 stop 26.13 2R 25.11 (294 sh)
+INTC: short under 56.18 stop 56.92 2R 54.70 (135 sh)
+LOW: short under 214.96 stop 216.06 2R 212.76 (90 sh)
+LEN: short under 60.50 stop 61.17 2R 59.16 (149 sh)
+CVX: short under 212.73 stop 213.77 2R 210.65 (96 sh)
+DHI: short under 126.99 stop 127.82 2R 125.33 (120 sh)
+ITB: short under 82.00 stop 82.49 2R 81.02 (204 sh)
+XLC: long over 115.93 stop 115.43 2R 116.93 (200 sh)
+AMZN: short under 269.89 stop 271.32 2R 267.03 (69 sh)
+TOL: short under 127.62 stop 128.49 2R 125.88 (114 sh)
+JPM: short under 307.64 stop 308.98 2R 304.96 (74 sh)
+HD: short under 323.84 stop 325.26 2R 321.00 (70 sh)
+WMT: short under 122.90 stop 123.41 2R 121.88 (196 sh)
 
 Full page: https://claude.ai/artifact/C9TorDzSY9gkZ4XNfr6wGL
