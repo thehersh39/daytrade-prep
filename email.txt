@@ -1,29 +1,27 @@
 Day-trade prep for Thu 12/31 (levels from the Dec 30 close)
 
 IN PLAY ON NEWS
-ALGT: Moved −5.7% last session
-ALK: Moved −7.1% last session
-ANT: Moved −5.8% last session · Anthropic Stock Loses $144 Billion Amid Claude Privacy Scandal
+ALGT: Moved −5.0% last session
+ALK: Moved −6.6% last session
+ANT: Moved −6.7% last session · Beyond Nvidia and Anthropic: 6 stocks to keep on your radar in 2027
 ERO: Moved +5.4% last session
-FCX: Moved +13.3% last session
-FTAI: Moved −6.7% last session
-HAWK: Moved −5.2% last session
-HBM: Moved +12.5% last session
-KC: Moved +5.8% last session
-KRMN: Moved −5.2% last session
-LFST: Moved −5.4% last session
-LYCA: Moved −5.7% last session
-NCLH: Moved −5.1% last session · Investors Heavily Search Norwegian Cruise Line Holdings Ltd. (NCLH): Here is What You Need to Know
-NWL: Moved −5.5% last session · Better Dividend Stock for Retirees: Newell Brands vs. General Mills
-PSLV: Moved +5.3% last session
-RGTI: Moved −5.4% last session · Rigetti Just Delivered India’s Largest Operational Quantum Computer. Here’s the $8.4 Million Question Befor…
-SLS: Moved +8.1% last session · SELLAS Life Sciences Group (SLS) Could Be 75% Undervalued As SLS009 Approval Plans Come Into Focus
-TGB: Moved +24.1% last session · Trekor Metals Soars 14%, Freeport Up 9% as Trump’s 15% Copper Tariff Lifts Miners
-YOU: Moved −5.9% last session
+FCX: Moved +13.6% last session
+FTAI: Moved −6.2% last session
+HBM: Moved +13.0% last session
+HCM: Moved +5.0% last session
+KC: Moved +5.9% last session
+LFST: Moved −5.3% last session
+LYCA: Moved −6.4% last session
+NCLH: Moved −5.4% last session · Investors Heavily Search Norwegian Cruise Line Holdings Ltd. (NCLH): Here is What You Need to Know
+PSLV: Moved +5.5% last session
+SLS: Moved +9.3% last session · SELLAS Life Sciences Group (SLS) Could Be 75% Undervalued As SLS009 Approval Plans Come Into Focus
+TGB: Moved +23.7% last session · Trekor Metals Soars 14%, Freeport Up 9% as Trump’s 15% Copper Tariff Lifts Miners
+YOU: Moved −5.4% last session
 AVGO: Broadcom’s Reported $15.7B Oracle Deal Locks Out Nvidia—Buy the Custom Silicon Breakout
 COIN: A Judge Halts Stock Perpetuals, Finding Trump’s CFTC Likely Overstepped. That’s a Setback for Coinbase
 GS: HOOD Stock Headed For Its First Annual Decline In 4 Years: Goldman Sachs Cuts Q4 Earnings Outlook By 4% On …
 HOOD: “The Tokenization Supercycle Is Picking Up Speed,” Declares Robinhood’s CEO. Can It Lift a Stock Down 38% i…
+INTC: CBRS Hyperscaler Deals Lift Demand Visibility: Can It Beat AMD & INTC?
 LEN: Lennar (LEN) Spent Nearly Twice as Much on Buybacks as on Dividends in Fiscal 2026
 LRCX: China’s Yttrium Could “Grind Much of the Semiconductor Supply Chain Down to a Halt.” Lam Research and TSMC …
 NFLX: Netflix (NFLX) Could Chase A Risky Acquisition As Growth Slows
