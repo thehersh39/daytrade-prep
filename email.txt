@@ -3,8 +3,8 @@ Day-trade prep for Thu 12/31 (levels from the Dec 30 close)
 IN PLAY ON NEWS
 AGLT: Moved −9.6% last session
 APLD: Moved −6.4% last session · Applied Digital Is the Real Winner in CoreWeave’s Takeover Talk. Here’s the $11 Billion Reason
-AVPT: Moved +13.5% last session
-BB: Moved +11.7% last session · BlackBerry Stock Hits New High With One Big Warning
+AVPT: Moved +13.5% last session · AvePoint (AVPT) Just Surged to All-Time High Ahead of 2027. Here’s Why
+BB: Moved +11.7% last session · BlackBerry Stock Nears 300% Gain In 2026 — CEO, CFO Propose $1.6M In Share Sales, But Retail Bulls Shrug It…
 CIFR: Moved −6.4% last session · Cipher Digital Is No Longer Just A Bitcoin Miner
 COAG: Moved −5.9% last session
 CVLT: Moved +5.3% last session
@@ -14,15 +14,15 @@ FIGS: Moved −6.4% last session
 FSLY: Moved +6.7% last session · Fastly vs. Snowflake: Which Tech Stock Is a Better Buy for 2027?
 GLXY: Moved −5.8% last session
 HUT: Moved −7.2% last session · Applied Digital Is Down 59% in 2026 While Hut 8 Is Up 10%: Which Is the Better Buy?
-IONQ: Moved +5.8% last session · Rigetti Computing vs. IonQ: Which Is the Better Quantum Computing Stock to Own for the Next 5 Years?
-IREN: Moved −7.6% last session
+IONQ: Moved +5.8% last session · IonQ Inc. (IONQ) is Suddenly Surging. Here’s Why
+IREN: Moved −7.6% last session · IREN Co-CEO Touts Microsoft, Nvidia Wins As Bitcoin Mining Era Winds Down — So Why Are Investors Still Worr…
 MAAS: Moved −9.6% last session
-NTSK: Moved +8.2% last session
+NTSK: Moved +8.2% last session · Wall Street Is Betting Big on Netskope (NTSK). Here’s Why
 PLBL: Moved −10.0% last session
 RBRK: Moved +10.2% last session · Rubrik CEO Calls for "AI Speed Recovery" as the Stock Jumps 10.9%
 RDWR: Moved +5.7% last session
 RGC: Moved +16.3% last session · Regencell Bioscience Holdings (RGC) Stock Could Be Overvalued As Book Value Lags
-S: Moved +7.7% last session · Bank of America sees $412 billion cybersecurity market as SentinelOne rallies
+S: Moved +7.7% last session · SentinelOne (S) Smashes Record Ahead of 2027
 SKYD: Moved −6.3% last session
 SNAP: Moved +5.7% last session · Snap Settles Teen Safety Claims for $350 Million, Payable Over Eight Years
 USAR: Moved −8.4% last session · USA Rare Earth Stock Is Falling Today. What Comes Next?
@@ -30,7 +30,7 @@ WULF: Moved −7.7% last session · WULF Stock Drops On CEO Share Sale: But Prag
 AAPL: Your Apple iPhone upgrade may soon get more expensive
 ASML: ASML's Last Regular Stock Split Was in 2000. Here's Whether I Expect Another in 2027.
 COIN: Coinbase’s CEO Says SpaceX And Anthropic IPOs Were ‘Great For The Companies’ and ‘Not So Great For Average …
-COST: Costco (COST) Stock May Look Fully Priced Following Tariff Refund Price Cuts
+CRWD: Zscaler CEO Says ‘AI Attacks’ Were The ‘Catalyst’ For CrowdStrike Deal — ‘Hackers Have No Inertia’
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
 MSTR: short under 61.72 stop 62.78 2R 59.60 (94 sh)
