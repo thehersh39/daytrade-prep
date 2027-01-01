@@ -1,12 +1,10 @@
 {
- "pulled_utc": "2027-01-01T20:32:00.348252Z",
+ "pulled_utc": "2027-01-01T20:49:58.596760Z",
  "session": "20270101",
  "asof": "20261231",
- "flagged": 42,
+ "flagged": 43,
  "charts": 14,
  "premarket": 0,
- "news": 29,
- "missing": [
-  "NFLX"
- ]
+ "news": 28,
+ "missing": []
 }
