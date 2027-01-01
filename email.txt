@@ -4,7 +4,7 @@ IN PLAY ON NEWS
 AGLT: Moved +5.0% last session
 ALGT: Moved −5.4% last session
 ALK: Moved −6.7% last session
-ANT: Moved −5.7% last session · Anthropic Sinks 6% as Musk Ships Grok 5 Beta and Amodei Makes Security “Its Top Priority”
+ANT: Moved −5.7% last session · OpenAI, Anthropic, and Meta Just Went All In on Voice AI. Here's What That Means for SoundHound AI in 2027.
 AXTI: Moved −5.1% last session
 FCX: Moved +12.5% last session · Why Freeport-McMoRan Stock Crushed it on Thursday
 FTAI: Moved −6.2% last session
@@ -19,8 +19,8 @@ TGB: Moved +24.2% last session · Trekor Metals (TSX:TKO) Stock May Be Above Fai
 YOU: Moved −5.3% last session
 COIN: A Judge Halts Stock Perpetuals, Finding Trump’s CFTC Likely Overstepped. That’s a Setback for Coinbase
 GS: Goldman Sachs Stock Plunged About 62% in 2 Months. Warren Buffett’s $5 Billion Deal Kept Paying Berkshire $…
-EPD: Is Enterprise Products Partners (EPD) Still Cheap Based On Cash Flow?
-VZ: Shots Fired: “There Is No Satellite Competitor,” Says Verizon’s CEO. Is He Underestimating Starlink?
+NVO: What Is Novo Nordisk (NVO) Signaling With Its Higher 2026 Guidance?
+V: Visa (V) Renews Exclusive Card Partnership Across Nine Countries
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
 MSTR: short under 63.00 stop 64.03 2R 60.94 (97 sh)
