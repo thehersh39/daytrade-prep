@@ -4,11 +4,11 @@ IN PLAY ON NEWS
 AGLT: Moved +5.0% last session
 ALGT: Moved −5.4% last session
 ALK: Moved −6.7% last session
-ANT: Moved −5.7% last session · OpenAI, Anthropic, and Meta Just Went All In on Voice AI. Here's What That Means for SoundHound AI in 2027.
+ANT: Moved −5.7% last session · Bill Ackman Says Dario Amodei “Needs to Come Clean.” Banks Could Think Twice About Anthropic’s Tracking Tool
 AXTI: Moved −5.1% last session
-FCX: Moved +12.5% last session · Why Freeport-McMoRan Stock Crushed it on Thursday
+FCX: Moved +12.5% last session · Freeport-McMoran Plummeted 20% in 3 Months: This J.P. Morgan Analyst Expects a 60% Rebound Soon
 FTAI: Moved −6.2% last session
-HBM: Moved +13.1% last session · Hudbay Minerals (TSX:HBM) Stock Still Looks Like A Bargain As Its 318% Run Continues
+HBM: Moved +13.1% last session · Is Hudbay Minerals Stock Now A Different Bet?
 HCM: Moved +5.2% last session
 KC: Moved +5.5% last session
 LYCA: Moved −8.0% last session
@@ -17,10 +17,13 @@ RGTI: Moved −5.4% last session
 SLS: Moved +7.5% last session
 TGB: Moved +24.2% last session · Trekor Metals (TSX:TKO) Stock May Be Above Fair Value Following Copper Tariff News
 YOU: Moved −5.3% last session
-COIN: A Judge Halts Stock Perpetuals, Finding Trump’s CFTC Likely Overstepped. That’s a Setback for Coinbase
+ASML: Intel’s CEO Admitted Cutting-Edge Chips Are “Increasingly Expensive” Which is Why I Can’t Stop Buying ASML
 GS: Goldman Sachs Stock Plunged About 62% in 2 Months. Warren Buffett’s $5 Billion Deal Kept Paying Berkshire $…
-NVO: What Is Novo Nordisk (NVO) Signaling With Its Higher 2026 Guidance?
-V: Visa (V) Renews Exclusive Card Partnership Across Nine Countries
+INTC: Intel’s CEO Admitted Cutting-Edge Chips Are “Increasingly Expensive” Which is Why I Can’t Stop Buying ASML
+PLTR: Palantir Crosses a $500 Billion Valuation as Its Biggest Pentagon Contract Surges. So What’s the Catch?
+SMCI: An Nvidia Inspector Was “Paid Off,” a Lawsuit Claims. Super Micro Has More to Lose From It
+TSM: Taiwan Semiconductor’s CEO Dismissed Rival Fabs With “There Are No Shortcuts”—Why I Can’t Stop Buying
+XOM: Is ExxonMobil Holdings (XOM) A Bargain On Iraq Deals And Papua LNG Approval?
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
 MSTR: short under 63.00 stop 64.03 2R 60.94 (97 sh)
