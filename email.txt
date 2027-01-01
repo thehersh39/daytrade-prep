@@ -1,49 +1,39 @@
-Day-trade prep for Thu 12/31 (levels from the Dec 30 close)
+Day-trade prep for Fri 1/1 (levels from the Dec 31 close)
 
 IN PLAY ON NEWS
-ALGT: Moved −5.0% last session
-ALK: Moved −6.6% last session
-ANT: Moved −6.7% last session · Beyond Nvidia and Anthropic: 6 stocks to keep on your radar in 2027
-ERO: Moved +5.4% last session
-FCX: Moved +13.6% last session
+AGLT: Moved +5.0% last session
+ALGT: Moved −5.4% last session
+ALK: Moved −6.7% last session
+ANT: Moved −5.7% last session · Anthropic Sinks 6% as Musk Ships Grok 5 Beta and Amodei Makes Security “Its Top Priority”
+AXTI: Moved −5.1% last session
+FCX: Moved +12.5% last session · Why Freeport-McMoRan Stock Crushed it on Thursday
 FTAI: Moved −6.2% last session
-HBM: Moved +13.0% last session
-HCM: Moved +5.0% last session
-KC: Moved +5.9% last session
-LFST: Moved −5.3% last session
-LYCA: Moved −6.4% last session
-NCLH: Moved −5.4% last session · Investors Heavily Search Norwegian Cruise Line Holdings Ltd. (NCLH): Here is What You Need to Know
-PSLV: Moved +5.5% last session
-SLS: Moved +9.3% last session · SELLAS Life Sciences Group (SLS) Could Be 75% Undervalued As SLS009 Approval Plans Come Into Focus
-TGB: Moved +23.7% last session · Trekor Metals Soars 14%, Freeport Up 9% as Trump’s 15% Copper Tariff Lifts Miners
-YOU: Moved −5.4% last session
-AVGO: Broadcom’s Reported $15.7B Oracle Deal Locks Out Nvidia—Buy the Custom Silicon Breakout
+HBM: Moved +13.1% last session · Hudbay Minerals (TSX:HBM) Stock Still Looks Like A Bargain As Its 318% Run Continues
+HCM: Moved +5.2% last session
+KC: Moved +5.5% last session
+LYCA: Moved −8.0% last session
+NCLH: Moved −5.1% last session
+RGTI: Moved −5.4% last session
+SLS: Moved +7.5% last session
+TGB: Moved +24.2% last session · Trekor Metals (TSX:TKO) Stock May Be Above Fair Value Following Copper Tariff News
+YOU: Moved −5.3% last session
 COIN: A Judge Halts Stock Perpetuals, Finding Trump’s CFTC Likely Overstepped. That’s a Setback for Coinbase
-GS: HOOD Stock Headed For Its First Annual Decline In 4 Years: Goldman Sachs Cuts Q4 Earnings Outlook By 4% On …
-HOOD: “The Tokenization Supercycle Is Picking Up Speed,” Declares Robinhood’s CEO. Can It Lift a Stock Down 38% i…
-INTC: CBRS Hyperscaler Deals Lift Demand Visibility: Can It Beat AMD & INTC?
-LEN: Lennar (LEN) Spent Nearly Twice as Much on Buybacks as on Dividends in Fiscal 2026
-LRCX: China’s Yttrium Could “Grind Much of the Semiconductor Supply Chain Down to a Halt.” Lam Research and TSMC …
-NFLX: Netflix (NFLX) Could Chase A Risky Acquisition As Growth Slows
-PEP: Wall Street Wrap: Analysts Back SPCX, SHOP and ANT– GEV, PANW, PEP Draw Downgrades
-PLTR: Palantir stock hits record high as its biggest Pentagon contract surges
-SMCI: Super Micro Lawsuit Claims an Nvidia Inspector Was Paid Off to Pass Data Centers
-UNH: ‘They Would Run Away From This Deal in a Second,’ Mark Cuban Just Wrote of UnitedHealth’s Latest Takeover B…
+GS: Goldman Sachs Stock Plunged About 62% in 2 Months. Warren Buffett’s $5 Billion Deal Kept Paying Berkshire $…
 
 TIGHT-STOP SETUPS (1.5-pt max stop, $100 risk)
-MSTR: short under 61.72 stop 62.78 2R 59.60 (94 sh)
-SMCI: short under 25.79 stop 26.13 2R 25.11 (294 sh)
-INTC: short under 56.18 stop 56.92 2R 54.70 (135 sh)
-LOW: short under 214.96 stop 216.06 2R 212.76 (90 sh)
-LEN: short under 60.50 stop 61.17 2R 59.16 (149 sh)
-CVX: short under 212.73 stop 213.77 2R 210.65 (96 sh)
-DHI: short under 126.99 stop 127.82 2R 125.33 (120 sh)
-ITB: short under 82.00 stop 82.49 2R 81.02 (204 sh)
-XLC: long over 115.93 stop 115.43 2R 116.93 (200 sh)
-AMZN: short under 269.89 stop 271.32 2R 267.03 (69 sh)
-TOL: short under 127.62 stop 128.49 2R 125.88 (114 sh)
-JPM: short under 307.64 stop 308.98 2R 304.96 (74 sh)
-HD: short under 323.84 stop 325.26 2R 321.00 (70 sh)
-WMT: short under 122.90 stop 123.41 2R 121.88 (196 sh)
+MSTR: short under 63.00 stop 64.03 2R 60.94 (97 sh)
+COIN: short under 93.30 stop 94.55 2R 90.80 (80 sh)
+HOOD: short under 69.11 stop 69.92 2R 67.49 (123 sh)
+SOXX: short under 134.30 stop 135.80 2R 131.30 (66 sh)
+VST: long over 142.61 stop 141.29 2R 145.25 (75 sh)
+XLE: short under 62.47 stop 62.76 2R 61.89 (344 sh)
+XOM: long over 163.78 stop 163.02 2R 165.30 (131 sh)
+OXY: short under 52.98 stop 53.27 2R 52.40 (344 sh)
+DHI: short under 124.61 stop 125.38 2R 123.07 (129 sh)
+LEN: short under 59.71 stop 60.33 2R 58.47 (161 sh)
+AMZN: long over 272.02 stop 270.68 2R 274.70 (74 sh)
+LOW: long over 214.34 stop 213.28 2R 216.46 (94 sh)
+PHM: short under 108.32 stop 109.02 2R 106.92 (142 sh)
+XHB: short under 91.30 stop 91.74 2R 90.42 (227 sh)
 
 Full page: https://claude.ai/artifact/C9TorDzSY9gkZ4XNfr6wGL

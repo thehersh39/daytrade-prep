@@ -1,6 +1,6 @@
-Gap check for Thu 12/31 (levels from the Dec 30 close)
+Gap check for Fri 1/1 (levels from the Dec 31 close)
 
 Nothing on last night's list has gapped past a trigger.
-No premarket quote yet: MSTR SMCI INTC LOW LEN CVX DHI ITB XLC AMZN TOL JPM HD WMT
+No premarket quote yet: MSTR COIN HOOD SOXX VST XLE XOM OXY DHI LEN AMZN LOW PHM XHB
 
 Full page: https://claude.ai/artifact/C9TorDzSY9gkZ4XNfr6wGL
